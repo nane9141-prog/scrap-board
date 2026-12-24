@@ -7,3 +7,5 @@ URL·캡션을 정리한 스크랩 카드 보드. 정적 페이지(`index.html` 
 - 카드 추가: `cards.json`에 항목 추가(id는 가장 큰 값 +1)
 
 로컬 확인: `python -m http.server` 후 http://localhost:8000
+
+카드에 `img`(대표 이미지 URL)를 넣으면 썸네일로 쓰고, 없으면 파비콘·첫 글자로 대체해요.
