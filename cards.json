@@ -1755,8 +1755,8 @@
   "cat": "기술/개발",
   "tag": "Claude Code",
   "src": "GitHub",
-  "summary": "",
-  "svcs": "",
+  "summary": "아이디어·계획·코드베이스를 인터랙티브 다이어그램(10종)이나 한 페이지 답변으로 바꾸는 에이전트 스킬. 저장소 아키텍처 진단, 스토리 영상·PR 워크스루, 독립형 HTML 출력. Apache-2.0, 스타 약 112.7k(페이지 기준).",
+  "svcs": "Claude Code / Codex / Cursor",
   "links": [
    "https://github.com/tt-a1i/archify"
   ]
@@ -1768,8 +1768,8 @@
   "cat": "기술/개발",
   "tag": "스킬",
   "src": "skills.hgko.dev",
-  "summary": "",
-  "svcs": "",
+  "summary": "Claude Code·Codex 등 AI 코딩 도구용 스킬·플러그인·MCP 서버를 한국어로 정리한 카탈로그. 약 144개 항목, 목적별 레시피 14개, 도구 비교 9개. 개인 운영 사이트이고 요금 정보는 없어요.",
+  "svcs": "Claude Code / Codex / MCP",
   "links": [
    "https://skills.hgko.dev/"
   ]
@@ -1792,7 +1792,7 @@
   "cat": "디자인/UX",
   "tag": "MCP",
   "src": "GitHub",
-  "summary": "",
+  "summary": "에이전트가 Pinterest를 검색·유사 핀 탐색·보드 읽기·원본 다운로드하게 하는 MCP 서버. 로그인·API 키 불필요, Node.js 20.18+. Claude Code: claude mcp add pinterest --scope user -- npx -y @sunkimkk/pinterest-mcp. MIT, 스타 0(신생).",
   "svcs": "Pinterest / MCP",
   "links": [
    "https://github.com/sunkimk/pinterest-mcp"
@@ -1819,7 +1819,7 @@
   "cat": "기술/개발",
   "tag": "원격 접속",
   "src": "GitHub",
-  "summary": "",
+  "summary": "0.5MB 네이티브 호스트로 macOS·Windows·Linux(Omarchy)를 브라우저에서 원격 제어. Tailscale·LAN 연결, 최대 120fps, WebRTC P2P. AGPL-3.0, 외부 PR은 자동 종료.",
   "svcs": "Tailscale",
   "links": [
    "https://github.com/LewisOrton/tailremote",
@@ -1833,8 +1833,8 @@
   "cat": "기술/개발",
   "tag": "원격 접속",
   "src": "tailscale.com",
-  "summary": "",
-  "svcs": "",
+  "summary": "제로 트러스트 기반 메시 VPN·접근 관리 플랫폼. 무료로 시작할 수 있다고 안내하지만 무료 범위의 구체적 수치는 페이지에서 확인되지 않아요.",
+  "svcs": "Tailscale",
   "links": [
    "https://tailscale.com/"
   ]
@@ -1846,8 +1846,8 @@
   "cat": "기술/개발",
   "tag": "원격 접속",
   "src": "rustdesk.com",
-  "summary": "",
-  "svcs": "",
+  "summary": "자체 서버를 직접 운영하는 오픈소스 원격 데스크톱(TeamViewer·AnyDesk 대안). Windows·macOS·Linux·Android 지원, Docker로 서버 설치. 서버는 OSS와 Pro 버전이 있고 가격은 Pricing 페이지에서 확인해야 해요.",
+  "svcs": "Docker / Tailscale",
   "links": [
    "https://rustdesk.com"
   ]
