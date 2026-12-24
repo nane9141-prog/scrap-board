@@ -2089,5 +2089,18 @@
    "https://github.com/storytold/vectorcraft"
   ],
   "img": "https://opengraph.githubassets.com/1/storytold/vectorcraft"
+ },
+ {
+  "id": 153,
+  "title": "AI 오케스트레이터 작업공간 (MCP·스킬·CLI 통합 관제 대시보드)",
+  "url": "https://www.threads.com/share/EMY8Ml2X9",
+  "cat": "기술/개발",
+  "tag": "AI 에이전트 관제",
+  "src": "Threads @asinagi__ (Muse 경유)",
+  "summary": "작성자가 직접 만든 AI 오케스트레이터 작업공간 소개. MCP·스킬·CLI·라우터를 한곳에서 관리하고 토큰 사용량, 메모리·CPU 자원, 맡긴 일감의 진행 상황까지 추적하며, Claude·Codex 앱을 따로 오가지 않고 이 안에서 작업. 이미지 5장은 모두 어두운 테마 대시보드: 지시 현황(우선순위별 목록·진행률), 관제 화면(Claude·Codex·Gemini 계정·사용량·브랜치·커밋 그래프), 개발 스튜디오(AI 대화·화면안 비교·일감 초안), 시스템 하네스 지도(접수→배정→실행→판정 흐름·권한·실행 한도), 관제 화면 다른 상태(모델별 사용량·재개 시각·실시간 활동 기록). 미확인: 원본 Threads는 못 읽고 Muse가 이미지에서 읽은 내용 기준. 공개 링크·저장소·설치 방법은 게시물에서 확인되지 않음.",
+  "svcs": "Claude/Codex/Gemini/MCP",
+  "links": [
+   "https://www.threads.com/share/EMY8Ml2X9"
+  ]
  }
 ]
