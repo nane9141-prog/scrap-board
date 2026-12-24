@@ -2102,5 +2102,18 @@
   "links": [
    "https://www.threads.com/share/EMY8Ml2X9"
   ]
+ },
+ {
+  "id": 154,
+  "title": "AI 작업 상태 실시간 모니터링 대시보드 (Sophia FLOW + Slack 알림)",
+  "url": "https://www.threads.com/share/FY9rqAs83",
+  "cat": "기술/개발",
+  "tag": "AI 에이전트 관제",
+  "src": "Threads @hue_0525 (Muse 경유)",
+  "summary": "AI에게 맡긴 작업의 진행 여부·현재 단계·소요 시간·Subagent 수·중간 결과물을 한눈에 보고 싶다는 문제에서 출발. Claude·Codex·Gemini 등 어떤 CLI를 쓰든 작업 상태가 장기기억 관리 시스템에 기록돼 실시간 모니터링 가능. 완료 알림은 Slack으로 받지만 채팅보다 시각화 화면으로 전체를 파악하는 방식을 선호하고, AI 장기 프로젝트는 컨텍스트 관리가 먼저라는 입장. 이미지 2장: ①'Sophia FLOW' 워크플로 대시보드(진행·판단 대기·멈춤·완료 수치, 결과물 썸네일, 작업 카드, 연결선 플로 그래프, 작업 목록·로그) ②Slack #cc-sync 채널(결정 요청·권한 확인·작업 완료 보고·비교 표·스레드 패널). 미확인: 원본 Threads는 못 읽고 Muse가 이미지에서 읽은 내용 기준. 본문에 외부 URL 없고 이미지 속 주소는 일부만 보여 공개 링크·설치 방법 확인 불가.",
+  "svcs": "Claude/Codex/Gemini/Slack",
+  "links": [
+   "https://www.threads.com/share/FY9rqAs83"
+  ]
  }
 ]
