@@ -1868,5 +1868,89 @@
    "https://mockups-design.com",
    "https://graphicburger.com"
   ]
+ },
+ {
+  "id": 145,
+  "title": "발표 자료용 Claude 스킬 7종 (pptx·academic-pptx·frontend-slides 외)",
+  "url": "https://www.threads.com/share/FPMUmnpYg",
+  "cat": "기술/개발",
+  "tag": "Claude 스킬",
+  "src": "Threads @_choosit (Muse 경유)",
+  "summary": "발표 자료를 만들 때 쓸 Claude 스킬 7개를 상황별로 비교한 카드뉴스. pptx(PPT 제출), academic-pptx(근거 중심 설득), frontend-slides(시안 보고 고르는 웹 슬라이드), guizang-ppt(강연용 큰 글자), html-ppt(발표자 화면·타이머), PPT Master(문서·PDF를 PPT로), Dashi PPT(브라우저에서 수정 후 내보내기). 원본 Threads는 못 읽고 Muse가 읽은 내용 기준. '직접 시험했다'는 주장과 GitHub 저장소는 미확인.",
+  "svcs": "pptx/academic-pptx/frontend-slides/guizang-ppt/html-ppt/PPT Master/Dashi PPT",
+  "links": [
+   "https://github.com/anthropics/skills",
+   "https://github.com/Gabberflast/academic-pptx-skill",
+   "https://github.com/zarazhangrui/frontend-slides",
+   "https://github.com/op7418/guizang-ppt-skill",
+   "https://github.com/lewislulu/html-ppt-skill",
+   "https://github.com/hugohe3/ppt-master",
+   "https://github.com/chuspeeism/dashi-ppt-skill"
+  ]
+ },
+ {
+  "id": 146,
+  "title": "Liquid Glass UI (React용 WebGL 유리 컴포넌트)",
+  "url": "https://liquidglass.onemorethink.dev",
+  "cat": "디자인/UX",
+  "tag": "React·WebGL·유리 질감",
+  "src": "웹 개발자 5곳 캡션",
+  "summary": "WebGL2로 굴절 효과를 그리는 React용 오픈소스 유리 질감 UI 컴포넌트 모음(v4.0 Beta, MIT). 버튼·탭·카드·다이얼로그 등 22개. shadcn CLI로 설치하면 components/liquid-glass/에 복사됨. WebGL2 미지원·reduced motion이면 CSS로 대체. 미확인: 지원 React 버전, 브라우저 목록, 번들 크기. React 외 프레임워크는 준비 중.",
+  "svcs": "shadcn/React/WebGL2",
+  "links": [
+   "https://liquidglass.onemorethink.dev"
+  ]
+ },
+ {
+  "id": 147,
+  "title": "design-dna (스크린샷에서 디자인 토큰 추출)",
+  "url": "https://github.com/zanwei/design-dna",
+  "cat": "디자인/UX",
+  "tag": "디자인 토큰·에이전트 스킬",
+  "src": "웹 개발자 5곳 캡션",
+  "summary": "참고 UI(이미지·스크린샷·URL)에서 디자인 정체성을 추출해 'Design DNA'로 만들고 UI를 생성하는 에이전트 스킬(MIT). 토큰·스타일·시각 효과 3차원. 선택 기능인 색상 측정 스크립트는 k-means로 HEX·점유율을 산출, API 키 불필요. 설치: npx skills add zanwei/design-dna. 미확인: DNA JSON 스키마, 검증 기준값(2026-11-19 저장본 기준).",
+  "svcs": "Claude Code/Cursor/Codex",
+  "links": [
+   "https://github.com/zanwei/design-dna"
+  ]
+ },
+ {
+  "id": 148,
+  "title": "UI Moments (인터랙티브 UI·모션 갤러리 325개)",
+  "url": "https://guanmo-ai.github.io/ui-moments",
+  "cat": "디자인/UX",
+  "tag": "모션·인터랙션·컴포넌트",
+  "src": "웹 개발자 5곳 캡션",
+  "summary": "인터랙티브 UI·모션 예제를 모은 오픈소스 갤러리(라이브 예제 325개). 스위치·버튼·메뉴·탭·토스트·아코디언 등. 검색(/ 키)·모션 일시정지·즐겨찾기 지원. 프로젝트 코드 MIT, 제3자 작업물은 원 라이선스. 미확인: 프로젝트에 넣는 방법, 내보내기 형식, 카테고리 수치 집계 기준.",
+  "svcs": "",
+  "links": [
+   "https://guanmo-ai.github.io/ui-moments"
+  ]
+ },
+ {
+  "id": 149,
+  "title": "Loopo (Ingot UI 무료 분석 대시보드 템플릿)",
+  "url": "https://ingotui.com/systems/loopo",
+  "cat": "디자인/UX",
+  "tag": "대시보드·React·Figma",
+  "src": "웹 개발자 5곳 캡션",
+  "summary": "스토어·이커머스·오디언스 분석용 무료 대시보드 템플릿. Figma 컴포넌트 348개, React 컴포넌트 379개. 서체 Geist, 강조색 #fd4b23. Figma 파일을 받고 컴포넌트별 'Copy to Figma'/'Copy React code'로 사용. 미확인: 캡션의 '오픈소스·Tailwind'는 페이지에 없음(Plan: Free만 표기), 라이선스 조건 확인 필요.",
+  "svcs": "Figma/React",
+  "links": [
+   "https://ingotui.com/systems/loopo"
+  ]
+ },
+ {
+  "id": 150,
+  "title": "Gestalt Wall (Gestalt가 출시일에 그린 디자인 268개)",
+  "url": "https://gestalt-wall.vercel.app",
+  "cat": "디자인/UX",
+  "tag": "디자인 레퍼런스·랜딩·대시보드",
+  "src": "웹 개발자 5곳 캡션",
+  "summary": "Gestalt가 출시일에 실시간으로 그린 디자인 268개 모음. 요청은 X 스레드 답글로 받음. 랜딩 페이지·앱 화면·대시보드·브랜드 아이덴티티 등. 미확인: 캡션의 '커뮤니티 실험'과 달리 페이지는 Gestalt 제작물로 설명, 라이선스·제출 절차·운영 주체는 페이지에 없음.",
+  "svcs": "",
+  "links": [
+   "https://gestalt-wall.vercel.app"
+  ]
  }
 ]
