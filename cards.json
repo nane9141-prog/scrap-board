@@ -1,0 +1,1872 @@
+[
+ {
+  "id": 1,
+  "title": "업피플 — MVC 내재화 가이드",
+  "url": "https://up-people.com/blog/mvc-internalization-guide",
+  "cat": "비즈니스/마케팅",
+  "tag": "조직문화",
+  "src": "up-people.com",
+  "summary": "작은 조직일수록 MVC(미션·비전·핵심가치) 내재화가 중요. 일상 언어·채용·온보딩·성과·코칭을 통한 내재화 방법론과 스타트업 성공 사례 수록.",
+  "svcs": "업피플 / 리더십 코칭",
+  "links": [
+   "https://up-people.com/blog/mvc-internalization-guide"
+  ]
+ },
+ {
+  "id": 2,
+  "title": "ZUZU — 2026 정기주주총회 바이블",
+  "url": "https://app.zuzu.network/contents/whitepaper/147",
+  "cat": "비즈니스/마케팅",
+  "tag": "법인운영",
+  "src": "ZUZU Network",
+  "summary": "2026년 개정 정기주총 준비 가이드. 상법 개정으로 이사 충실의무 대상 확대, 3월 주총 시즌 등기소 포화 이슈 대비.",
+  "svcs": "ZUZU / 스타트업 주총·주주관리 SaaS",
+  "links": [
+   "https://zuzu.network"
+  ]
+ },
+ {
+  "id": 3,
+  "title": "Claude Code 필수 GitHub 도구 7선",
+  "url": "https://www.instagram.com/reel/DVXeRA4DaAP/",
+  "cat": "기술/개발",
+  "tag": "AI 도구",
+  "src": "@chase.h.ai",
+  "summary": "Superpowers(TDD 자동), Claude Mem(persistent 메모리), Awesome Claude Code, UI/UX Pro Max, Obsidian Skills, n8n-MCP, GSD.",
+  "svcs": "Superpowers / Claude Mem / n8n-MCP / GSD",
+  "links": [
+   "https://github.com/obra/superpowers",
+   "https://github.com/thedotmack/claude-mem"
+  ]
+ },
+ {
+  "id": 4,
+  "title": "Figma Components — 무료 컴포넌트 1,002개",
+  "url": "https://figmacomponents.com",
+  "cat": "디자인/UX",
+  "tag": "도구",
+  "src": "@figma_tutor",
+  "summary": "로그인 없이 클립보드 복사로 Figma에 바로 붙여넣기. CC BY 4.0 라이선스.",
+  "svcs": "Figma Components / Danny Postma",
+  "links": [
+   "https://figmacomponents.com"
+  ]
+ },
+ {
+  "id": 5,
+  "title": "KRDS v1.0.0 — 대한민국 정부 디자인 시스템",
+  "url": "https://www.krds.go.kr",
+  "cat": "디자인/UX",
+  "tag": "브랜딩 참고",
+  "src": "Figma 프로토타입",
+  "summary": "행정안전부 KRDS Figma 프로토타입. Pretendard GOV, 8pt 그리드, 컴포넌트·패턴 포함.",
+  "svcs": "KRDS / Figma / Pretendard GOV",
+  "links": [
+   "https://www.krds.go.kr"
+  ]
+ },
+ {
+  "id": 6,
+  "title": "Vapor UI — goorm React 컴포넌트 라이브러리",
+  "url": "https://vapor-ui.goorm.io",
+  "cat": "기술/개발",
+  "tag": "도구",
+  "src": "vapor-ui.goorm.io",
+  "summary": "goorm의 React UI 컴포넌트. FloatingBar, IconButton 등 실무용 컴포넌트.",
+  "svcs": "Vapor UI / goorm",
+  "links": [
+   "https://vapor-ui.goorm.io"
+  ]
+ },
+ {
+  "id": 7,
+  "title": "패스트캠퍼스 — ComfyUI × Kontext 강의",
+  "url": "https://fastcampus.co.kr/data_online_kontext",
+  "cat": "기술/개발",
+  "tag": "AI 도구",
+  "src": "fastcampus.co.kr",
+  "summary": "ComfyUI v3와 Kontext API 결합 이미지 일관성 실무 강의. Multimodal Seedream 4.0·영상 제작 포함.",
+  "svcs": "패스트캠퍼스 / ComfyUI / Kontext",
+  "links": [
+   "https://fastcampus.co.kr/data_online_kontext"
+  ]
+ },
+ {
+  "id": 8,
+  "title": "Odoo — 오픈소스 올인원 ERP",
+  "url": "https://www.odoo.com",
+  "cat": "기술/개발",
+  "tag": "도구",
+  "src": "odoo.com",
+  "summary": "80개+ 앱 통합 오픈소스 ERP. 1,600만 사용자, KPMG·마스터카드 채택. 기업가치 53억 달러.",
+  "svcs": "Odoo / PostgreSQL",
+  "links": [
+   "https://www.odoo.com"
+  ]
+ },
+ {
+  "id": 9,
+  "title": "Grainrad — WebGPU 레트로 이펙트 툴",
+  "url": "https://grainrad.com",
+  "cat": "기술/개발",
+  "tag": "도구",
+  "src": "grainrad.com",
+  "summary": "WebGPU 기반 60fps ASCII·디더링·레트로 효과 무료 생성 툴. 브라우저 바로 실행.",
+  "svcs": "Grainrad",
+  "links": [
+   "https://grainrad.com"
+  ]
+ },
+ {
+  "id": 10,
+  "title": "Julius AI / Gumloop / Surfer SEO",
+  "url": "https://gumloop.com",
+  "cat": "기술/개발",
+  "tag": "AI 도구",
+  "src": "서비스명 메모",
+  "summary": "Julius AI(데이터 분석), Gumloop(노코드 AI 워크플로우), Surfer SEO(AI 콘텐츠 SEO 최적화).",
+  "svcs": "Julius AI / Gumloop / Surfer SEO",
+  "links": [
+   "https://julius.ai",
+   "https://gumloop.com",
+   "https://surferseo.com"
+  ]
+ },
+ {
+  "id": 11,
+  "title": "Genppt.ai / Magicpath.ai",
+  "url": "https://magicpath.ai",
+  "cat": "기술/개발",
+  "tag": "AI 도구",
+  "src": "서비스명 메모",
+  "summary": "Genppt.ai(텍스트→PPT 자동), Magicpath.ai(무한 캔버스 UI 프롬프트 생성·코드 내보내기).",
+  "svcs": "Genppt.ai / Magicpath.ai",
+  "links": [
+   "https://genppt.ai",
+   "https://magicpath.ai"
+  ]
+ },
+ {
+  "id": 12,
+  "title": "Kimiclaw — Moonshot AI OpenClaw 에이전트",
+  "url": "https://kimi.moonshot.cn",
+  "cat": "기술/개발",
+  "tag": "AI 도구",
+  "src": "서비스명 메모",
+  "summary": "클라우드 호스팅 OpenClaw. 원클릭 배포, 스킬 5000개+, 40GB 스토리지.",
+  "svcs": "Kimiclaw / Moonshot AI",
+  "links": [
+   "https://www.thesys.dev/blogs/kimi-claw"
+  ]
+ },
+ {
+  "id": 13,
+  "title": "Aceframe.pro — 3D·모션 크리에이티브 스튜디오",
+  "url": "https://aceframe.pro",
+  "cat": "브랜딩/영상",
+  "tag": "브랜딩 참고",
+  "src": "aceframe.pro",
+  "summary": "3D 디자인·애니메이션·모션그래픽·브랜딩 종합. Ford·Fox Sports·Colgate 협업.",
+  "svcs": "Aceframe Pro",
+  "links": [
+   "https://aceframe.pro"
+  ]
+ },
+ {
+  "id": 14,
+  "title": "Rondesignlab / Oura",
+  "url": "https://rondesignlab.com",
+  "cat": "브랜딩/영상",
+  "tag": "브랜딩 참고",
+  "src": "서비스명 메모",
+  "summary": "Rondesignlab(글로벌 UX/UI 스튜디오 60개+ 어워드), Oura(핀란드 스마트링 헬스케어).",
+  "svcs": "Rondesignlab / Oura Ring",
+  "links": [
+   "https://rondesignlab.com",
+   "https://ouraring.com"
+  ]
+ },
+ {
+  "id": 15,
+  "title": "Thesys.dev — AI 에이전트 카탈로그",
+  "url": "https://thesys.dev",
+  "cat": "기술/개발",
+  "tag": "AI 도구",
+  "src": "thesys.dev",
+  "summary": "AI 에이전트 큐레이션·리뷰 플랫폼. Gumloop·Kimi Claw 등 주요 도구 비교 분석.",
+  "svcs": "Thesys.dev",
+  "links": [
+   "https://thesys.dev"
+  ]
+ },
+ {
+  "id": 16,
+  "title": "10 Claude Code Skills That Feel Illegal",
+  "url": "https://www.notion.so/10-Claude-Code-Skills-That-Feel-Illegal-3176a836cc5780bab162d1b77141132a",
+  "cat": "기술/개발",
+  "tag": "AI 도구",
+  "src": "Notion 문서",
+  "summary": "Claude Code 고급 스킬 10가지. Skills 설치·CLAUDE.md 최적화·멀티 에이전트 워크플로우.",
+  "svcs": "Claude Code",
+  "links": [
+   "https://www.notion.so/10-Claude-Code-Skills-That-Feel-Illegal-3176a836cc5780bab162d1b77141132a"
+  ]
+ },
+ {
+  "id": 17,
+  "title": "Catalyc — 페가수스 로고마크 브랜드 영상",
+  "url": "https://www.instagram.com/reel/DVyLjKYD2dh",
+  "cat": "브랜딩/영상",
+  "tag": "브랜드 영상",
+  "src": "Instagram",
+  "summary": "말+날개 페가수스 로고마크. 매일 꾸준한 규율과 한계를 넘는 야망을 브랜드 철학으로 시각화.",
+  "svcs": "Catalyc",
+  "links": [
+   "https://www.instagram.com/reel/DVyLjKYD2dh"
+  ]
+ },
+ {
+  "id": 18,
+  "title": "Designnas — 태양계 그라데이션 컬러 시스템",
+  "url": "https://www.instagram.com/p/DV3IrEsE6A2",
+  "cat": "디자인/UX",
+  "tag": "브랜딩 참고",
+  "src": "@designnas_official",
+  "summary": "태양계에서 영감받은 독창적 컬러 시스템. 행성별 그라데이션 팔레트를 브랜드 컬러로 적용.",
+  "svcs": "Designnas",
+  "links": [
+   "https://www.instagram.com/p/DV3IrEsE6A2"
+  ]
+ },
+ {
+  "id": 19,
+  "title": "Claude Skills 실전 5종 큐레이션",
+  "url": "https://www.instagram.com/p/DVlS_YtDTf6",
+  "cat": "기술/개발",
+  "tag": "AI 도구",
+  "src": "Instagram",
+  "summary": "Context7, Ralph Loop, Frontend Design, Code Review Agents, Claude-Mem 매일 쓰는 Skills 5종.",
+  "svcs": "Context7 / Ralph Loop / Claude-Mem",
+  "links": [
+   "https://www.instagram.com/p/DVlS_YtDTf6"
+  ]
+ },
+ {
+  "id": 20,
+  "title": "Claude UI Critique Skill — Figma 즉시 피드백",
+  "url": "https://www.instagram.com/p/DVWi_8-giO8",
+  "cat": "기술/개발",
+  "tag": "AI 도구",
+  "src": "@zerotoui",
+  "summary": "Figma 링크·스크린샷→20년 경력 시니어 수준 UI 피드백 즉시 반환. 계층·모바일·접근성 자동 진단.",
+  "svcs": "Claude Code / Figma",
+  "links": [
+   "https://www.instagram.com/p/DVWi_8-giO8"
+  ]
+ },
+ {
+  "id": 21,
+  "title": "Fikri Studio — RecruitSmart HR UX",
+  "url": "https://www.instagram.com/p/DVzp6fdoMTD",
+  "cat": "디자인/UX",
+  "tag": "브랜딩 참고",
+  "src": "@fikristudio",
+  "summary": "HR 플랫폼 채용 공고 생성 3단계 플로우 UI. 직무 정보→담당자 지정→채널 선택·발행.",
+  "svcs": "Fikri Studio / RecruitSmart",
+  "links": [
+   "https://www.instagram.com/p/DVzp6fdoMTD"
+  ]
+ },
+ {
+  "id": 22,
+  "title": "Astro — 1인 개발자 성공 SaaS",
+  "url": "https://tryastro.app",
+  "cat": "기술/개발",
+  "tag": "AI 도구",
+  "src": "@twojob_angel",
+  "summary": "1인 개발자 Matteo Spada의 SaaS Astro. Product Hunt 등재. 1인 개발자 시대 성공 서비스 시리즈.",
+  "svcs": "Astro / Product Hunt",
+  "links": [
+   "https://tryastro.app"
+  ]
+ },
+ {
+  "id": 23,
+  "title": "Cresta AI × Motto — 브랜드 리브랜딩",
+  "url": "https://www.instagram.com/p/DV3ZVQkjGf4",
+  "cat": "브랜딩/영상",
+  "tag": "브랜드 영상",
+  "src": "@the_art_voltage",
+  "summary": "파도 물마루에서 착안한 Cresta AI 브랜드. Lissajous 곡선 기반 하모닉 패턴 모션. 제작: Motto.",
+  "svcs": "Cresta AI / Motto",
+  "links": [
+   "https://www.instagram.com/p/DV3ZVQkjGf4"
+  ]
+ },
+ {
+  "id": 24,
+  "title": "BVNK — Stablecoin Report 2026 덱 디자인",
+  "url": "https://www.instagram.com/p/DV76Z1-iLH5/",
+  "cat": "브랜딩/영상",
+  "tag": "브랜드 영상",
+  "src": "@slideshowcase",
+  "summary": "BVNK 2026 스테이블코인 유틸리티 리포트 슬라이드 덱. 디자이너 @set__reset. 핀테크 B2B 덱 참고.",
+  "svcs": "BVNK / set__reset",
+  "links": [
+   "https://www.instagram.com/p/DV76Z1-iLH5/"
+  ]
+ },
+ {
+  "id": 25,
+  "title": "brandb.net — 해외 브랜딩 에이전시 주간 9곳",
+  "url": "https://www.instagram.com/p/DV92mFyD60F/",
+  "cat": "브랜딩/영상",
+  "tag": "브랜딩 참고",
+  "src": "@brandb_net",
+  "summary": "Studio Chong·Play SF·Lippincott·Los York·Blackletra·MetaDesign·Flagship·Accompany·Johnson Banks 주간 소식.",
+  "svcs": "Lippincott / Los York / Blackletra / Johnson Banks",
+  "links": [
+   "https://www.instagram.com/p/DV92mFyD60F/"
+  ]
+ },
+ {
+  "id": 26,
+  "title": "Nubank × Polar — Nu Sans 타입페이스 론칭",
+  "url": "https://www.instagram.com/p/DVvgNzNCK87/",
+  "cat": "브랜딩/영상",
+  "tag": "브랜드 영상",
+  "src": "@polar.ltda",
+  "summary": "Nubank 최초 전용 서체 Nu Sans 론칭 모션. Nubank×Blackletra×Polar 3자 협업.",
+  "svcs": "Nubank / Polar / Blackletra / Antfood",
+  "links": [
+   "https://www.instagram.com/p/DVvgNzNCK87/"
+  ]
+ },
+ {
+  "id": 27,
+  "title": "Studio Nari — 런던 브랜드 아이덴티티 스튜디오",
+  "url": "https://www.studionari.co.uk",
+  "cat": "브랜딩/영상",
+  "tag": "브랜딩 참고",
+  "src": "studionari.co.uk",
+  "summary": "영국 런던 기반 스튜디오. Netflix House·Puma·Vessi 등 글로벌 클라이언트.",
+  "svcs": "Studio Nari",
+  "links": [
+   "https://www.studionari.co.uk"
+  ]
+ },
+ {
+  "id": 28,
+  "title": "Google Antigravity Master Prompt",
+  "url": "https://antigravity.google",
+  "cat": "기술/개발",
+  "tag": "AI 도구",
+  "src": "Notion 문서",
+  "summary": "에이전트 중심 VS Code 포크 IDE Antigravity 마스터 프롬프트. Plan/Fast 모드, 멀티 에이전트 병렬 실행.",
+  "svcs": "Google Antigravity / Gemini 3 Pro",
+  "links": [
+   "https://antigravity.google"
+  ]
+ },
+ {
+  "id": 29,
+  "title": "Gamma — AI 프레젠테이션 Master Prompt",
+  "url": "https://gamma.app",
+  "cat": "기술/개발",
+  "tag": "AI 도구",
+  "src": "Notion 문서",
+  "summary": "Gamma API×AI 에이전트 PPT 자동 생성 4단계 워크플로우. 요구사항 수집→API→폴링→URL 반환.",
+  "svcs": "Gamma / Fireflies / DALL-E 3",
+  "links": [
+   "https://gamma.app"
+  ]
+ },
+ {
+  "id": 30,
+  "title": "Awesome Claude Skills — 큐레이션 레포 ⭐7.6K",
+  "url": "https://github.com/travisvn/awesome-claude-skills",
+  "cat": "기술/개발",
+  "tag": "AI 도구",
+  "src": "GitHub",
+  "summary": "Claude AI 스킬·리소스·도구 큐레이션 Awesome 리스트. Claude Code 특화. ⭐7,600+.",
+  "svcs": "Claude Code",
+  "links": [
+   "https://github.com/travisvn/awesome-claude-skills"
+  ]
+ },
+ {
+  "id": 31,
+  "title": "Claude Code UI 탈출 디자인 도구 5종",
+  "url": "https://www.instagram.com/reel/DWDDfMOiYXy/",
+  "cat": "기술/개발",
+  "tag": "AI 도구",
+  "src": "@ojinstartup",
+  "summary": "21st.dev, shadcn/ui, Stitch(Google AI), Frontend Design Plugin, UI UX Pro Max 5종.",
+  "svcs": "21st.dev / shadcn / Stitch",
+  "links": [
+   "https://21st.dev",
+   "https://ui.shadcn.com"
+  ]
+ },
+ {
+  "id": 32,
+  "title": "Naive — YC 주목 AI 자율 기업 운영",
+  "url": "https://www.instagram.com/reel/DWIWgfMjKre/",
+  "cat": "기술/개발",
+  "tag": "AI 도구",
+  "src": "@edutrend_",
+  "summary": "아이디어 설명만으로 AI가 회사 세팅·운영. AI 직원이 신원·은행계좌·법인격 보유. 100% 자동화, 복리 학습.",
+  "svcs": "Naive / Y Combinator",
+  "links": [
+   "https://www.instagram.com/reel/DWIWgfMjKre/"
+  ]
+ },
+ {
+  "id": 33,
+  "title": "Claude Code MCP 툴 TOP 10",
+  "url": "https://waiting-drug-536.notion.site/5-317d86104de280c9abdbd5ca27f5da3b",
+  "cat": "기술/개발",
+  "tag": "AI 도구",
+  "src": "Notion 문서",
+  "summary": "GitHub MCP, Context7, Playwright, Supabase, Sequential Thinking, Firecrawl, Memory, Slack, Claude Code MCP. 설치 명령어 포함.",
+  "svcs": "GitHub MCP / Context7 / Playwright / Firecrawl",
+  "links": [
+   "https://waiting-drug-536.notion.site/5-317d86104de280c9abdbd5ca27f5da3b"
+  ]
+ },
+ {
+  "id": 34,
+  "title": "pm-skills — AI 기획 자동화 스킬 ⭐7K+",
+  "url": "https://github.com/phuryn/pm-skills",
+  "cat": "기술/개발",
+  "tag": "AI 도구",
+  "src": "@ai.trend.kr",
+  "summary": "기획 업무 65가지 AI 처리. 기획서 작성 하루→10분. Claude Code·Cursor 지원.",
+  "svcs": "pm-skills / Claude Code / Cursor",
+  "links": [
+   "https://github.com/phuryn/pm-skills"
+  ]
+ },
+ {
+  "id": 35,
+  "title": "AI Templates — 템플릿 마켓플레이스 1,000개+",
+  "url": "https://www.aitmpl.com",
+  "cat": "기술/개발",
+  "tag": "AI 도구",
+  "src": "aitmpl.com",
+  "summary": "Claude Code용 에이전트·커맨드·스킬·MCP·훅 템플릿 1,000개+. Stack Builder로 나만의 환경 구성.",
+  "svcs": "AI Templates / Bright Data / Neon / ClaudeKit",
+  "links": [
+   "https://www.aitmpl.com"
+  ]
+ },
+ {
+  "id": 36,
+  "title": "디자이너 필수 Claude Skills 6선",
+  "url": "https://www.instagram.com/p/DWPtIaFEnAW/",
+  "cat": "기술/개발",
+  "tag": "AI 도구",
+  "src": "@figma_tutor",
+  "summary": "frontend-design, make-interfaces-feel-better, emilkowalski/skill, web-design-guidelines, UI-UX-Pro-Max, web-accessibility. 설치 명령어 포함.",
+  "svcs": "Claude Code / Emil Kowalski / Vercel Labs",
+  "links": [
+   "https://www.instagram.com/p/DWPtIaFEnAW/"
+  ]
+ },
+ {
+  "id": 37,
+  "title": "Harness — Claude Code 멀티 에이전트 아키텍트",
+  "url": "https://github.com/revfactory/harness",
+  "cat": "기술/개발",
+  "tag": "AI 도구",
+  "src": "GeekNews",
+  "summary": "한 마디로 전문 에이전트 팀·스킬 자동 설계. 파이프라인·팬아웃·전문가 풀 등 6가지 패턴.",
+  "svcs": "Harness / Claude Code",
+  "links": [
+   "https://github.com/revfactory/harness"
+  ]
+ },
+ {
+  "id": 38,
+  "title": "LeadGenMan — .claude 폴더 설정 가이드",
+  "url": "https://resources.leadgenman.com/ClaudeFolderSetup",
+  "cat": "기술/개발",
+  "tag": "AI 도구",
+  "src": "resources.leadgenman.com",
+  "summary": ".claude 폴더 완전 설정. CLAUDE.md·commands·skills·agents·settings.json 구조 설명.",
+  "svcs": "LeadGenMan / Claude Code",
+  "links": [
+   "https://resources.leadgenman.com/ClaudeFolderSetup"
+  ]
+ },
+ {
+  "id": 39,
+  "title": "FossFLOW — 아이소메트릭 다이어그램 PWA ⭐37K",
+  "url": "https://github.com/stan-smith/FossFLOW",
+  "cat": "기술/개발",
+  "tag": "도구",
+  "src": "GitHub",
+  "summary": "아이소메트릭 인프라 다이어그램 오픈소스 PWA. 자동저장·오프라인·AWS/GCP/K8s 아이콘 내장.",
+  "svcs": "FossFLOW / Isoflow",
+  "links": [
+   "https://github.com/stan-smith/FossFLOW",
+   "https://stan-smith.github.io/FossFLOW/"
+  ]
+ },
+ {
+  "id": 40,
+  "title": "gstack — Garry Tan Claude Code 팀 스킬셋 ⭐54.7K",
+  "url": "https://github.com/garrytan/gstack",
+  "cat": "기술/개발",
+  "tag": "AI 도구",
+  "src": "GitHub",
+  "summary": "YC 대표 Garry Tan이 매일 사용하는 Claude Code 설정 오픈소스. CEO·디자이너·QA·보안 역할 전문가 20종+.",
+  "svcs": "gstack / Claude Code / Codex",
+  "links": [
+   "https://github.com/garrytan/gstack"
+  ]
+ },
+ {
+  "id": 41,
+  "title": "DESIGN.md · SKILL.md 모음 6선",
+  "url": "https://github.com/VoltAgent/awesome-design-md",
+  "cat": "디자인/UX",
+  "tag": "AI 도구",
+  "src": "@siwon.designer",
+  "summary": "Awesome-Design-Md(55개 브랜드), OMD(58개), Google Stitch-Skills, Taste-Skill(⭐5.5K), Supanova(한국어), OpenAI Figma-Implement-Design.",
+  "svcs": "VoltAgent / Google Stitch / Taste-Skill",
+  "links": [
+   "https://github.com/VoltAgent/awesome-design-md",
+   "https://oh-my-design-lemon.vercel.app"
+  ]
+ },
+ {
+  "id": 42,
+  "title": "Anthropic Academy — 공식 Claude 강좌",
+  "url": "https://anthropic.skilljar.com",
+  "cat": "기술/개발",
+  "tag": "AI 도구",
+  "src": "anthropic.skilljar.com",
+  "summary": "Claude 101·Claude Code·MCP 입문·API·Bedrock·Vertex AI 등 13개+ 공식 무료 강좌.",
+  "svcs": "Anthropic Academy",
+  "links": [
+   "https://anthropic.skilljar.com"
+  ]
+ },
+ {
+  "id": 43,
+  "title": "Spacedrive — 로컬 퍼스트 개인 데이터 엔진 ⭐37K",
+  "url": "https://spacedrive.com",
+  "cat": "기술/개발",
+  "tag": "도구",
+  "src": "spacedrive.com",
+  "summary": "Gmail·Notion·Drive·Slack·Figma 등 모든 데이터 로컬 인덱싱·검색. 클라우드 없음. AI 에이전트 통합.",
+  "svcs": "Spacedrive / Spacebot / LanceDB",
+  "links": [
+   "https://spacedrive.com"
+  ]
+ },
+ {
+  "id": 44,
+  "title": "2026 Google AI 도구 12가지 총정리",
+  "url": "https://fluffy-gander-a3f.notion.site/2026-AI-12-3450be812a79807aab63c79a40bd4a01",
+  "cat": "기술/개발",
+  "tag": "AI 도구",
+  "src": "Notion 문서",
+  "summary": "NotebookLM·Gemini Gems·Veo 3·Lumiere·Lyria 3·AI Studio·Firebase Studio·Pomelli·Opal 목적별 분류 가이드.",
+  "svcs": "NotebookLM / Veo 3 / Lyria 3 / AI Studio",
+  "links": [
+   "https://aistudio.google.com"
+  ]
+ },
+ {
+  "id": 45,
+  "title": "Super Human Claude Skills — 한국어 완전 가이드",
+  "url": "https://claude-skills-super-human.netlify.app/",
+  "cat": "기술/개발",
+  "tag": "AI 도구",
+  "src": "claude-skills-super-human.netlify.app",
+  "summary": "Claude Skills를 Claude에게 주는 업무 매뉴얼로 정의. 6챕터·5가지 실전 패턴·인터랙티브 워크시트.",
+  "svcs": "Claude Code / Anthropic",
+  "links": [
+   "https://claude-skills-super-human.netlify.app/"
+  ]
+ },
+ {
+  "id": 46,
+  "title": "Harmonic — Solana 오픈 블록 빌딩 인프라",
+  "url": "https://harmonic.gg",
+  "cat": "기술/개발",
+  "tag": "데이터/AI 전략",
+  "src": "harmonic.gg",
+  "summary": "Solana 블록 빌딩을 오픈·빠르고·공정하게 만드는 인프라. 밸리데이터 수익 최적화, 멀티 빌더 경쟁 구조.",
+  "svcs": "Harmonic / Solana",
+  "links": [
+   "https://harmonic.gg",
+   "https://docs.harmonic.gg"
+  ]
+ },
+ {
+  "id": 47,
+  "title": "Blunge — AI 3D 아이콘 일괄 생성 + True Isometric 프롬프트",
+  "url": "https://blunge.ai",
+  "cat": "디자인/UX",
+  "tag": "AI 도구",
+  "src": "@blunge.ai.kr",
+  "summary": "이미지 업로드→스타일 선택→프롬프트 입력 3단계로 일관된 스타일 3D 아이콘 대량 생성. 1개의 기준을 100번 굴리는 방식으로 일주일 작업을 하루로 단축. True Isometric 등각 투영법 3D 아이콘에 최적화.",
+  "svcs": "Blunge",
+  "links": [
+   "https://blunge.ai",
+   "https://www.instagram.com/p/DYT5OcZkWi_/"
+  ]
+ },
+ {
+  "id": 48,
+  "title": "Midjourney로 브랜드 아이덴티티 디자인하는 법",
+  "url": "https://uxdesign.cc/how-i-used-midjourney-to-design-a-brand-identity-394cf9ddaeed",
+  "cat": "디자인/UX",
+  "tag": "브랜딩 참고",
+  "src": "UX Collective",
+  "summary": "Midjourney의 /blend 커맨드로 로고·컬러 팔레트와 영감 레퍼런스를 혼합해 온브랜드 그래픽을 생성하는 실전 프로세스 공개. 2~3장 이미지를 blend해 디자인 컨트롤을 유지하는 방법론.",
+  "svcs": "Midjourney / UX Collective",
+  "links": [
+   "https://uxdesign.cc/how-i-used-midjourney-to-design-a-brand-identity-394cf9ddaeed"
+  ]
+ },
+ {
+  "id": 49,
+  "title": "Channel A B&C — 2026 파이낸스 포럼 브랜드 시스템",
+  "url": "https://www.instagram.com/p/DZUHvTjD2dR/",
+  "cat": "브랜딩/영상",
+  "tag": "브랜드 영상",
+  "src": "@channela_bnc",
+  "summary": "프로모 영상·오프닝·LED·초청장·명찰·X배너·포디움·프레젠테이션까지 행사 전 접점을 일관된 아이덴티티로 커버한 통합 브랜딩 사례. CD: Choi JongBeom / AD: Kim Miri.",
+  "svcs": "Channel A B&C",
+  "links": [
+   "https://www.instagram.com/p/DZUHvTjD2dR/"
+  ]
+ },
+ {
+  "id": 50,
+  "title": "Taste Skill — AI 안티슬롭 프론트엔드 스킬 ⭐17.5K",
+  "url": "https://github.com/leonxlnx/taste-skill",
+  "cat": "기술/개발",
+  "tag": "AI 도구",
+  "src": "GitHub",
+  "summary": "AI가 만드는 뻔한 UI를 막는 에이전트 스킬 프레임워크. 9종 스킬(minimalist·brutalist·redesign·soft 등)과 DESIGN_VARIANCE·MOTION_INTENSITY·VISUAL_DENSITY 3가지 조절 다이얼 제공.",
+  "svcs": "Taste Skill / Claude Code / Codex / Cursor",
+  "links": [
+   "https://github.com/leonxlnx/taste-skill",
+   "https://tasteskill.dev"
+  ]
+ },
+ {
+  "id": 51,
+  "title": "Sanity — 2026 State of AI Agents Report",
+  "url": "https://cdn.sanity.io/files/599r6htc/regionalized/179e69accabf419120f943d0244ff1c4580400ee.pdf",
+  "cat": "리서치/보고서",
+  "tag": "데이터/AI 전략",
+  "src": "Sanity",
+  "summary": "2025년 기점으로 AI 에이전트가 효율화 도구에서 경쟁 우위 원천으로 전환됐다는 연간 보고서. 헬스케어·리테일·금융·사이버보안 분야 실제 도입 사례와 멀티스텝 에이전틱 시스템 전망 수록.",
+  "svcs": "Sanity / Agentforce",
+  "links": [
+   "https://cdn.sanity.io/files/599r6htc/regionalized/179e69accabf419120f943d0244ff1c4580400ee.pdf",
+   "https://www.sanity.io"
+  ]
+ },
+ {
+  "id": 52,
+  "title": "Zuddl — B2B 이벤트 통합 관리 플랫폼 (AI 에이전트 내장)",
+  "url": "https://www.zuddl.com",
+  "cat": "비즈니스/마케팅",
+  "tag": "도구",
+  "src": "zuddl.com",
+  "summary": "컨퍼런스·웨비나·현장 이벤트를 하나의 플랫폼으로. 등록·체크인·배지·연사 포털·가상 스트리밍·분석 전 과정 커버. AI 에이전트 기능으로 반복 작업 자동화. G2 Spring 2026 Leader.",
+  "svcs": "Zuddl / HubSpot / Salesforce",
+  "links": [
+   "https://www.zuddl.com"
+  ]
+ },
+ {
+  "id": 53,
+  "title": "빌더스소셜클럽 — Claude Code 실전 플러그인 5가지",
+  "url": "https://builderssocialclub.xyz/blog/claude-code-essential-plugins-guide",
+  "cat": "기술/개발",
+  "tag": "AI 도구",
+  "src": "builderssocialclub.xyz",
+  "summary": "Superpowers·frontend-design·code-review·Security Review·Claude-Mem 5가지 플러그인의 설치법·실전 명령어·함께 쓰는 순서를 공식 자료 기준으로 정리한 한국어 가이드.",
+  "svcs": "Claude Code / Superpowers / frontend-design / Claude-Mem",
+  "links": [
+   "https://builderssocialclub.xyz/blog/claude-code-essential-plugins-guide"
+  ]
+ },
+ {
+  "id": 54,
+  "title": "Google DESIGN.md — 코딩 에이전트용 디자인 시스템 포맷 ⭐26.1K",
+  "url": "https://github.com/google-labs-code/design.md",
+  "cat": "디자인/UX",
+  "tag": "AI 도구",
+  "src": "GitHub",
+  "summary": "YAML front matter(머신 리더블 토큰) + Markdown 본문(디자인 철학) 두 레이어 구조의 DESIGN.md 포맷 스펙. lint·diff·export CLI 제공. WCAG 대비율 검사, Tailwind v3/v4·DTCG 포맷 내보내기 지원.",
+  "svcs": "Google Labs / Stitch",
+  "links": [
+   "https://github.com/google-labs-code/design.md",
+   "https://stitch.withgoogle.com/docs/design-md/specification"
+  ]
+ },
+ {
+  "id": 55,
+  "title": "UI/UX Pro Max Skill v2.0 — AI 디자인 인텔리전스 스킬 ⭐108K",
+  "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+  "cat": "기술/개발",
+  "tag": "AI 도구",
+  "src": "GitHub",
+  "summary": "멀티 플랫폼 UI/UX 빌드를 위한 디자인 인텔리전스 AI 스킬. 192개 제품 유형·84 UI 스타일·192 컬러 팔레트·74 폰트 페어링·161개 산업별 추론 규칙으로 완전한 디자인 시스템 자동 생성.",
+  "svcs": "UI/UX Pro Max / Claude Code / Cursor / Antigravity",
+  "links": [
+   "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+   "https://uupm.cc"
+  ]
+ },
+ {
+  "id": 63,
+  "title": "비주얼 인터랙션 GitHub 레포 3종 — GSAP·Liquid Logo·Liquid Glass",
+  "url": "https://github.com/greensock/gsap",
+  "cat": "기술/개발",
+  "tag": "도구",
+  "src": "@thehosooyoo",
+  "summary": "GSAP(업계 표준 웹 애니메이션), Liquid Logo(메탈 크롬 이펙트 SVG 로고 애니메이션), Liquid Glass JS(애플 비전OS 스타일 굴절·블러·빛 반사 이펙트) 3종 큐레이션.",
+  "svcs": "GSAP / Paper Design / Liquid Glass JS",
+  "links": [
+   "https://github.com/greensock/gsap",
+   "https://github.com/paper-design/liquid-logo",
+   "https://github.com/dashersw/liquid-glass-js"
+  ]
+ },
+ {
+  "id": 64,
+  "title": "디자이너 필수 레퍼런스 사이트 TOP 5",
+  "url": "https://the-brandidentity.com",
+  "cat": "디자인/UX",
+  "tag": "브랜딩 참고",
+  "src": "@senatomorrow",
+  "summary": "The Brand Identity(브랜딩 케이스 스터디+인터뷰), BP&O(아이덴티티·패키지 디자인 분석), Savee(디자이너 큐레이션 무드보드), DIELINE(패키지 디자인 트렌드), Cosmos(비주얼 레퍼런스·AI 이미지 숨김) 5종.",
+  "svcs": "The Brand Identity / BP&O / Savee / DIELINE / Cosmos",
+  "links": [
+   "https://the-brandidentity.com",
+   "https://bpando.org",
+   "https://savee.com",
+   "https://thedieline.com",
+   "https://www.cosmos.so"
+  ]
+ },
+ {
+  "id": 65,
+  "title": "사이트 디자인 치트키 프롬프트 라이브러리 4종",
+  "url": "https://motionsites.ai",
+  "cat": "기술/개발",
+  "tag": "AI 도구",
+  "src": "큐레이션",
+  "summary": "MotionSites AI(3D 웹사이트 프롬프트), GetLayers(211개 템플릿·3D씬·배경 라이브러리, MCP 지원), PromptSites(Lovable 기반 디자인 프롬프트 컬렉션), Design-isms(49개 디자인 스타일 시각적 레퍼런스 보드) 4종.",
+  "svcs": "MotionSites AI / GetLayers / PromptSites / Design-isms",
+  "links": [
+   "https://motionsites.ai",
+   "https://www.getlayers.ai",
+   "https://promptsitess.lovable.app",
+   "https://lidge-jun.github.io/design-isms/"
+  ]
+ },
+ {
+  "id": 66,
+  "title": "바이브 코딩 가이드 — 개발자 툴 모음 5편 시리즈",
+  "url": "https://vibecoding-fptrskuq.manus.space",
+  "cat": "기술/개발",
+  "tag": "AI 도구",
+  "src": "Manus Space",
+  "summary": "Manus AI가 제작한 바이브 코딩 실전 툴 큐레이션 사이트. 디자인 영감·UI 컴포넌트·테크 스택·디자인 시스템·모션 5개 테마 시리즈.",
+  "svcs": "Manus AI",
+  "links": [
+   "https://vibecoding-fptrskuq.manus.space"
+  ]
+ },
+ {
+  "id": 67,
+  "title": "PatternFlow — 이미지 기반 비주얼 패턴 생성기",
+  "url": "https://patternconstructor.base44.app",
+  "cat": "디자인/UX",
+  "tag": "도구",
+  "src": "base44.app",
+  "summary": "업로드한 이미지를 기반으로 독창적인 비주얼 패턴을 생성하고 SVG·PNG·JPG로 내보내는 웹 도구. Base44 AI 앱 빌더로 제작. 브랜드 패턴·배경 패턴 제작 활용.",
+  "svcs": "PatternFlow / Base44",
+  "links": [
+   "https://patternconstructor.base44.app"
+  ]
+ },
+ {
+  "id": 68,
+  "title": "Notefolio 큐레이션 — 디자이너 필수 뉴스레터 7종",
+  "url": "https://notefolio.net",
+  "cat": "디자인/UX",
+  "tag": "뉴스레터",
+  "src": "@notefolio",
+  "summary": "It's Nice That(창작 플랫폼 주간), Tobias Van Schneider(Google·Spotify 협업 디자이너), Logoarchive(로고 역사·철학), Sidebar(매일 5개 인사이트), Identity Designed(브랜드 디자인 전 과정), Creative Boom(10년+ 창작 프로젝트), 노폴레터(한국 디자인 트렌드) 7종.",
+  "svcs": "It's Nice That / Tobias Van Schneider / Logoarchive / Sidebar / Identity Designed / Creative Boom / 노폴레터",
+  "links": [
+   "https://www.itsnicethat.com",
+   "https://www.vanschneider.com/newsletter",
+   "https://sidebar.io",
+   "https://identitydesigned.com",
+   "https://www.creativeboom.com",
+   "https://notefolio.net"
+  ]
+ },
+ {
+  "id": 69,
+  "title": "피그마스터 — Design.md 완전 정복 가이드",
+  "url": "https://wandering-wolfberry-f8e.notion.site/Design-md-3bf02817451e805b8405e047ecb25939",
+  "cat": "디자인/UX",
+  "tag": "AI 도구",
+  "src": "피그마스터 Notion",
+  "summary": "Google Labs의 design.md 스펙 한국어 완전 정리. YAML 프론트매터(머신 파싱 토큰)+Markdown 본문(디자인 의도) 2레이어 구조. 만드는 3가지 방법: ①최소 토큰 역추출+LLM ②Figma MCP / Stitch / CLI ③외부 디자인 시스템 복제. 토큰 이름에 의도를 담는 것이 핵심.",
+  "svcs": "Figma MCP / Google Stitch / Meta Astryx / getdesign.md / getdesign.kr",
+  "links": [
+   "https://wandering-wolfberry-f8e.notion.site/Design-md-3bf02817451e805b8405e047ecb25939",
+   "https://stitch.withgoogle.com/docs/design-md/overview",
+   "https://getdesign.md",
+   "https://www.getdesign.kr",
+   "https://astryx.atmeta.com"
+  ]
+ },
+ {
+  "id": 70,
+  "title": "Refero Styles — AI 에이전트용 DESIGN.md 라이브러리 2,000개+",
+  "url": "https://styles.refero.design",
+  "cat": "디자인/UX",
+  "tag": "AI 도구",
+  "src": "styles.refero.design",
+  "summary": "주요 프로덕트 웹사이트의 DESIGN.md를 2,000개+ 큐레이션. Cursor·Claude Code·Codex·v0·Lovable에서 바로 사용. Refero MCP로 AI 코딩 에이전트가 실제 제품 화면을 검색·학습 가능.",
+  "svcs": "Refero Styles / Refero MCP",
+  "links": [
+   "https://styles.refero.design",
+   "https://refero.design/mcp"
+  ]
+ },
+ {
+  "id": 71,
+  "title": "Componentry — 애니메이션 React UI 컴포넌트 라이브러리",
+  "url": "https://componentry.dev",
+  "cat": "기술/개발",
+  "tag": "도구",
+  "src": "componentry.dev",
+  "summary": "Tailwind CSS·TypeScript·Framer Motion으로 구축된 아름다운 애니메이션 React UI 컴포넌트. 스타일과 모션이 이미 처리된 상태로 제공. Vercel OSS 지원. MCP 서버 연동.",
+  "svcs": "Componentry / Tailwind CSS / Framer Motion / Vercel",
+  "links": [
+   "https://componentry.dev"
+  ]
+ },
+ {
+  "id": 72,
+  "title": "Skiper UI — shadcn/ui 언커먼 컴포넌트 106개+",
+  "url": "https://skiper-ui.com",
+  "cat": "기술/개발",
+  "tag": "도구",
+  "src": "skiper-ui.com",
+  "summary": "shadcn CLI 3.0으로 바로 설치 가능한 비범한 컴포넌트 106개+. 무료 24개+프리미엄 82개. Dynamic Island·Vercel Tooltip·Image Cursor Trail 등 고급 인터랙션. Tailwind·Next.js·Motion.dev 기반.",
+  "svcs": "Skiper UI / shadcn / Tailwind / Next.js",
+  "links": [
+   "https://skiper-ui.com"
+  ]
+ },
+ {
+  "id": 73,
+  "title": "Hallmark — AI 안티슬롭 디자인 스킬 ⭐12.3K (by Together AI)",
+  "url": "https://github.com/Nutlope/hallmark",
+  "cat": "기술/개발",
+  "tag": "AI 도구",
+  "src": "GitHub",
+  "summary": "Claude Code·Cursor·Codex용 AI 슬롭 방지 디자인 스킬. 20가지 테마 자동 선택, 57개 슬롭 테스트 게이트 통과 후 결과물 반환. audit(점수화)·redesign(구조 재설계)·study(DNA 추출→design.md 생성) 커맨드 지원.",
+  "svcs": "Hallmark / Together AI / Claude Code / Cursor / Codex",
+  "links": [
+   "https://github.com/Nutlope/hallmark",
+   "https://www.usehallmark.com"
+  ]
+ },
+ {
+  "id": 74,
+  "title": "레이디러너 — 디자이너가 AI로 디자인 툴 직접 만드는 트렌드",
+  "url": "https://theladylearner.com/4252/",
+  "cat": "디자인/UX",
+  "tag": "브랜딩 참고",
+  "src": "theladylearner.com",
+  "summary": "디자이너가 AI로 셰이더·패턴·3D 효과 등 마이크로 툴을 직접 제작하는 트렌드 분석. Figma Make vs Claude Code·Cursor 바이브 코딩 두 갈래. Calendly Patternly·Wix Brik처럼 브랜딩 자산·비즈니스로 발전하는 사례 소개.",
+  "svcs": "INKDRUM / Design Minis / Brik (Wix) / Patternly (Calendly) / Figma Make / 레이디러너",
+  "links": [
+   "https://theladylearner.com/4252/",
+   "https://www.inkdrum.app",
+   "https://brik.space"
+  ]
+ },
+ {
+  "id": 75,
+  "title": "Orbal — 말하며 화면에 그려 코딩 에이전트에 전달 (Mac)",
+  "url": "https://orbal.app",
+  "cat": "기술/개발",
+  "tag": "AI 도구",
+  "src": "orbal.app",
+  "summary": "말하면서 화면을 마킹하면 마크별 음성+캡처가 .orbal 파일로 저장돼 Claude Code·Codex·Cursor에 전달돼요. um·uh 자동 제거, 'scratch that' 자기수정 지원. macOS 26 전용, 베타 무료.",
+  "svcs": "Claude Code / Codex / Cursor / Cerebras",
+  "links": [
+   "https://orbal.app",
+   "https://orbal.app/releases/Orbal-0.15.dmg"
+  ]
+ },
+ {
+  "id": 76,
+  "title": "Abduzeedo — 디자인 인스피레이션 아카이브 (2006~)",
+  "url": "https://abduzeedo.com",
+  "cat": "디자인/UX",
+  "tag": "레퍼런스",
+  "src": "abduzeedo.com",
+  "summary": "2006년부터 운영된 글로벌 디자인 사이트. 브랜딩·타이포·패키지·웹·모션·일러스트·3D 등 17개 카테고리를 케이스 스터디 중심으로 매일 업데이트.",
+  "svcs": "Abduzeedo",
+  "links": [
+   "https://abduzeedo.com",
+   "https://abduzeedo.com/tags/branding",
+   "https://abduzeedo.com/tags/ux"
+  ]
+ },
+ {
+  "id": 77,
+  "title": "디자인 레퍼런스 아카이브 8종",
+  "url": "https://anothergraphic.org",
+  "cat": "디자인/UX",
+  "tag": "레퍼런스",
+  "src": "큐레이션",
+  "summary": "Another Graphic(타이포 그래픽), Are.na(비주얼 리서치), Film Grab(영화 스틸), Fonts In Use(폰트 사용 사례), Frameset(영화·TV 프레임 검색, 월 10회 무료), Public.work(퍼블릭 도메인 이미지), Search System(디자인 시스템 검색), Site of Sites(웹 갤러리 604개+).",
+  "svcs": "Another Graphic / Are.na / Film Grab / Fonts In Use / Frameset / Public.work / Search System / Site of Sites",
+  "links": [
+   "https://anothergraphic.org",
+   "https://www.are.na/explore",
+   "https://film-grab.com",
+   "https://fontsinuse.com",
+   "https://frameset.app/search",
+   "https://public.work",
+   "https://searchsystem.co",
+   "https://siteofsites.co"
+  ]
+ },
+ {
+  "id": 78,
+  "title": "롤스토리 — 사진→그레인 일러스트 ChatGPT 프롬프트 (v1)",
+  "url": "https://rollstory.tistory.com/314",
+  "cat": "기술/개발",
+  "tag": "AI 도구",
+  "src": "rollstory.tistory.com",
+  "summary": "사진 1장을 기하학 색면+잉크 그레인 질감의 에디토리얼 캐릭터 포스터(4:5)로 바꾸는 ChatGPT 프롬프트. 6색 팔레트 지정.",
+  "svcs": "ChatGPT",
+  "links": [
+   "https://rollstory.tistory.com/314"
+  ]
+ },
+ {
+  "id": 79,
+  "title": "롤스토리 — 사진→크레용 드로잉 ChatGPT 프롬프트 (v2)",
+  "url": "https://rollstory.tistory.com/316",
+  "cat": "기술/개발",
+  "tag": "AI 도구",
+  "src": "rollstory.tistory.com",
+  "summary": "사진을 검정 선+코발트 블루·주홍 3색의 크레용 드로잉(3:4)으로 바꾸는 프롬프트. v1(그레인)과 다른 스타일.",
+  "svcs": "ChatGPT",
+  "links": [
+   "https://rollstory.tistory.com/316",
+   "https://rollstory.tistory.com/314"
+  ]
+ },
+ {
+  "id": 80,
+  "title": "Claude for Microsoft 365 — Excel·PPT·Word·Outlook 안의 Claude",
+  "url": "https://claude.com/ko/claude-for-microsoft-365",
+  "cat": "비즈니스/마케팅",
+  "tag": "업무 도구",
+  "src": "claude.com",
+  "summary": "오피스 앱 사이드바에서 Claude가 작동하고 앱 간 컨텍스트가 이어져요. 기존 서식을 유지하고 모든 편집은 승인 후 반영. Excel·PPT·Word는 유료 플랜 정식, Outlook은 베타.",
+  "svcs": "Excel / PowerPoint / Word / Outlook / Bedrock / Vertex AI / Microsoft Foundry",
+  "links": [
+   "https://claude.com/ko/claude-for-microsoft-365",
+   "https://claude.com/ko/skills",
+   "https://claude.com/ko/connectors"
+  ]
+ },
+ {
+  "id": 81,
+  "title": "놀라울 만큼 튼튼한 내 사진 관리 시스템 (Immich 버전)",
+  "url": "https://news.hada.io/topic?id=26297",
+  "cat": "기술/개발",
+  "tag": "셀프호스팅",
+  "src": "GeekNews",
+  "summary": "앨범·위치·즐겨찾기 변경을 DB가 아닌 사진 파일 EXIF에 직접 기록해 장기 보존에 유리한 구조. Immich 외부 라이브러리+API+Elodie 조합. 설정 난이도 높음(저자 2주 소요).",
+  "svcs": "Immich / Elodie / Synology NAS / Dropbox",
+  "links": [
+   "https://news.hada.io/topic?id=26297",
+   "https://github.com/jmathai/elodie",
+   "https://github.com/jmathai/immich-exif"
+  ]
+ },
+ {
+  "id": 82,
+  "title": "16만 크리에이터가 갈아탄 AI 툴 TOP 3 (7개 영역)",
+  "url": "",
+  "cat": "기술/개발",
+  "tag": "AI 도구",
+  "src": "SNS 캡션",
+  "summary": "영역별 1~3위 모음(게시자 주장, 근거 미확인). 에이전트·레퍼런스 수집·기획/글쓰기·이미지·영상 생성·영상 편집·오디오. 막히는 단계 1개만 골라 먼저 써보라는 조언.",
+  "svcs": "피클 / Muse / Claude Duet / Nano Banana / Seedance / Kling / CapCut / ElevenLabs",
+  "links": []
+ },
+ {
+  "id": 83,
+  "title": "Immich — 셀프호스팅 사진·영상 서버 (설치 요약)",
+  "url": "https://immich.app",
+  "cat": "기술/개발",
+  "tag": "셀프호스팅",
+  "src": "캡션",
+  "summary": "램 6GB 이상 PC·NAS에 Docker로 설치. 시놀로지·트루나스 가이드 있음. 얼굴·장소로 사진 검색, 데모 사이트 제공.",
+  "svcs": "Immich / Docker / Synology / TrueNAS",
+  "links": [
+   "https://immich.app",
+   "http://demo.immich.app"
+  ]
+ },
+ {
+  "id": 84,
+  "title": "Hopglade — 내 기기를 암호화 사설망으로 묶는 메시 네트워크 (베타)",
+  "url": "https://hopglade.unbundio.com",
+  "cat": "기술/개발",
+  "tag": "셀프호스팅",
+  "src": "hopglade.unbundio.com",
+  "summary": "NAS·서버·노트북·폰을 포트 개방 없이 연결. 직접 연결 실패 시 5초 내 릴레이 전환(릴레이는 홍콩 1곳). Free는 기기 수 제한 없음, Plus 월 $0.90. 기기별 접근 제어는 아직 없음.",
+  "svcs": "Hopglade / ssh / SMB",
+  "links": [
+   "https://hopglade.unbundio.com",
+   "https://hopglade.unbundio.com/pricing"
+  ]
+ },
+ {
+  "id": 85,
+  "title": "cheerMeNow — QR로 참여하는 휴대폰 응원 카드섹션",
+  "url": "https://cheermenow.ktreesolution.com",
+  "cat": "비즈니스/마케팅",
+  "tag": "이벤트 도구",
+  "src": "cheermenow.ktreesolution.com",
+  "summary": "관객 휴대폰 화면을 모아 카드섹션을 만드는 서비스. 앱·로그인 없이 QR 참여, 좌석형 지원. 50명까지 무료, 300명 9,900원~5,000명 89,000원.",
+  "svcs": "QR 코드",
+  "links": [
+   "https://cheermenow.ktreesolution.com",
+   "https://cheermenow.ktreesolution.com/demo"
+  ]
+ },
+ {
+  "id": 86,
+  "title": "microsoft/markitdown — 파일을 Markdown으로 변환",
+  "url": "https://github.com/microsoft/markitdown",
+  "cat": "기술/개발",
+  "tag": "문서 변환",
+  "src": "GitHub",
+  "summary": "PDF·PPT·Word·Excel·이미지·오디오·HTML 등을 구조를 살려 Markdown으로 변환(LLM 전처리용). pip install 'markitdown[all]', Python 3.10~3.14. MCP 서버(markitdown-mcp) 제공.",
+  "svcs": "PyPI / Docker / Azure Document Intelligence / MCP",
+  "links": [
+   "https://github.com/microsoft/markitdown",
+   "https://pypi.org/project/markitdown"
+  ]
+ },
+ {
+  "id": 87,
+  "title": "Orca — AI 코딩 에이전트 병렬 실행 ADE (오픈소스)",
+  "url": "https://orca.dev",
+  "cat": "기술/개발",
+  "tag": "AI 도구",
+  "src": "orca.dev",
+  "summary": "작업마다 격리된 git worktree에서 Claude Code·Codex·Gemini 등 27개+ CLI 에이전트를 병렬 실행. 내장 브라우저·디자인 모드·SSH 원격 실행. 무료 오픈소스, 에이전트 구독은 별도.",
+  "svcs": "Claude Code / Codex / Gemini / Cursor / Slack / Linear",
+  "links": [
+   "https://orca.dev",
+   "https://github.com/stablyai/orca"
+  ]
+ },
+ {
+  "id": 88,
+  "title": "Cinematic Footer — Framer 푸터 컴포넌트 (Mattoel)",
+  "url": "https://mattoel.com/components/cinematic-footer",
+  "cat": "디자인/UX",
+  "tag": "UI 컴포넌트",
+  "src": "mattoel.com",
+  "summary": "풍경 이미지를 쓰는 반응형 Framer 푸터. 장면 프리셋 9개+커스텀 이미지. 개인·클라이언트 작업 사용 가능, 재판매 불가.",
+  "svcs": "Framer",
+  "links": [
+   "https://mattoel.com/components/cinematic-footer"
+  ]
+ },
+ {
+  "id": 89,
+  "title": "UI 디자인 무료 리소스 4선 (outclass·apple-design·realtimecolors·60fps)",
+  "url": "https://outclass.design",
+  "cat": "디자인/UX",
+  "tag": "UI 레퍼런스",
+  "src": "캡션+사이트 확인",
+  "summary": "outclass.design(설명 한 문장→모바일 앱 화면 AI 디자인, 첫 디자인 무료·이후 월 $9), dickwu/apple-design-skill(Apple HIG 기반 리뷰 스킬, MIT), realtimecolors.com(실제 사이트에 색·폰트 적용), 60fps.design(iOS 앱 애니메이션 2,193개). 캡션의 '무료·오픈소스'는 일부만 맞아요.",
+  "svcs": "Figma / Claude Code / Tailwind",
+  "links": [
+   "https://outclass.design",
+   "https://github.com/dickwu/apple-design-skill",
+   "https://www.realtimecolors.com",
+   "https://60fps.design"
+  ]
+ },
+ {
+  "id": 90,
+  "title": "anomalyco/baku — 에이전트용 헤드리스 Blender",
+  "url": "https://github.com/anomalyco/baku",
+  "cat": "기술/개발",
+  "tag": "3D",
+  "src": "GitHub",
+  "summary": "상주 데몬+CLI+MCP로 Blender를 제어. Psychoscript(JS)로 bpy API 사용. 라이선스 표시 없음, curl|sh 설치라 스크립트 확인 필요. ⭐880.",
+  "svcs": "Blender / MCP",
+  "links": [
+   "https://github.com/anomalyco/baku"
+  ]
+ },
+ {
+  "id": 91,
+  "title": "claude-code-best-practice — Claude Code 모범 사례 허브",
+  "url": "https://github.com/shanraisshan/claude-code-best-practice",
+  "cat": "기술/개발",
+  "tag": "Claude Code",
+  "src": "GitHub",
+  "summary": "Subagents·Skills·Hooks·MCP·Plugins·Memory 등 Claude Code 개념 정리. ⭐약 68k, MIT(2026-10 스냅샷).",
+  "svcs": "Claude Code / MCP / Superpowers / gstack",
+  "links": [
+   "https://github.com/shanraisshan/claude-code-best-practice"
+  ]
+ },
+ {
+  "id": 92,
+  "title": "Meta Muse용 MCP 서버·커넥터 (Parallel 글)",
+  "url": "https://github.com/parallel-web/parallel-llms-txt/blob/HEAD/public/articles/best-mcp-servers-for-meta-muse.md",
+  "cat": "기술/개발",
+  "tag": "MCP",
+  "src": "GitHub",
+  "summary": "Muse엔 MCP 메뉴가 없고 설명하면 스킬로 저장하는 방식. 로컬 서버는 불가. 글쓴이가 Parallel사라 자사 서버를 1순위로 추천(이해관계 있음).",
+  "svcs": "Meta Muse / Notion / Todoist / Home Assistant / GitHub",
+  "links": [
+   "https://github.com/parallel-web/parallel-llms-txt/blob/HEAD/public/articles/best-mcp-servers-for-meta-muse.md"
+  ]
+ },
+ {
+  "id": 93,
+  "title": "cinematic-presentation-skill — 시네마틱 웹 슬라이드 생성 스킬",
+  "url": "https://github.com/KeyboardMaestro/cinematic-presentation-skill",
+  "cat": "디자인/UX",
+  "tag": "프레젠테이션",
+  "src": "GitHub",
+  "summary": "주제·논문·URL을 Next.js 시네마틱 슬라이드(발표자 노트·커버 영상)로 변환. 정적 HTML 내보내기, PDF 인쇄. PPTX 미지원. ⭐12 신생 레포.",
+  "svcs": "Claude Code / Codex / Next.js",
+  "links": [
+   "https://github.com/KeyboardMaestro/cinematic-presentation-skill"
+  ]
+ },
+ {
+  "id": 94,
+  "title": "nexu-io/opendesign-tv — 숏드라마·모션 코믹 제작 오픈소스",
+  "url": "https://github.com/nexu-io/opendesign-tv",
+  "cat": "브랜딩/영상",
+  "tag": "영상 생성",
+  "src": "GitHub",
+  "summary": "템플릿 210개+, 20개+ 코딩 에이전트 연동, MCP 도구 41개. 키프레임·영상·립싱크 생성+FFmpeg 마스터링. Apache-2.0. 외부 모델·비용은 미확인.",
+  "svcs": "Claude Code / Codex / Higgsfield / FFmpeg",
+  "links": [
+   "https://github.com/nexu-io/opendesign-tv"
+  ]
+ },
+ {
+  "id": 95,
+  "title": "오늘의 공짜 레이더 — 1분 참여 무료 이벤트 모음",
+  "url": "https://today-radar.github.io",
+  "cat": "비즈니스/마케팅",
+  "tag": "큐레이션",
+  "src": "today-radar.github.io",
+  "summary": "로그인 없이 1분 안에 참여 가능한 무료 이벤트를 매일 18:30 자동 수집. GitHub Pages 자동 갱신 구조 참고용.",
+  "svcs": "쿠팡 파트너스 / GitHub Pages",
+  "links": [
+   "https://today-radar.github.io"
+  ]
+ },
+ {
+  "id": 96,
+  "title": "edwardkim/rhwp — Rust+WASM HWP/HWPX 뷰어·에디터",
+  "url": "https://github.com/edwardkim/rhwp",
+  "cat": "기술/개발",
+  "tag": "HWP",
+  "src": "GitHub",
+  "summary": "한글 문서를 웹에서 읽고 쓰는 오픈소스(MIT). @rhwp/editor 임베드, SVG 렌더링, CLI. 베타 단계라 표 많은 공문서는 깨질 수 있음. IR·주총 문서의 HWP 처리 후보.",
+  "svcs": "Rust / WebAssembly / npm / MCP",
+  "links": [
+   "https://github.com/edwardkim/rhwp",
+   "https://ctrbute.com/edwardkim/rhwp/2026"
+  ]
+ },
+ {
+  "id": 97,
+  "title": "ctrbute — GitHub 저장소 연감·기여자 카드",
+  "url": "https://ctrbute.com/",
+  "cat": "기술/개발",
+  "tag": "오픈소스",
+  "src": "ctrbute.com",
+  "summary": "저장소 연감 페이지와 기여자 감사 카드를 만드는 서비스. 요금·사용법은 미확인.",
+  "svcs": "GitHub",
+  "links": [
+   "https://ctrbute.com/"
+  ]
+ },
+ {
+  "id": 98,
+  "title": "Puffy 3D icons — 무료 3D 아이콘 (CC0)",
+  "url": "https://3d-icons.pablostanley.com/",
+  "cat": "디자인/UX",
+  "tag": "에셋",
+  "src": "pablostanley.com",
+  "summary": "퍼피 스타일 3D 아이콘 32종×5각도(1,440파일). PNG·애니메이션·3D. CC0라 상업 이용·표기 불필요. 전체 약 489MB.",
+  "svcs": "CC0",
+  "links": [
+   "https://3d-icons.pablostanley.com/"
+  ]
+ },
+ {
+  "id": 99,
+  "title": "SnailSploit/Claude-Red — 공격 보안 스킬 모음",
+  "url": "https://github.com/SnailSploit/Claude-Red",
+  "cat": "기술/개발",
+  "tag": "보안",
+  "src": "GitHub",
+  "summary": "78개 스킬·23개 범주의 레드팀/펜테스트 방법론 문서(MIT, ⭐약 9.7k). 허가받은 시스템에만 사용. '가장 위험'은 과장된 표현.",
+  "svcs": "Claude Code",
+  "links": [
+   "https://github.com/SnailSploit/Claude-Red"
+  ]
+ },
+ {
+  "id": 100,
+  "title": "PC CLEAN 3.1.1 — Windows PC 정리 프로그램 (베타)",
+  "url": "https://pc-clean-yuyup1ark.pages.dev/",
+  "cat": "기술/개발",
+  "tag": "유틸리티",
+  "src": "pages.dev",
+  "summary": "중복 파일·캐시·바탕화면·다운로드 정리. 운영 주체 불명의 베타 EXE라 테스트 환경에서 먼저 써보기.",
+  "svcs": "Windows 10/11 / OneDrive",
+  "links": [
+   "https://pc-clean-yuyup1ark.pages.dev/"
+  ]
+ },
+ {
+  "id": 101,
+  "title": "google-gemini/gemini-skills — Gemini API 스킬 3종",
+  "url": "https://github.com/google-gemini/gemini-skills",
+  "cat": "기술/개발",
+  "tag": "스킬",
+  "src": "GitHub",
+  "summary": "gemini-api-dev, gemini-live-api-dev, gemini-omni-flash-api. npx skills add google-gemini/gemini-skills. Apache-2.0, ⭐4.4k. 공식 지원 제품은 아님.",
+  "svcs": "Gemini API / Claude Code / Cursor / Codex",
+  "links": [
+   "https://github.com/google-gemini/gemini-skills"
+  ]
+ },
+ {
+  "id": 102,
+  "title": "VoiceStudio — 로컬 무료 오픈소스 AI 음성·더빙 도구",
+  "url": "https://voicestudio.sh",
+  "cat": "브랜딩/영상",
+  "tag": "음성",
+  "src": "voicestudio.sh",
+  "summary": "3초 음성 클로닝, 설명 기반 음성 디자인, 영상 더빙, EPUB→오디오북, 646개 언어. 앱은 AGPL-3.0 무료, Pro($99/년)·Lifetime($199)은 상업 라이선스. 클로닝은 동의받은 목소리만.",
+  "svcs": "ElevenLabs / Docker",
+  "links": [
+   "https://voicestudio.sh",
+   "https://github.com/debpalash/VoiceStudio"
+  ]
+ },
+ {
+  "id": 103,
+  "title": "anthropics/rattle — Rust 유사 의존 타입 언어 (연구 프리뷰)",
+  "url": "https://github.com/anthropics/rattle",
+  "cat": "기술/개발",
+  "tag": "프로그래밍 언어",
+  "src": "GitHub",
+  "summary": "검증 가능한 컴파일러 목표의 연구 프리뷰. 유지보수·기여 수락 안 함, 배포용 사용 금지. Apache-2.0, ⭐18.8k. 디자이너 업무와는 거리 있음.",
+  "svcs": "Rust / LLVM / x86",
+  "links": [
+   "https://github.com/anthropics/rattle"
+  ]
+ },
+ {
+  "id": 104,
+  "title": "별점 많은 딥페이크 오픈소스 5선 (2026-12-17 기준)",
+  "url": "https://github.com/hacksider/Deep-Live-Cam",
+  "cat": "기술/개발",
+  "tag": "AI 영상",
+  "src": "캡션",
+  "summary": "Deep-Live-Cam(약 99.6k), faceswap(57.6k), FaceFusion(31.1k), DeepFaceLive(31k), DeepFaceLab(19.3k, 아카이브). 스타 수는 게시자 기준. 동의 없는 합성은 법적 책임 있음.",
+  "svcs": "GitHub",
+  "links": [
+   "https://github.com/hacksider/Deep-Live-Cam",
+   "https://github.com/deepfakes/faceswap",
+   "https://github.com/facefusion/facefusion",
+   "https://github.com/iperov/DeepFaceLive",
+   "https://github.com/iperov/DeepFaceLab"
+  ]
+ },
+ {
+  "id": 105,
+  "title": "PhotoSorter — 업로드 없이 브라우저에서 사진 분류",
+  "url": "http://photosorter.handykang.com",
+  "cat": "기술/개발",
+  "tag": "유틸리티",
+  "src": "handykang.com",
+  "summary": "폴더를 고르면 온디바이스 AI가 카테고리별로 분류, 지도·날짜별 여행 일정 생성. 요금·제작자·모델명 미확인. 원본 백업 후 사용.",
+  "svcs": "",
+  "links": [
+   "https://photosorter.handykang.com/",
+   "https://photosorter.handykang.com/guide/"
+  ]
+ },
+ {
+  "id": 106,
+  "title": "Bndrwe/bob — AI 에이전트용 3D 모델링·렌더링 엔진",
+  "url": "https://github.com/Bndrwe/bob",
+  "cat": "기술/개발",
+  "tag": "3D",
+  "src": "GitHub",
+  "summary": "Rattle 언어로 작성된 3D 엔진. GLB·STL·OBJ 내보내기, 경로 추적 렌더러. 라이선스 미표시, ⭐9 신생 레포.",
+  "svcs": "Rattle / Bazel / Blender",
+  "links": [
+   "https://github.com/Bndrwe/bob"
+  ]
+ },
+ {
+  "id": 107,
+  "title": "j-keen/TabMonitor — Android 태블릿을 Windows 보조 모니터로",
+  "url": "https://github.com/j-keen/TabMonitor",
+  "cat": "기술/개발",
+  "tag": "유틸리티",
+  "src": "GitHub",
+  "summary": "USB·Wi-Fi로 확장 화면 사용. Sunshine+가상 드라이버 설치 필요, 코드 서명 없음. GPL-3.0, ⭐0 베타.",
+  "svcs": "Sunshine / Moonlight",
+  "links": [
+   "https://github.com/j-keen/TabMonitor"
+  ]
+ },
+ {
+  "id": 108,
+  "title": "quirinal36/html-to-pptx — HTML 발표를 PPTX로 변환 (Rust)",
+  "url": "https://github.com/quirinal36/html-to-pptx",
+  "cat": "디자인/UX",
+  "tag": "프레젠테이션",
+  "src": "GitHub",
+  "summary": "표지는 편집 가능하게 추출, 본문은 영상으로 재현. PPTX 안에서 텍스트 수정은 불가(HTML 수정 후 재변환). MIT/Apache-2.0, ⭐1.",
+  "svcs": "Tauri / FFmpeg / Chrome",
+  "links": [
+   "https://github.com/quirinal36/html-to-pptx"
+  ]
+ },
+ {
+  "id": 109,
+  "title": "html-deck-skill — 보고서를 HTML 발표자료 한 파일로 (Claude Code 플러그인)",
+  "url": "https://github.com/kimjs3176-prog/html-deck-skill",
+  "cat": "디자인/UX",
+  "tag": "프레젠테이션",
+  "src": "GitHub",
+  "summary": "md·docx·hwpx·pdf 입력 지원, 테마 12종·레이아웃 20종·인포그래픽 7종. PDF/이미지 내보내기. MIT, ⭐2.",
+  "svcs": "Claude Code / Playwright / Node.js",
+  "links": [
+   "https://github.com/kimjs3176-prog/html-deck-skill"
+  ]
+ },
+ {
+  "id": 110,
+  "title": "쌤컷 (SsamCut) — 설치 없는 무료 웹 영상 편집기",
+  "url": "https://ssamtool.com/tool/cut/",
+  "cat": "브랜딩/영상",
+  "tag": "영상 편집",
+  "src": "ssamtool.com",
+  "summary": "브라우저에서 편집·자동 자막·크로마키, 워터마크 없이 MP4 내보내기. MCP 연동(베타). 영상은 서버로 보내지 않고, 프로젝트는 브라우저에 저장돼 데이터 삭제 시 사라져요.",
+  "svcs": "Claude / ChatGPT",
+  "links": [
+   "https://ssamtool.com/tool/cut/",
+   "https://ssamtool.com/tool/cut/guide/mcp/"
+  ]
+ },
+ {
+  "id": 111,
+  "title": "사람이 고른 디자인 사이트 5 (+CataLab)",
+  "url": "",
+  "cat": "디자인/UX",
+  "tag": "레퍼런스",
+  "src": "캡션(차밍스애드)",
+  "summary": "East Asian Graphics Archive, typo/graphic posters, Another Graphic, Stickers Gallery, Siteinspire, CataLab. 캡션 기준이며 URL 미제공. IR·주총 문서엔 앞의 두 곳이 새 후보.",
+  "svcs": "",
+  "links": []
+ },
+ {
+  "id": 112,
+  "title": "A7s-AI/a7s-builder — 아이디어를 Cloudflare 기반 AI 제품으로",
+  "url": "https://github.com/A7s-AI/a7s-builder",
+  "cat": "기술/개발",
+  "tag": "AI 제품 빌더",
+  "src": "GitHub",
+  "summary": "Workers·D1·R2 기반, 결제(Stripe 등)·크레딧 원장·관리자 페이지 포함. Node 24+, MCP·REST 제공. MIT, ⭐120. 한국어 문서 없음.",
+  "svcs": "Cloudflare / Stripe / MCP",
+  "links": [
+   "https://github.com/A7s-AI/a7s-builder",
+   "https://builder.a7s.ai"
+  ]
+ },
+ {
+  "id": 113,
+  "title": "논문 작성 도움 스킬 4종 (연구→작성→심사)",
+  "url": "https://github.com/Imbad0202/academic-research-skills",
+  "cat": "리서치/보고서",
+  "tag": "논문",
+  "src": "GitHub",
+  "summary": "academic-research-skills(CC BY-NC 4.0, 비상업), scientific-agent-skills(MIT, 과학 스킬 177개), DeepPaperNote(논문→옵시디언 노트), PaperJury(투고 전 심사). 스타 수는 2026-10 스냅샷 기준.",
+  "svcs": "Claude Code / Obsidian / Zotero",
+  "links": [
+   "https://github.com/Imbad0202/academic-research-skills",
+   "https://github.com/K-Dense-AI/scientific-agent-skills",
+   "https://github.com/917Dhj/DeepPaperNote",
+   "https://github.com/Spark-To-Paper-Skills/paperjury"
+  ]
+ },
+ {
+  "id": 114,
+  "title": "Claude Code 애드온 42종 — 5개 부서별 정리 + 링크",
+  "url": "https://github.com/obra/superpowers",
+  "cat": "기술/개발",
+  "tag": "Claude Code",
+  "src": "인스타 캐러셀+검색",
+  "summary": "개발·디자인·리서치·게시물 제작·오피스 5개 분류. 디자인엔 Figma·impeccable·taste-skill·emil-design-eng·Puppeteer가 바로 쓸 만해요. 이름이 같은 포크가 많아 원작자 계정 확인 필요. 호출 수치는 이미지 게시자 기준.",
+  "svcs": "Superpowers / gstack / Playwright / Figma / Remotion / HyperFrames / Notion / Ollama",
+  "links": [
+   "https://github.com/obra/superpowers",
+   "https://github.com/garrytan/gstack",
+   "https://github.com/pbakaus/impeccable",
+   "https://github.com/Leonxlnx/taste-skill",
+   "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+   "https://github.com/emilkowalski/skills",
+   "https://github.com/heygen-com/hyperframes",
+   "https://github.com/jarrodwatts/claude-hud",
+   "https://github.com/blader/humanizer",
+   "https://github.com/JuliusBrussee/caveman",
+   "https://github.com/vercel-labs/skills"
+  ]
+ },
+ {
+  "id": 115,
+  "title": "바이브코딩 디자인 퀄리티 높이는 GitHub 5선",
+  "url": "https://github.com/vercel-labs/agent-skills",
+  "cat": "디자인/UX",
+  "tag": "바이브코딩",
+  "src": "캡션+검색",
+  "summary": "OpenDesigner(캡션과 일치 미확인), Web Design Guidelines(Vercel), Emil Skills(모션·이징), Claude Talk to Figma MCP(설치 전 취약점 경고 확인), Google DESIGN.md(알파 스펙).",
+  "svcs": "Claude Code / Figma / Vercel / Tailwind",
+  "links": [
+   "https://github.com/ckryptickunal/OpenDesigner",
+   "https://github.com/vercel-labs/agent-skills",
+   "https://github.com/emilkowalski/skills",
+   "https://github.com/arinspunk/claude-talk-to-figma-mcp",
+   "https://github.com/google-labs-code/design.md"
+  ]
+ },
+ {
+  "id": 116,
+  "title": "DanielOu1208/stardive — 음성으로 조작하는 iPhone 에이전트",
+  "url": "https://github.com/DanielOu1208/stardive",
+  "cat": "기술/개발",
+  "tag": "AI 도구",
+  "src": "GitHub",
+  "summary": "Apache 2.0, ⭐521. Xcode 27+iOS 27+OpenRouter 키 필요.",
+  "svcs": "OpenRouter / Soniox / Apple Speech",
+  "links": [
+   "https://github.com/DanielOu1208/stardive"
+  ]
+ },
+ {
+  "id": 117,
+  "title": "INSPER — 한솔제지 고급지 브랜드",
+  "url": "https://m.insper.co.kr/",
+  "cat": "디자인/UX",
+  "tag": "브랜딩 참고",
+  "src": "insper.co.kr",
+  "summary": "한솔제지의 고급 종이 브랜드 사이트. 페어링 목록 페이지는 읽지 못했어요.",
+  "svcs": "",
+  "links": [
+   "https://m.insper.co.kr/"
+  ]
+ },
+ {
+  "id": 118,
+  "title": "Cinetic — Remotion·HyperFrames 기반 영상 제작",
+  "url": "https://github.com/Leonxlnx/cinetic",
+  "cat": "브랜딩/영상",
+  "tag": "영상 생성",
+  "src": "GitHub",
+  "summary": "MIT. Remotion·HyperFrames 기반. Remotion 라이선스 확인 필요, README의 Python 버전(3.10+/3.11+)·스타 수 불일치.",
+  "svcs": "Remotion / HyperFrames / ffmpeg / Claude Code / Codex / Cursor",
+  "links": [
+   "https://github.com/Leonxlnx/cinetic"
+  ]
+ },
+ {
+  "id": 119,
+  "title": "fastrepl/anarlog — 로컬 우선 회의록 앱 (구 Hyprnote)",
+  "url": "https://github.com/fastrepl/anarlog",
+  "cat": "기술/개발",
+  "tag": "AI 도구",
+  "src": "GitHub",
+  "summary": "MIT(enterprise/ 폴더는 별도 상업 라이선스). 로컬 전사는 지원 Mac에서만 확인.",
+  "svcs": "Granola / Ollama / LM Studio / Soniox / OpenRouter",
+  "links": [
+   "https://github.com/fastrepl/anarlog",
+   "https://anarlog.so/download"
+  ]
+ },
+ {
+  "id": 120,
+  "title": "funnest-charts — 트레이딩 차트 오픈소스 (Funnest Trade)",
+  "url": "https://github.com/funnest-xyz/funnest-charts",
+  "cat": "기술/개발",
+  "tag": "차트",
+  "src": "GitHub",
+  "summary": "Apache-2.0, 'Charts by Funnest' 표기 필요. 캡션의 작도·스크립트·24만 다운로드는 페이지에서 미확인.",
+  "svcs": "키움증권 / Claude Code / Cursor / Vercel / npm",
+  "links": [
+   "https://funnest.xyz/trade",
+   "https://github.com/funnest-xyz/funnest-charts",
+   "https://charts.funnest.xyz"
+  ]
+ },
+ {
+  "id": 121,
+  "title": "google-gemini/demolab — gemini-frontend-design 스킬",
+  "url": "https://github.com/google-gemini/demolab",
+  "cat": "디자인/UX",
+  "tag": "스킬",
+  "src": "GitHub",
+  "summary": "Apache 2.0. Gemini에 최적화. 수치(67%/75% 선호)는 제공사 주장.",
+  "svcs": "Gemini",
+  "links": [
+   "https://github.com/google-gemini/demolab"
+  ]
+ },
+ {
+  "id": 122,
+  "title": "oh-my-design — DESIGN.md 라이브러리",
+  "url": "https://oh-my-design.kr/ko",
+  "cat": "디자인/UX",
+  "tag": "디자인 시스템",
+  "src": "oh-my-design.kr",
+  "summary": "kwakseongjae/oh-my-design, npm oh-my-design-cli, MIT. 페이지는 DESIGN.md 621개, 캡션은 521개. /hangul은 미공개.",
+  "svcs": "npm",
+  "links": [
+   "https://oh-my-design.kr/ko",
+   "https://github.com/kwakseongjae/oh-my-design"
+  ]
+ },
+ {
+  "id": 123,
+  "title": "Logo Style — 브랜드 가이드라인 아카이브",
+  "url": "https://logo.style/brand",
+  "cat": "브랜딩/영상",
+  "tag": "브랜딩 참고",
+  "src": "logo.style",
+  "summary": "스크린샷 기준 272개 브랜드 가이드라인. 요금·운영자·포맷은 미확인.",
+  "svcs": "",
+  "links": [
+   "https://logo.style/brand"
+  ]
+ },
+ {
+  "id": 124,
+  "title": "outclass.design — 스크린샷으로 앱 디자인",
+  "url": "https://outclass.design",
+  "cat": "디자인/UX",
+  "tag": "UI 레퍼런스",
+  "src": "캡션",
+  "summary": "AI가 앱 화면을 디자인하고 편집 가능한 레이어로 Figma에 복사. 첫 디자인 무료, 이후 월 $9(앞선 확인 기준).",
+  "svcs": "Figma",
+  "links": [
+   "https://outclass.design"
+  ]
+ },
+ {
+  "id": 125,
+  "title": "21st.dev — UI 컴포넌트",
+  "url": "https://21st.dev",
+  "cat": "기술/개발",
+  "tag": "UI 컴포넌트",
+  "src": "캡션",
+  "summary": "컴포넌트 라이브러리(캡션 기준, 직접 확인 안 함).",
+  "svcs": "",
+  "links": [
+   "https://21st.dev"
+  ]
+ },
+ {
+  "id": 126,
+  "title": "Aceternity UI — 애니메이션",
+  "url": "https://aceternity.com",
+  "cat": "기술/개발",
+  "tag": "UI 컴포넌트",
+  "src": "캡션",
+  "summary": "애니메이션 컴포넌트 라이브러리(캡션 기준, 직접 확인 안 함).",
+  "svcs": "",
+  "links": [
+   "https://aceternity.com"
+  ]
+ },
+ {
+  "id": 127,
+  "title": "Mobbin — 앱 UI 영감",
+  "url": "https://mobbin.com",
+  "cat": "디자인/UX",
+  "tag": "UI 레퍼런스",
+  "src": "캡션",
+  "summary": "앱 UI 레퍼런스 사이트(캡션 기준, 직접 확인 안 함).",
+  "svcs": "",
+  "links": [
+   "https://mobbin.com"
+  ]
+ },
+ {
+  "id": 128,
+  "title": "Andrej Karpathy — Deep Dive into LLMs (YouTube)",
+  "url": "https://youtu.be/7xTGNNLPyMI",
+  "cat": "기술/개발",
+  "tag": "LLM 학습",
+  "src": "YouTube",
+  "summary": "디자이너를 위한 LLM 학습 자료 5개 중 1.",
+  "svcs": "",
+  "links": [
+   "https://youtu.be/7xTGNNLPyMI"
+  ]
+ },
+ {
+  "id": 129,
+  "title": "The Illustrated Transformer (Jay Alammar)",
+  "url": "https://jalammar.github.io/illustrated-transformer/",
+  "cat": "기술/개발",
+  "tag": "LLM 학습",
+  "src": "jalammar.github.io",
+  "summary": "LLM 학습 자료.",
+  "svcs": "",
+  "links": [
+   "https://jalammar.github.io/illustrated-transformer/"
+  ]
+ },
+ {
+  "id": 130,
+  "title": "OpenAI Cookbook",
+  "url": "https://cookbook.openai.com",
+  "cat": "기술/개발",
+  "tag": "LLM 학습",
+  "src": "cookbook.openai.com",
+  "summary": "LLM 학습 자료.",
+  "svcs": "OpenAI",
+  "links": [
+   "https://cookbook.openai.com"
+  ]
+ },
+ {
+  "id": 131,
+  "title": "Anthropic — Building effective agents",
+  "url": "https://www.anthropic.com/engineering/building-effective-agents",
+  "cat": "기술/개발",
+  "tag": "LLM 학습",
+  "src": "anthropic.com",
+  "summary": "LLM 학습 자료.",
+  "svcs": "Anthropic",
+  "links": [
+   "https://www.anthropic.com/engineering/building-effective-agents"
+  ]
+ },
+ {
+  "id": 132,
+  "title": "Google PAIR — People + AI Guidebook",
+  "url": "https://pair.withgoogle.com/guidebook",
+  "cat": "디자인/UX",
+  "tag": "LLM 학습",
+  "src": "pair.withgoogle.com",
+  "summary": "AI 제품 디자인 가이드.",
+  "svcs": "Google",
+  "links": [
+   "https://pair.withgoogle.com/guidebook"
+  ]
+ },
+ {
+  "id": 133,
+  "title": "Hugging Face LLM Course",
+  "url": "https://huggingface.co/learn/llm-course/chapter1/1",
+  "cat": "기술/개발",
+  "tag": "LLM 학습",
+  "src": "huggingface.co",
+  "summary": "LLM 학습 자료.",
+  "svcs": "Hugging Face",
+  "links": [
+   "https://huggingface.co/learn/llm-course/chapter1/1"
+  ]
+ },
+ {
+  "id": 134,
+  "title": "n8n-io/werk",
+  "url": "https://github.com/n8n-io/werk",
+  "cat": "기술/개발",
+  "tag": "자동화",
+  "src": "캡션",
+  "summary": "캡션만으로 정리(README 미확인).",
+  "svcs": "n8n",
+  "links": [
+   "https://github.com/n8n-io/werk"
+  ]
+ },
+ {
+  "id": 135,
+  "title": "Land-book — 랜딩페이지 갤러리",
+  "url": "https://land-book.com/",
+  "cat": "디자인/UX",
+  "tag": "레퍼런스",
+  "src": "land-book.com",
+  "summary": "웹 디자인 갤러리.",
+  "svcs": "",
+  "links": [
+   "https://land-book.com/"
+  ]
+ },
+ {
+  "id": 136,
+  "title": "tt-a1i/archify",
+  "url": "https://github.com/tt-a1i/archify",
+  "cat": "기술/개발",
+  "tag": "Claude Code",
+  "src": "GitHub",
+  "summary": "",
+  "svcs": "",
+  "links": [
+   "https://github.com/tt-a1i/archify"
+  ]
+ },
+ {
+  "id": 137,
+  "title": "스킬맵 — skills.hgko.dev",
+  "url": "https://skills.hgko.dev/",
+  "cat": "기술/개발",
+  "tag": "스킬",
+  "src": "skills.hgko.dev",
+  "summary": "",
+  "svcs": "",
+  "links": [
+   "https://skills.hgko.dev/"
+  ]
+ },
+ {
+  "id": 138,
+  "title": "영상 편집 스킬 7종 설치 프롬프트 (@reels_drgn)",
+  "url": "",
+  "cat": "브랜딩/영상",
+  "tag": "영상 편집",
+  "src": "Instagram 스크린샷",
+  "summary": "클로드 편집 작업용 GitHub 스킬 7개 설치 목록(스크린샷 기준).",
+  "svcs": "Claude",
+  "links": []
+ },
+ {
+  "id": 139,
+  "title": "sunkimk/pinterest-mcp — Pinterest MCP",
+  "url": "https://github.com/sunkimk/pinterest-mcp",
+  "cat": "디자인/UX",
+  "tag": "MCP",
+  "src": "GitHub",
+  "summary": "",
+  "svcs": "Pinterest / MCP",
+  "links": [
+   "https://github.com/sunkimk/pinterest-mcp"
+  ]
+ },
+ {
+  "id": 140,
+  "title": "상세페이지 제작 스킬 조합 (Impeccable + Marketing psychology)",
+  "url": "https://github.com/pbakaus/impeccable",
+  "cat": "비즈니스/마케팅",
+  "tag": "스킬",
+  "src": "캡션",
+  "summary": "Figma MCP+멀티 에이전트에 Impeccable과 marketing-psychology(coreyhaines31/marketingskills)를 조합. 캡션에 URL 없음.",
+  "svcs": "Figma MCP / Impeccable",
+  "links": [
+   "https://github.com/pbakaus/impeccable",
+   "https://github.com/coreyhaines31/marketingskills"
+  ]
+ },
+ {
+  "id": 141,
+  "title": "LewisOrton/tailremote",
+  "url": "https://github.com/LewisOrton/tailremote",
+  "cat": "기술/개발",
+  "tag": "원격 접속",
+  "src": "GitHub",
+  "summary": "",
+  "svcs": "Tailscale",
+  "links": [
+   "https://github.com/LewisOrton/tailremote",
+   "https://tailremote.com/"
+  ]
+ },
+ {
+  "id": 142,
+  "title": "Tailscale",
+  "url": "https://tailscale.com/",
+  "cat": "기술/개발",
+  "tag": "원격 접속",
+  "src": "tailscale.com",
+  "summary": "",
+  "svcs": "",
+  "links": [
+   "https://tailscale.com/"
+  ]
+ },
+ {
+  "id": 143,
+  "title": "RustDesk — 오픈소스 원격 데스크톱",
+  "url": "https://rustdesk.com",
+  "cat": "기술/개발",
+  "tag": "원격 접속",
+  "src": "rustdesk.com",
+  "summary": "",
+  "svcs": "",
+  "links": [
+   "https://rustdesk.com"
+  ]
+ },
+ {
+  "id": 144,
+  "title": "목업 사이트 5곳 (Mockup World·LS Graphics·Unblast·Mockups-Design·GraphicBurger)",
+  "url": "https://www.mockupworld.co",
+  "cat": "디자인/UX",
+  "tag": "목업",
+  "src": "캡션",
+  "summary": "LS Graphics는 유료(캡션은 무료라고 함).",
+  "svcs": "",
+  "links": [
+   "https://www.mockupworld.co",
+   "https://ls.graphics",
+   "https://unblast.com",
+   "https://mockups-design.com",
+   "https://graphicburger.com"
+  ]
+ }
+]
