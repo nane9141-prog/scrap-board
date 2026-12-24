@@ -2075,5 +2075,19 @@
   "summary": "화면을 다 만들었는데 어색하면 7가지 중 하나일 때가 많다는 캡션. ①한 단어만 다음 줄로 떨어짐: 줄은 뜻 단위로 끊고 '무료 배송'처럼 붙어야 할 말은 같은 줄에. ②관련 정보끼리 떨어짐: 간격이 모두 같으면 묶음이 안 보임, 제목과 설명은 가깝게 다른 묶음은 멀리. ③굵기가 너무 많음: 4가지면 중요한 곳이 흐려짐, 제목만 굵게 나머지는 보통. ④제목 위아래 간격이 다름: 위 32·아래 6처럼 들쑥날쑥하면 리듬이 깨짐, 8·16 같은 간격 값을 정해 맞춤. 캡션에 ⑤~⑦은 포함되지 않았어요(붙여넣기에서 잘림).",
   "svcs": "",
   "links": []
+ },
+ {
+  "id": 152,
+  "title": "Claude + VectorCraft로 AI 이미지 라벨 글자 보정",
+  "url": "https://github.com/storytold/vectorcraft",
+  "cat": "디자인/UX",
+  "tag": "AI 이미지 보정·MCP",
+  "src": "캡션 + 검색(저장소 주소)",
+  "summary": "AI로 만든 화장품 연출컷의 뭉개진 라벨을 Claude Code가 VectorCraft를 조작해 고쳤다는 사례(캡션 기준 13장). 순서: ①VectorCraft 설치 ②보정할 이미지를 Claude Code에 첨부하고 라벨 텍스트 보정 요청 ③실제 제품 라벨 디자인 데이터도 함께 첨부, 병 곡률에 맞게 휘어지도록 요청. 깨진 글자만 지우고 실제 라벨을 얹으며 손가락·목도리에 가린 부분은 원본 유지. VectorCraft는 Rust로 만든 오픈소스 벡터 편집기(MIT OR Apache-2.0)로 MCP 서버를 제공함. 미확인: 캡션의 '무료'·'13장 보정' 주장과 결과물, 라벨을 곡률에 맞춰 휘게 하는 기능이 VectorCraft에 있는지, Windows 설치 절차(소스 빌드 안내만 확인).",
+  "svcs": "VectorCraft/Claude Code",
+  "links": [
+   "https://github.com/storytold/vectorcraft"
+  ],
+  "img": "https://opengraph.githubassets.com/1/storytold/vectorcraft"
  }
 ]
