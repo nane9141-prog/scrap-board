@@ -2130,5 +2130,19 @@
    "https://blog.naver.com/bnmbi",
    "https://www.instagram.com/bu_cae_/"
   ]
+ },
+ {
+  "id": 156,
+  "title": "회사 업무용 Claude 공식 스킬 5종 (doc-coauthoring·discernment-nudge 외)",
+  "url": "https://github.com/anthropics/skills",
+  "cat": "기술/개발",
+  "tag": "Claude 스킬",
+  "src": "캡션 (M.base) + 검색 확인",
+  "summary": "anthropics/skills의 업무용 스킬 5개를 추린 캡션. ①doc-coauthoring: 제안서·기획서를 맥락 수집→구조 다듬기→독자 테스트 3단계로 같이 쓰기 ②discernment-nudge: 실질적인 답 끝에 사실 확인·추론 점검용 후속 질문 2~3개 덧붙임 ③theme-factory: 슬라이드·문서·보고서·HTML에 프리셋 10종 색·글꼴 테마 적용 또는 맞춤 테마 생성 ④canvas-design: 포스터·정적 시안을 PDF/PNG로 제작 ⑤academy-guide: Claude 사용법 질문에 Claude Academy의 강좌·튜토리얼 연결. 5개 모두 레지스트리 목록에서 존재 확인. 미확인: 각 스킬의 최신 버전·내용(검색 요약 기준), 설치 방법(캡션은 댓글 '설치'로 안내, 개별 확인 안 함). '지난번 문서 스킬' 게시물은 카드 없음.",
+  "svcs": "Claude/anthropics-skills",
+  "links": [
+   "https://github.com/anthropics/skills"
+  ],
+  "img": "https://opengraph.githubassets.com/1/anthropics/skills"
  }
 ]
