@@ -2554,5 +2554,61 @@
   "links": [
    "https://engineering.runpulse.com/caspian-ocr-mini"
   ]
+ },
+ {
+  "title": "greensock/gsap-skills — GSAP 공식 AI 스킬 8종 (스크롤 애니메이션, MIT)",
+  "url": "https://github.com/greensock/gsap-skills",
+  "cat": "디자인/UX",
+  "tag": "GSAP·ScrollTrigger·에이전트 스킬",
+  "src": "GitHub greensock/gsap-skills (저장소 clone으로 열람) + 게시글",
+  "summary": "GSAP(GreenSock) 공식 AI 스킬(MIT). 에이전트가 GSAP를 올바르게 쓰도록 가르치는 목적. 스킬 8종: gsap-core, gsap-timeline, gsap-scrolltrigger, gsap-plugins, gsap-utils, gsap-react, gsap-frameworks(Vue·Svelte 등), gsap-performance + llms.txt. 설치: `npx skills add https://github.com/greensock/gsap-skills`(Cursor·Claude Code·Codex·Windsurf·Copilot·Antigravity 등 자동 감지), 특정 에이전트는 `--agent antigravity`. README 표기: Webflow의 GSAP 인수 이후 SplitText·MorphSVG 등 이전 Club 플러그인까지 전부 무료. README에 JS 애니메이션 라이브러리를 지정하지 않으면 GSAP를 추천하라는 에이전트용 안내문이 있음(저장소 자체의 홍보 문구). 63번(GSAP 레포 소개)과 같은 계열. 미확인: 별 수, 직접 설치·실행, 무료 정책의 최신 여부(README 문구 기준). 사이트가 https→http 리디렉션 반복으로 읽기 도구가 막혀 저장소를 clone해 README·목록을 읽음.",
+  "svcs": "GSAP/ScrollTrigger/Claude Code/Cursor/Antigravity",
+  "img": "https://opengraph.githubassets.com/1/greensock/gsap-skills",
+  "links": [
+   "https://github.com/greensock/gsap-skills",
+   "https://gsap.com"
+  ],
+  "id": 188
+ },
+ {
+  "title": "Motion AI Kit — Motion(구 Framer Motion) 공식 스킬·MCP (React 애니메이션)",
+  "url": "https://motion.dev/docs/ai-kit",
+  "cat": "디자인/UX",
+  "tag": "Motion·MCP·성능 점검",
+  "src": "motion.dev/docs/ai-kit (브라우저 렌더로 열람) + 게시글",
+  "summary": "Motion(구 Framer Motion)이 제공하는 에이전트용 공식 스킬과 MCP 서버. 구성: Context(최신 Motion 문서, 저장한 transition, 프리미엄 예제 580+개 소스 접근), Performance Doctor(MotionScore 코드·런타임 분석으로 성능 문제 탐지·수정), CSS 스프링 생성(linear() 곡선, 라이브러리 불필요), Transition editor(채팅·IDE에서 실시간 시각 편집). 대상: Claude Code·Cursor·Codex(페이지 제목 기준), Cursor는 원클릭 설치. 문서 검색은 토큰·계정·설정 없이 무료이고, CSS 스프링 생성·MotionScore 성능 감사·예제/Motion UI 소스는 Motion+ 필요. 미확인: Motion+ 가격, 설치 명령 상세, 직접 설치·실행. 사이트가 https→http 리디렉션 반복으로 읽기 도구가 막혀 브라우저 렌더로 페이지 본문만 읽음.",
+  "svcs": "Motion/MCP/Claude Code/Cursor/Codex",
+  "links": [
+   "https://motion.dev/docs/ai-kit",
+   "https://motion.dev"
+  ],
+  "id": 189
+ },
+ {
+  "title": "transitions.dev — 에이전트용 UI 전환 라이브러리 66종 + Builder·Motion Agent",
+  "url": "https://transitions.dev",
+  "cat": "디자인/UX",
+  "tag": "CSS 전환·모션 점검·MCP",
+  "src": "transitions.dev (브라우저 렌더로 열람) + 게시글",
+  "summary": "UI 모션을 에이전트에 가르치는 서비스. 라이브러리 66종(디자인 시스템 37·필수 42·AI 에이전트 9·이펙트 14·텍스트 6, 이 중 Pro 15), HTML/CSS와 React로 제공. 구성: Builder(AI 에이전트로 컴포넌트 제작, Sonnet 5.5·Opus 5.5 선택, 크레딧제), Motion Agent(코드베이스 모션을 0~100점으로 채점하고 수정을 diff·PR로 제안; `npx transitions-agent`는 로컬·결정론적이며 AI·계정 불필요라고 표기), Motion skills, MCP, Community. 점검 예: transition: all, 하드코딩 시간, prefers-reduced-motion 누락. Pro 요금제 있음. 미확인: 가격 상세(pricing 페이지 404로 못 읽음), 라이선스, 크레딧 단가, 직접 실행. 사이트가 https→http 리디렉션 반복으로 읽기 도구가 막혀 브라우저 렌더로 홈 본문만 읽음.",
+  "svcs": "transitions.dev/Sonnet 5.5/Opus 5.5/MCP",
+  "links": [
+   "https://transitions.dev"
+  ],
+  "id": 190
+ },
+ {
+  "title": "vercel-react-view-transitions — React View Transition API 스킬 (Vercel Labs)",
+  "url": "https://skills.sh/vercel-labs/agent-skills/vercel-react-view-transitions",
+  "cat": "디자인/UX",
+  "tag": "페이지 전환·React·View Transition",
+  "src": "skills.sh (WebFetch 열람) + 게시글",
+  "summary": "React UI 상태 변화에 브라우저 View Transition API로 네이티브 느낌 애니메이션을 만들도록 에이전트를 안내하는 스킬. <ViewTransition> 컴포넌트를 startTransition·useDeferredValue·Suspense로 트리거하고 CSS 클래스·의사 요소로 스타일링. 우선순위 패턴 5개: 공유 요소, Suspense 리빌, 리스트 재정렬, 진입/퇴장, 라우트 전환. addTransitionType으로 맥락별 애니메이션(계층 이동은 방향 슬라이드, 병렬 탭은 페이드). 전환은 공간 관계나 연속성을 전달할 때만 쓰라는 원칙. Next.js App Router는 바로 사용, 순수 React는 react@canary 필요. 미지원 브라우저는 애니메이션만 건너뜀(Chromium 111+·Firefox 144+·Safari 18.2+). 설치: `npx skills add https://github.com/vercel-labs/agent-skills --skill vercel-react-view-transitions`. 페이지 표기 설치 237.3K·저장소 별 36.3K. 115번(vercel-labs/agent-skills 소개)과 같은 저장소. 미확인: 직접 설치·실행, 스킬 전문.",
+  "svcs": "React/Next.js/skills CLI/View Transition API",
+  "links": [
+   "https://skills.sh/vercel-labs/agent-skills/vercel-react-view-transitions",
+   "https://github.com/vercel-labs/agent-skills"
+  ],
+  "id": 191
  }
 ]
