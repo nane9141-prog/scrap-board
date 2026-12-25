@@ -2527,5 +2527,19 @@
    "https://www.threads.com/share/H5sTQnEtM",
    "https://unpkg.com/@google/stitch@0.13.0/README.md"
   ]
+ },
+ {
+  "id": 186,
+  "title": "DeskDive — 컴퓨터를 대신 조작하는 가벼운 오픈소스 에이전트 (Rust, 로컬 확인 게이트)",
+  "url": "https://github.com/lymvista/DeskDive",
+  "cat": "기술/개발",
+  "tag": "컴퓨터 사용 에이전트·Rust·오픈소스",
+  "src": "GitHub lymvista/DeskDive + 게시글",
+  "summary": "AI가 화면을 보고 마우스·키보드를 조작하게 하는 Rust 기반 오픈소스(MIT OR Apache-2.0). 구조: 진입점(UI·CLI·MCP·ACP·트레이/HUD), 안전 게이트가 있는 단일 상주 데몬, 5개 역할 추론 라우터(Speech·Brain·Decide·Motor·Verify), 데스크톱 백엔드 4종(X11·Wayland·macOS·Windows). Electron·CUDA 불필요. 모델은 DeepSeek·Gemini Live·Qwen Omni·OpenAI 호환·Anthropic·로컬 Ollama, MCP는 stdio로 도구 6개. 안전장치: 실제 마우스·키 입력 시 자동화 일시정지, Esc 두 번 또는 HUD Stop으로 중단, 위험 동작은 MCP 클라이언트가 승인할 수 없는 로컬 Confirm 클릭 필요. 저장소 표기 vs 게시글: 바이너리 저장소 표기 약 10~14MB(실측 10.2~13.8MiB)이고 게시글은 14~17MB, 캡처 <6ms는 X11 1080p 5.74ms 기준(Wayland KWin 21.24ms), 스타는 저장본 기준 4.1k(게시글: 5,688→6,122). 텔레메트리: 로컬 모드는 외부 전송 없음, API 모드는 스크린샷·프롬프트를 설정한 엔드포인트로 전송, 라이브 음성 모드는 마이크 오디오·프레임 전송. Windows 바이너리는 코드 서명 안 됨(체크섬 검증·SmartScreen 우회 안내). 미확인: 직접 설치·실행, 벤치마크 독립 검증(프로젝트 자체 측정), OpenAI Skydive와의 비교(프로젝트 자체 작성), 저장소 내용은 2026-12-20 저장본 기준.",
+  "svcs": "Rust/MCP/Ollama/DeepSeek/Claude/OpenAI Skydive",
+  "links": [
+   "https://github.com/lymvista/DeskDive"
+  ],
+  "img": "https://opengraph.githubassets.com/1/lymvista/DeskDive"
  }
 ]
