@@ -2389,5 +2389,16 @@
    "https://github.com/dkssudgo112/dynamic-immunity"
   ],
   "img": "https://opengraph.githubassets.com/1/dkssudgo112/dynamic-immunity"
+ },
+ {
+  "id": 175,
+  "title": "Opus 5.6으로 코드만으로 만든 '우주 탄생~화성 시대' 영상 (Astra 6.3 영상과 비교)",
+  "url": "",
+  "cat": "브랜딩/영상",
+  "tag": "Opus 5.6·코드 영상·Blender",
+  "src": "게시글(캡션) + 검색 확인",
+  "summary": "[게시글 설명만, 영상 링크 없음] 작성자가 Opus 5.6에 '알아서 최고 품질 영상을 만들어라'고 시켜 우주 탄생부터 인류 발전, 화성 시대까지를 담은 영상을 얻었고, 같은 방식으로 만든 Astra 6.3 영상을 '아득히 넘어선다'고 평가. 영상 AI가 아니라 코드로만 제작했다고 함. 스택: Python + Blender + PyTorch + CUDA, RTX 3080으로 렌더링. 확인된 배경: Claude Opus 5.6은 2026-12-21 출시(Sonnet 5.6과 함께), 'Astra 6.3'은 OpenAI GPT-6.3 Astra(12/11 출시)로 영상 생성 모델이 아니라 Codex에서 코드·Blender·ffmpeg로 영상을 만드는 방식(Astra 쪽 7편 실험 글 기준 편당 9~21분, API 환산 $1.39~4.33). 미확인: 영상 자체(미시청), 두 영상의 우열(작성자 주관), 프롬프트·작업 시간, 렌더 설정, 소스 공개 여부.",
+  "svcs": "Claude Opus 5.6/GPT-6.3 Astra/Blender",
+  "links": []
  }
 ]
