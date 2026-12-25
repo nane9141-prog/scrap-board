@@ -2216,5 +2216,96 @@
   "links": [
    "https://miniminiminiminin.github.io/jorip-watch/"
   ]
+ },
+ {
+  "id": 162,
+  "title": "ToolDoc — 무료 온라인 도구 228종 (tool.martius.kr)",
+  "url": "https://tool.martius.kr",
+  "cat": "기술/개발",
+  "tag": "무료 도구·Martius",
+  "src": "캡션 + 사이트 확인",
+  "summary": "브라우저에서 도는 무료 한국어 도구 228종: PDF 병합·분할·압축·OCR, HWP·Office 변환, 이미지·영상·음성 편집, 계산기(실수령액·퇴직금·대출), 개발자 도구, QR. 문서 서식 71종(DOCX·PDF·HWPX). 가입 불필요, 무료·워터마크 없음이라고 안내, PWA 오프라인 지원. 페이지가 '파일은 WebAssembly로 브라우저에서 처리되며 서버에 올리지 않는다'고 주장(미검증). AdSense 계정 ID가 있어 광고 가능성. 응원하기 링크 있음.",
+  "svcs": "Martius",
+  "links": [
+   "https://tool.martius.kr"
+  ]
+ },
+ {
+  "id": 163,
+  "title": "CertHub — 자격증 일정·CBT 모의고사 (exam.martius.kr)",
+  "url": "https://exam.martius.kr",
+  "cat": "리서치/보고서",
+  "tag": "자격증·Martius",
+  "src": "캡션 + 사이트 확인",
+  "summary": "국가기술·국가전문·민간 자격증 약 100종 검색·추천·비교. 시험 일정 약 2,600건(2026~2027), CBT 문제 약 9,800문항(자격증별 무료 샘플), 합격률 통계, 오답노트·학습 대시보드·플래너·PDF 자료. CBT는 가입 없이 시작 가능, 대시보드·오답노트는 계정이 필요할 수 있음. 표시된 응시료는 시행 기관 요금. 광고 언급 없음, 응원하기 링크 있음.",
+  "svcs": "Martius",
+  "links": [
+   "https://exam.martius.kr"
+  ]
+ },
+ {
+  "id": 164,
+  "title": "K-IFRS 검색 — 회계기준 조항 검색·열람 (kifrs.martius.kr)",
+  "url": "https://kifrs.martius.kr",
+  "cat": "리서치/보고서",
+  "tag": "회계기준·K-IFRS",
+  "src": "캡션 + 브라우저 렌더 확인",
+  "summary": "한국채택국제회계기준을 번호·제목·조항 본문으로 검색하고 주요 기준서는 한글 요약으로 읽는 무료 사이트. 홈 표기 기준 기준서 41·해석서 19·계정과목 115·가이드 52·주석 체크리스트 26·분개 사례 788. IFRS 18 손익 시뮬레이터, 회계처리 판단 트리 5종, 개정 타임라인 2023–2027, 용어집 120개, 회계·세무 차이표, 회계 계산기 7종, 결산 시즌 가이드. 가이드 최종 수정일 2026-12-20 표기. WebFetch가 리디렉션 루프로 막혀 브라우저로 직접 렌더해 확인.",
+  "svcs": "Martius",
+  "links": [
+   "https://kifrs.martius.kr"
+  ]
+ },
+ {
+  "id": 165,
+  "title": "AgroPick — 농축산·원자재 시세 대시보드 (agropick.martius.kr)",
+  "url": "https://agropick.martius.kr",
+  "cat": "리서치/보고서",
+  "tag": "원자재·농축산",
+  "src": "캡션 + 브라우저 렌더 확인",
+  "summary": "곡물·환율·유가·운임·축산물·사육두수 등 농축산·원자재 지표 37개를 보는 대시보드. 사료 원료 원가지수, 축산÷사료 원가 비율, 맞춤 배합비 원가 시뮬레이터, 월간 시황 리포트(2026년 11월), 다음 공식 일정(USDA WASDE·금통위·FOMC) 표시. 홈에 '실데이터' 표기가 있으나 지표별 출처·갱신 주기는 확인 못 함. WebFetch가 리디렉션 루프로 막혀 브라우저로 렌더해 확인.",
+  "svcs": "Martius",
+  "links": [
+   "https://agropick.martius.kr"
+  ]
+ },
+ {
+  "id": 166,
+  "title": "Tesla & AI Daily Brief — 테슬라·AI 뉴스 대시보드 (ai-daily.martius.kr)",
+  "url": "https://ai-daily.martius.kr",
+  "cat": "리서치/보고서",
+  "tag": "AI 뉴스·Tesla",
+  "src": "캡션 + 사이트 확인",
+  "summary": "Tesla·SpaceX·NVIDIA·OpenAI·Anthropic·Microsoft·Google·Meta·Palantir 9개 기업의 뉴스 83건을 모은 한국어 대시보드. Top 5, 기업별 24시간 기사 수 차트, 주제·감성·언어 필터, 북마크·즐겨찾기. 약 30분마다 갱신, 출처는 Google News RSS(RSS 피드 제공). 감성 라벨은 헤드라인 키워드 기반이라 투자 판단 아님. 가입 언급 없음, AdSense 태그 있음.",
+  "svcs": "Martius",
+  "links": [
+   "https://ai-daily.martius.kr"
+  ]
+ },
+ {
+  "id": 167,
+  "title": "라이프 대시보드 — 생활·업무 사이트 135개 모음 (life.martius.kr)",
+  "url": "https://life.martius.kr",
+  "cat": "비즈니스/마케팅",
+  "tag": "생활·업무 링크",
+  "src": "캡션 + 사이트 확인",
+  "summary": "정부24·홈택스·복지로 등 생활·업무 사이트 약 135개를 16개 카테고리로 정리한 포털. 일부 항목에 설명·가이드, 연말정산·종합소득세 시즌 가이드, 클릭 순 인기 Top 10, 즐겨찾기 퀵런치 바와 ⌘K. 본인인증이 필요한 사이트는 표시. 즐겨찾기·최근 방문은 브라우저에만 저장. 광고 언급 없음, 응원하기(litt.ly) 링크 있음.",
+  "svcs": "Martius",
+  "links": [
+   "https://life.martius.kr"
+  ]
+ },
+ {
+  "id": 168,
+  "title": "집핑(ZipPing) — 실거래가 메일 알림 (zip.martius.kr)",
+  "url": "https://zip.martius.kr",
+  "cat": "비즈니스/마케팅",
+  "tag": "부동산·알림",
+  "src": "캡션 + 사이트 확인",
+  "summary": "국토교통부 실거래가 공개 자료를 기준으로 매일 오전 8시에 신규 거래를 메일로 보내는 서비스. 지역·거래유형·가격·면적·단지 필터를 여러 개 저장, 같은 단지·면적의 직전 거래와 비교, 90일 평균, 이상치·층별 가격차 표시. 서울·경기 주요 도시의 아파트·오피스텔. 호가가 아닌 실거래 데이터. 현재 모든 기능 무료. Google·카카오·네이버 로그인(비밀번호 없음), 로그아웃 상태 미리보기 가능. AdSense ID 있음.",
+  "svcs": "Martius",
+  "links": [
+   "https://zip.martius.kr"
+  ]
  }
 ]
