@@ -2348,5 +2348,19 @@
    "https://overview.manyfast.io/snsdemo",
    "https://manyfast.io/p/_LP5_AbsFtccQ3s6Ng_Keg"
   ]
+ },
+ {
+  "id": 172,
+  "title": "muse-video-skill — AI 영상 사전기획 오픈소스 스킬 (6개 역할·38개 케이스)",
+  "url": "https://github.com/LuoJiangYong/muse-video-skill",
+  "cat": "브랜딩/영상",
+  "tag": "영상 기획·스킬·MIT",
+  "src": "github.com/LuoJiangYong/muse-video-skill + 게시글",
+  "summary": "아이디어 하나를 영상 제작 기획 패키지로 바꾸는 '가상 촬영팀' 스킬(Agent Skills 형식, SKILL.md). 역할 6개: 감독·작가·촬영(DP)·미술·VFX·사운드. 산출물: 대본(Courier 형식 HTML 내보내기), 6/9컷 스토리보드 카드(구도·조명·미술·VFX·이미지 프롬프트), 미술 방향(헥스 팔레트·스타일 레퍼런스·인물 디자인), 컷별 이미지 프롬프트와 전체 영상 프롬프트, 자막·오디오 브리프, 다운스트림 모델 호출 지침(Seedance 2.0 기준 6파트 프롬프트·레퍼런스 매핑·CLI·비용 추정). 케이스 라이브러리 38개(상업광고 25·영화 4·로고 3·쇼츠 2·기타 4)를 기법별로 색인. 영상 렌더링·합성·AI 이미지/영상 생성은 하지 않고, 렌더링은 HyperFrames·ComfyUI·Kling·Volcano Engine 등 다른 도구에 넘김. 설치: 에이전트 스킬 폴더에 clone(Claude Code·Hermes Agent 경로 예시) 또는 hermes skills install muse-video-skill. MIT, 별 361·포크 67, v0.36.7(개발 중 표기). 미확인: 실제 기획 품질, 한국어 지원, 12/8 이후 변경(조회본은 12/8 저장본).",
+  "svcs": "Agent Skills/Claude Code/Seedance",
+  "links": [
+   "https://github.com/LuoJiangYong/muse-video-skill"
+  ],
+  "img": "https://opengraph.githubassets.com/1/LuoJiangYong/muse-video-skill"
  }
 ]
