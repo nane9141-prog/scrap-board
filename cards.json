@@ -2320,5 +2320,19 @@
   "links": [
    "https://taehyeonglim.github.io/vibe-noob-escape/"
   ]
+ },
+ {
+  "id": 170,
+  "title": "kordoc — HWP·HWPX·PDF를 마크다운으로 바꾸는 한국 문서 파서 (MCP·플러그인)",
+  "url": "https://github.com/chrisryugj/kordoc",
+  "cat": "기술/개발",
+  "tag": "HWP·MCP·문서 파싱",
+  "src": "github.com/chrisryugj/kordoc + 게시글",
+  "summary": "한국 문서(HWP 3.x/5.x, HWPX, HWPML, PDF, XLS/XLSX, DOCX, PPTX, 이미지)를 한컴오피스 없이 마크다운·구조화 데이터로 변환하는 오픈소스(MIT). 라이브러리·CLI·MCP 서버 형태. OCR, RAG용 청킹, 서식 채우기, 문서 비교(diff), 린트, 마크다운→HWPX 생성 지원. 설치: npm install kordoc(Node 20+) 또는 npx kordoc <파일>, npx -y kordoc setup으로 Claude Desktop·Claude Code·Cursor·Codex 등에 MCP 등록(도구 18개). Claude Code 플러그인(/plugin marketplace), Python·Java SDK 표기. 별 약 2.7k, 최신 릴리스 4.24.1(2026-10-21 기준 저장본). 미확인: 'ChatGPT 공식 플러그인 등재'(저장소엔 언급 없음, 확인된 플러그인은 Claude Code용), 12/25 현재 최신 상태, 변환 품질.",
+  "svcs": "kordoc/MCP/HWP",
+  "links": [
+   "https://github.com/chrisryugj/kordoc"
+  ],
+  "img": "https://opengraph.githubassets.com/1/chrisryugj/kordoc"
  }
 ]
