@@ -2375,5 +2375,19 @@
   "links": [
    "https://github.com/Bonvoyez/filessok"
   ]
+ },
+ {
+  "id": 174,
+  "title": "Dynamic Immunity — 스스로 방어 규칙을 만드는 런타임 보안 에이전트 (프리릴리스, Apache-2.0)",
+  "url": "https://github.com/dkssudgo112/dynamic-immunity",
+  "cat": "기술/개발",
+  "tag": "보안·AI 에이전트·오픈소스",
+  "src": "github.com/dkssudgo112/dynamic-immunity + 게시글",
+  "summary": "웹 서비스·AI 에이전트·기업 시스템용 런타임 방어 엔진(프리릴리스). 로컬 Python 엔진(선택적 Rust edge)이 요청·툴 호출을 실행 전에 검사하고 클라이언트·세션별 위험도를 normal→watch→quarantine→blocked 단계로 추적. 로컬 학습기가 사고와 정상 업무를 가르는 조건을 찾고(모델 연결 없이 동작), AI 방어자가 사고 이력을 보고 '항체'라 부르는 규칙을 제안, 실제 트래픽에 반영하기 전 과거 사고 재생·관찰을 거침. 자기 개선: 학습기의 새 버전을 쓰고 평가하는 연구 모델(제한적). 어댑터: nginx·리버스 프록시, Claude Code hooks·MCP, PostgreSQL·MySQL, Git/Gerrit/Jenkins, Guacamole, Envoy, Kubernetes admission, OpenTelemetry 등. 근거 수준은 제각각이고 Azure Virtual Desktop은 API 픽스처 수준. 설치: Python 3.10+, clone 후 pip install -e ., immunity demo all, 기본 모드 enforce(테스트 시스템은 observe 권장). 벤치마크는 전부 합성 데이터: 사고 2,880건 중 75.00% 탐지, 69.69% 후속 조치 차단, 정상 업무 중단 0건(실환경 예측 불가라고 명시), 사이트 검사 중앙값 27.71µs. 한계: HTTP 본문은 앞 64KiB만 검사, 부하 시 대기 예산 초과 요청이 통과할 수 있음, 학습·평가가 같은 시나리오 계열이라 수치가 낙관적일 수 있음, 연결한 모델에 사고 맥락 전달, 감사 로그로 작업을 되돌릴 수 없음. 라이선스 Apache-2.0(선택적 Linux 드라이버 GPL-2.0-only), 커밋 134·별 27(12/13 저장본). 미확인: 작성자 소속 주장, 실환경 성능·오탐, 게시글의 'RSI' 표현(페이지는 용어 풀이 없음), 보안 감사 여부.",
+  "svcs": "Python/Rust/MCP/Kubernetes",
+  "links": [
+   "https://github.com/dkssudgo112/dynamic-immunity"
+  ],
+  "img": "https://opengraph.githubassets.com/1/dkssudgo112/dynamic-immunity"
  }
 ]
