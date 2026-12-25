@@ -2414,5 +2414,18 @@
    "https://github.com/referodesign/refero_skill"
   ],
   "img": "https://opengraph.githubassets.com/1/referodesign/refero_skill"
+ },
+ {
+  "id": 177,
+  "title": "bikearoundseoul — 겨울밤 서울을 따릉이로 달리는 3D 웹 (Opus 5.6로 제작)",
+  "url": "https://rideseoul.asapai.co.kr",
+  "cat": "기술/개발",
+  "tag": "3D 웹·바이브코딩·서울",
+  "src": "브라우저 직접 열람 + 게시글",
+  "summary": "'눈 쌓인 겨울밤, 서울 하늘에서 내려와 따릉이를 타고 골목을 달려 보세요'라는 3D 웹 체험(PC 접속 안내). 열어 보니 안개 낀 보랏빛 밤하늘 아래 한강과 도로망이 빛나는 서울 3D 지도가 나오고 '서울을 그리는 중' 로딩 후 '서울자전거 따릉이' 반납 안내 UI가 표시됨. 지도 출처 표기: OpenStreetMap. 게시글 설명: bikearoundnyc를 보고 만들었고 3일 걸림, 대부분 Opus 5.6으로 제작, 행인 말소리는 Muse, 일부 전광판은 ChatGPT image 사용. 미확인: 조작법·실제 플레이 감, 성능 요구 사양, 제작 도구 비율(게시글 주장), 소스 공개 여부. 도메인이 https→http 리디렉션 반복으로 읽기 도구가 막혀 브라우저로 로딩 화면까지만 확인.",
+  "svcs": "Opus 5.6/OpenStreetMap/ChatGPT image/Muse",
+  "links": [
+   "https://rideseoul.asapai.co.kr"
+  ]
  }
 ]
