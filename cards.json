@@ -2203,5 +2203,18 @@
    "https://uiarc.dev/pricing"
   ],
   "img": "https://opengraph.githubassets.com/1/kuratlielia/uiarc"
+ },
+ {
+  "id": 161,
+  "title": "조립 · 어셈블리로 만든 시계 (AI에게 '어셈블리만으로 놀라게 할 사이트'를 시킨 결과)",
+  "url": "https://miniminiminiminin.github.io/jorip-watch/",
+  "cat": "기술/개발",
+  "tag": "어셈블리·WebAssembly·AI 생성",
+  "src": "페이지 직접 열람(브라우저 렌더) + 게시글",
+  "summary": "'어셈블리'를 '조립'이라는 뜻으로 풀어, 기계식 시계를 부품 단위로 분해해 보여주는 인터랙티브 페이지. 부품 목록(태엽통·이스케이프 휠·밸런스 휠 등)을 눌러 확대, 끌어서 회전, 속도 조절. 페이지 설명에 따르면 부품 하나를 함수 하나로 썼고 '부품 114개, 명령어 19,877개'이며 자기 실행 파일을 풀어 읽어 보여줌. 렌더 시 blob 리소스 로드와 WebAssembly 사용 흔적은 확인했으나 디컴파일은 안 함. 미확인: 만든 모델('오퍼스 5.6'은 게시글 주장, 페이지엔 모델 정보 없음), 실제 프롬프트, 숫자(114/19,877) 검증, 소스 공개 여부.",
+  "svcs": "WebAssembly/GitHub Pages",
+  "links": [
+   "https://miniminiminiminin.github.io/jorip-watch/"
+  ]
  }
 ]
