@@ -11,7 +11,8 @@
   "links": [
    "https://up-people.com/blog/mvc-internalization-guide"
   ],
-  "img": "https://image.inblog.dev/?url=https%3A%2F%2Fsource.inblog.dev%2Ffeatured_image%2F2026-02-23T09%3A51%3A17.264Z-eeb11351-976e-4f40-bfbb-b0fb73ee60ff&w=1200&q=85&format=jpg&v=2026-02-23T09%3A51%3A19.427Z"
+  "img": "https://image.inblog.dev/?url=https%3A%2F%2Fsource.inblog.dev%2Ffeatured_image%2F2026-02-23T09%3A51%3A17.264Z-eeb11351-976e-4f40-bfbb-b0fb73ee60ff&w=1200&q=85&format=jpg&v=2026-02-23T09%3A51%3A19.427Z",
+  "type": "가이드"
  },
  {
   "id": 2,
@@ -24,7 +25,8 @@
   "svcs": "ZUZU / 스타트업 주총·주주관리 SaaS",
   "links": [
    "https://zuzu.network"
-  ]
+  ],
+  "type": "가이드"
  },
  {
   "id": 3,
@@ -38,7 +40,8 @@
   "links": [
    "https://github.com/obra/superpowers",
    "https://github.com/thedotmack/claude-mem"
-  ]
+  ],
+  "type": "플러그인·MCP"
  },
  {
   "id": 4,
@@ -52,7 +55,8 @@
   "links": [
    "https://figmacomponents.com"
   ],
-  "img": "https://www.mothercare.co.id/media/catalog/prwoduct/1/1/119669web1_1.jpg?optimize=low&bg-color=255,255,255&fit=bounds&height=f270&width=270&canvas=270:270"
+  "img": "https://www.mothercare.co.id/media/catalog/prwoduct/1/1/119669web1_1.jpg?optimize=low&bg-color=255,255,255&fit=bounds&height=f270&width=270&canvas=270:270",
+  "type": "레퍼런스·자료"
  },
  {
   "id": 5,
@@ -65,7 +69,8 @@
   "svcs": "KRDS / Figma / Pretendard GOV",
   "links": [
    "https://www.krds.go.kr"
-  ]
+  ],
+  "type": "레퍼런스·자료"
  },
  {
   "id": 6,
@@ -79,7 +84,8 @@
   "links": [
    "https://vapor-ui.goorm.io"
   ],
-  "img": "https://statics.goorm.io/gds/docs/og-image/logo/og-vapor-1.png"
+  "img": "https://statics.goorm.io/gds/docs/og-image/logo/og-vapor-1.png",
+  "type": "라이브러리"
  },
  {
   "id": 7,
@@ -93,7 +99,8 @@
   "links": [
    "https://fastcampus.co.kr/data_online_kontext"
   ],
-  "img": "https://cdn.day1company.io/prod/uploads/202509/210023-907/og-761144.jpg"
+  "img": "https://cdn.day1company.io/prod/uploads/202509/210023-907/og-761144.jpg",
+  "type": "가이드"
  },
  {
   "id": 8,
@@ -107,7 +114,8 @@
   "links": [
    "https://www.odoo.com"
   ],
-  "img": "https://www.odoo.com/web/image/website/1/social_default_image"
+  "img": "https://www.odoo.com/web/image/website/1/social_default_image",
+  "type": "소프트웨어"
  },
  {
   "id": 9,
@@ -121,7 +129,8 @@
   "links": [
    "https://grainrad.com"
   ],
-  "img": "https://grainrad.com/preview_thu.png"
+  "img": "https://grainrad.com/preview_thu.png",
+  "type": "소프트웨어"
  },
  {
   "id": 10,
@@ -137,7 +146,8 @@
    "https://gumloop.com",
    "https://surferseo.com"
   ],
-  "img": "https://www.gumloop.com/images/link-preview.webp?v=d13e20d9d33c5921"
+  "img": "https://www.gumloop.com/images/link-preview.webp?v=d13e20d9d33c5921",
+  "type": "소프트웨어"
  },
  {
   "id": 11,
@@ -152,7 +162,8 @@
    "https://genppt.ai",
    "https://magicpath.ai"
   ],
-  "img": "https://www.magicpath.ai/og-image.png"
+  "img": "https://www.magicpath.ai/og-image.png",
+  "type": "소프트웨어"
  },
  {
   "id": 12,
@@ -165,7 +176,8 @@
   "svcs": "Kimiclaw / Moonshot AI",
   "links": [
    "https://www.thesys.dev/blogs/kimi-claw"
-  ]
+  ],
+  "type": "소프트웨어"
  },
  {
   "id": 13,
@@ -179,7 +191,8 @@
   "links": [
    "https://aceframe.pro"
   ],
-  "img": "https://aceframe.pro/og/ace-og.png"
+  "img": "https://aceframe.pro/og/ace-og.png",
+  "type": "사례·작품"
  },
  {
   "id": 14,
@@ -194,7 +207,8 @@
    "https://rondesignlab.com",
    "https://ouraring.com"
   ],
-  "img": "https://rondesignlab.com/_next/static/media/home.5bd47ec6.jpg"
+  "img": "https://rondesignlab.com/_next/static/media/home.5bd47ec6.jpg",
+  "type": "사례·작품"
  },
  {
   "id": 15,
@@ -208,7 +222,8 @@
   "links": [
    "https://thesys.dev"
   ],
-  "img": "https://www.thesys.dev/preview.png"
+  "img": "https://www.thesys.dev/preview.png",
+  "type": "소프트웨어"
  },
  {
   "id": 16,
@@ -222,7 +237,8 @@
   "links": [
    "https://www.notion.so/10-Claude-Code-Skills-That-Feel-Illegal-3176a836cc5780bab162d1b77141132a"
   ],
-  "img": "https://app.notion.com/images/meta/default.png"
+  "img": "https://app.notion.com/images/meta/default.png",
+  "type": "스킬"
  },
  {
   "id": 17,
@@ -235,7 +251,8 @@
   "svcs": "Catalyc",
   "links": [
    "https://www.instagram.com/reel/DVyLjKYD2dh"
-  ]
+  ],
+  "type": "사례·작품"
  },
  {
   "id": 18,
@@ -248,7 +265,8 @@
   "svcs": "Designnas",
   "links": [
    "https://www.instagram.com/p/DV3IrEsE6A2"
-  ]
+  ],
+  "type": "사례·작품"
  },
  {
   "id": 19,
@@ -261,7 +279,8 @@
   "svcs": "Context7 / Ralph Loop / Claude-Mem",
   "links": [
    "https://www.instagram.com/p/DVlS_YtDTf6"
-  ]
+  ],
+  "type": "스킬"
  },
  {
   "id": 20,
@@ -274,7 +293,8 @@
   "svcs": "Claude Code / Figma",
   "links": [
    "https://www.instagram.com/p/DVWi_8-giO8"
-  ]
+  ],
+  "type": "스킬"
  },
  {
   "id": 21,
@@ -287,7 +307,8 @@
   "svcs": "Fikri Studio / RecruitSmart",
   "links": [
    "https://www.instagram.com/p/DVzp6fdoMTD"
-  ]
+  ],
+  "type": "사례·작품"
  },
  {
   "id": 22,
@@ -301,7 +322,8 @@
   "links": [
    "https://tryastro.app"
   ],
-  "img": "https://tryastro.app/og/home.png"
+  "img": "https://tryastro.app/og/home.png",
+  "type": "소프트웨어"
  },
  {
   "id": 23,
@@ -314,7 +336,8 @@
   "svcs": "Cresta AI / Motto",
   "links": [
    "https://www.instagram.com/p/DV3ZVQkjGf4"
-  ]
+  ],
+  "type": "사례·작품"
  },
  {
   "id": 24,
@@ -327,7 +350,8 @@
   "svcs": "BVNK / set__reset",
   "links": [
    "https://www.instagram.com/p/DV76Z1-iLH5/"
-  ]
+  ],
+  "type": "사례·작품"
  },
  {
   "id": 25,
@@ -340,7 +364,8 @@
   "svcs": "Lippincott / Los York / Blackletra / Johnson Banks",
   "links": [
    "https://www.instagram.com/p/DV92mFyD60F/"
-  ]
+  ],
+  "type": "레퍼런스·자료"
  },
  {
   "id": 26,
@@ -353,7 +378,8 @@
   "svcs": "Nubank / Polar / Blackletra / Antfood",
   "links": [
    "https://www.instagram.com/p/DVvgNzNCK87/"
-  ]
+  ],
+  "type": "사례·작품"
  },
  {
   "id": 27,
@@ -366,7 +392,8 @@
   "svcs": "Studio Nari",
   "links": [
    "https://www.studionari.co.uk"
-  ]
+  ],
+  "type": "사례·작품"
  },
  {
   "id": 28,
@@ -380,7 +407,8 @@
   "links": [
    "https://antigravity.google"
   ],
-  "img": "https://antigravity.google/og/index.jpg?v=692e696dc5"
+  "img": "https://antigravity.google/og/index.jpg?v=692e696dc5",
+  "type": "가이드"
  },
  {
   "id": 29,
@@ -394,7 +422,8 @@
   "links": [
    "https://gamma.app"
   ],
-  "img": "https://static.gamma.app/images/gamma-banner-8d71c455.png"
+  "img": "https://static.gamma.app/images/gamma-banner-8d71c455.png",
+  "type": "가이드"
  },
  {
   "id": 30,
@@ -408,7 +437,8 @@
   "links": [
    "https://github.com/travisvn/awesome-claude-skills"
   ],
-  "img": "https://opengraph.githubassets.com/1/travisvn/awesome-claude-skills"
+  "img": "https://opengraph.githubassets.com/1/travisvn/awesome-claude-skills",
+  "type": "스킬"
  },
  {
   "id": 31,
@@ -422,7 +452,8 @@
   "links": [
    "https://21st.dev",
    "https://ui.shadcn.com"
-  ]
+  ],
+  "type": "소프트웨어"
  },
  {
   "id": 32,
@@ -435,7 +466,8 @@
   "svcs": "Naive / Y Combinator",
   "links": [
    "https://www.instagram.com/reel/DWIWgfMjKre/"
-  ]
+  ],
+  "type": "소프트웨어"
  },
  {
   "id": 33,
@@ -449,7 +481,8 @@
   "links": [
    "https://waiting-drug-536.notion.site/5-317d86104de280c9abdbd5ca27f5da3b"
   ],
-  "img": "https://app.notion.com/images/meta/default.png"
+  "img": "https://app.notion.com/images/meta/default.png",
+  "type": "플러그인·MCP"
  },
  {
   "id": 34,
@@ -463,7 +496,8 @@
   "links": [
    "https://github.com/phuryn/pm-skills"
   ],
-  "img": "https://opengraph.githubassets.com/1/phuryn/pm-skills"
+  "img": "https://opengraph.githubassets.com/1/phuryn/pm-skills",
+  "type": "스킬"
  },
  {
   "id": 35,
@@ -477,7 +511,8 @@
   "links": [
    "https://www.aitmpl.com"
   ],
-  "img": "https://www.aitmpl.com/og/site.png"
+  "img": "https://www.aitmpl.com/og/site.png",
+  "type": "플러그인·MCP"
  },
  {
   "id": 36,
@@ -490,7 +525,8 @@
   "svcs": "Claude Code / Emil Kowalski / Vercel Labs",
   "links": [
    "https://www.instagram.com/p/DWPtIaFEnAW/"
-  ]
+  ],
+  "type": "스킬"
  },
  {
   "id": 37,
@@ -504,7 +540,8 @@
   "links": [
    "https://github.com/revfactory/harness"
   ],
-  "img": "https://opengraph.githubassets.com/1/revfactory/harness"
+  "img": "https://opengraph.githubassets.com/1/revfactory/harness",
+  "type": "스킬"
  },
  {
   "id": 38,
@@ -518,7 +555,8 @@
   "links": [
    "https://resources.leadgenman.com/ClaudeFolderSetup"
   ],
-  "img": "https://subpagebucket.s3.eu-north-1.amazonaws.com/documents/664/5c62c436-a57d-4690-86c5-d0690e7bca92.png"
+  "img": "https://subpagebucket.s3.eu-north-1.amazonaws.com/documents/664/5c62c436-a57d-4690-86c5-d0690e7bca92.png",
+  "type": "가이드"
  },
  {
   "id": 39,
@@ -533,7 +571,8 @@
    "https://github.com/stan-smith/FossFLOW",
    "https://stan-smith.github.io/FossFLOW/"
   ],
-  "img": "https://opengraph.githubassets.com/1/stan-smith/FossFLOW"
+  "img": "https://opengraph.githubassets.com/1/stan-smith/FossFLOW",
+  "type": "소프트웨어"
  },
  {
   "id": 40,
@@ -547,7 +586,8 @@
   "links": [
    "https://github.com/garrytan/gstack"
   ],
-  "img": "https://opengraph.githubassets.com/1/garrytan/gstack"
+  "img": "https://opengraph.githubassets.com/1/garrytan/gstack",
+  "type": "스킬"
  },
  {
   "id": 41,
@@ -562,7 +602,8 @@
    "https://github.com/VoltAgent/awesome-design-md",
    "https://oh-my-design-lemon.vercel.app"
   ],
-  "img": "https://opengraph.githubassets.com/1/VoltAgent/awesome-design-md"
+  "img": "https://opengraph.githubassets.com/1/VoltAgent/awesome-design-md",
+  "type": "스킬"
  },
  {
   "id": 42,
@@ -576,7 +617,8 @@
   "links": [
    "https://anthropic.skilljar.com"
   ],
-  "img": "https://cc.sj-cdn.net/instructor/4hdejjwplbrm-anthropic/catalog_page/33z62i4zzunao/tile-image.1750175621.png"
+  "img": "https://cc.sj-cdn.net/instructor/4hdejjwplbrm-anthropic/catalog_page/33z62i4zzunao/tile-image.1750175621.png",
+  "type": "가이드"
  },
  {
   "id": 43,
@@ -590,7 +632,8 @@
   "links": [
    "https://spacedrive.com"
   ],
-  "img": "https://spacedrive.com/logo.png"
+  "img": "https://spacedrive.com/logo.png",
+  "type": "소프트웨어"
  },
  {
   "id": 44,
@@ -604,7 +647,8 @@
   "links": [
    "https://aistudio.google.com"
   ],
-  "img": "https://app.notion.com/images/meta/default.png"
+  "img": "https://app.notion.com/images/meta/default.png",
+  "type": "소프트웨어"
  },
  {
   "id": 45,
@@ -617,7 +661,8 @@
   "svcs": "Claude Code / Anthropic",
   "links": [
    "https://claude-skills-super-human.netlify.app/"
-  ]
+  ],
+  "type": "가이드"
  },
  {
   "id": 46,
@@ -632,7 +677,8 @@
    "https://harmonic.gg",
    "https://docs.harmonic.gg"
   ],
-  "img": "https://harmonic.gg/api/og?v=home"
+  "img": "https://harmonic.gg/api/og?v=home",
+  "type": "소프트웨어"
  },
  {
   "id": 47,
@@ -647,7 +693,8 @@
    "https://blunge.ai",
    "https://www.instagram.com/p/DYT5OcZkWi_/"
   ],
-  "img": "https://www.blunge.ai/static/blunge-logo-square.png"
+  "img": "https://www.blunge.ai/static/blunge-logo-square.png",
+  "type": "소프트웨어"
  },
  {
   "id": 48,
@@ -660,7 +707,8 @@
   "svcs": "Midjourney / UX Collective",
   "links": [
    "https://uxdesign.cc/how-i-used-midjourney-to-design-a-brand-identity-394cf9ddaeed"
-  ]
+  ],
+  "type": "가이드"
  },
  {
   "id": 49,
@@ -673,7 +721,8 @@
   "svcs": "Channel A B&C",
   "links": [
    "https://www.instagram.com/p/DZUHvTjD2dR/"
-  ]
+  ],
+  "type": "사례·작품"
  },
  {
   "id": 50,
@@ -688,7 +737,8 @@
    "https://github.com/leonxlnx/taste-skill",
    "https://tasteskill.dev"
   ],
-  "img": "https://opengraph.githubassets.com/1/leonxlnx/taste-skill"
+  "img": "https://opengraph.githubassets.com/1/leonxlnx/taste-skill",
+  "type": "스킬"
  },
  {
   "id": 51,
@@ -702,7 +752,8 @@
   "links": [
    "https://cdn.sanity.io/files/599r6htc/regionalized/179e69accabf419120f943d0244ff1c4580400ee.pdf",
    "https://www.sanity.io"
-  ]
+  ],
+  "type": "레퍼런스·자료"
  },
  {
   "id": 52,
@@ -716,7 +767,8 @@
   "links": [
    "https://www.zuddl.com"
   ],
-  "img": "https://cdn.prod.website-files.com/601fab1cb6249b3cc9f592f0/66ffdb1e526d3bdeb9f5bd11_OG-home.png"
+  "img": "https://cdn.prod.website-files.com/601fab1cb6249b3cc9f592f0/66ffdb1e526d3bdeb9f5bd11_OG-home.png",
+  "type": "소프트웨어"
  },
  {
   "id": 53,
@@ -730,7 +782,8 @@
   "links": [
    "https://builderssocialclub.xyz/blog/claude-code-essential-plugins-guide"
   ],
-  "img": "https://builderssocialclub.xyz/images/og/blog/claude-code-essential-plugins-guide.jpg"
+  "img": "https://builderssocialclub.xyz/images/og/blog/claude-code-essential-plugins-guide.jpg",
+  "type": "플러그인·MCP"
  },
  {
   "id": 54,
@@ -745,7 +798,8 @@
    "https://github.com/google-labs-code/design.md",
    "https://stitch.withgoogle.com/docs/design-md/specification"
   ],
-  "img": "https://opengraph.githubassets.com/1/google-labs-code/design.md"
+  "img": "https://opengraph.githubassets.com/1/google-labs-code/design.md",
+  "type": "라이브러리"
  },
  {
   "id": 55,
@@ -760,7 +814,8 @@
    "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
    "https://uupm.cc"
   ],
-  "img": "https://opengraph.githubassets.com/1/nextlevelbuilder/ui-ux-pro-max-skill"
+  "img": "https://opengraph.githubassets.com/1/nextlevelbuilder/ui-ux-pro-max-skill",
+  "type": "스킬"
  },
  {
   "id": 63,
@@ -776,7 +831,8 @@
    "https://github.com/paper-design/liquid-logo",
    "https://github.com/dashersw/liquid-glass-js"
   ],
-  "img": "https://opengraph.githubassets.com/1/greensock/gsap"
+  "img": "https://opengraph.githubassets.com/1/greensock/gsap",
+  "type": "라이브러리"
  },
  {
   "id": 64,
@@ -794,7 +850,8 @@
    "https://thedieline.com",
    "https://www.cosmos.so"
   ],
-  "img": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/site/SEO-Image.jpg"
+  "img": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/site/SEO-Image.jpg",
+  "type": "레퍼런스·자료"
  },
  {
   "id": 65,
@@ -811,7 +868,8 @@
    "https://promptsitess.lovable.app",
    "https://lidge-jun.github.io/design-isms/"
   ],
-  "img": "https://motionsites.ai/images/social.jpg"
+  "img": "https://motionsites.ai/images/social.jpg",
+  "type": "가이드"
  },
  {
   "id": 66,
@@ -825,7 +883,8 @@
   "links": [
    "https://vibecoding-fptrskuq.manus.space"
   ],
-  "img": "https://vibecoding-fptrskuq.manus.space/__manus/checkpoint-screenshot.png?v=55441a2c&badge=1"
+  "img": "https://vibecoding-fptrskuq.manus.space/__manus/checkpoint-screenshot.png?v=55441a2c&badge=1",
+  "type": "가이드"
  },
  {
   "id": 67,
@@ -839,7 +898,8 @@
   "links": [
    "https://patternconstructor.base44.app"
   ],
-  "img": "https://media.base44.com/images/public/6a056674fac3bbfe00cc79f2/fc6972481_logo.png/v1/fill/w_1200,h_630/fc6972481_logo.png"
+  "img": "https://media.base44.com/images/public/6a056674fac3bbfe00cc79f2/fc6972481_logo.png/v1/fill/w_1200,h_630/fc6972481_logo.png",
+  "type": "소프트웨어"
  },
  {
   "id": 68,
@@ -858,7 +918,8 @@
    "https://www.creativeboom.com",
    "https://notefolio.net"
   ],
-  "img": "https://cdn-bastani.stunning.kr/static/meta/OG_Notefolio_Standard%20800x400.jpg"
+  "img": "https://cdn-bastani.stunning.kr/static/meta/OG_Notefolio_Standard%20800x400.jpg",
+  "type": "레퍼런스·자료"
  },
  {
   "id": 69,
@@ -876,7 +937,8 @@
    "https://www.getdesign.kr",
    "https://astryx.atmeta.com"
   ],
-  "img": "https://app.notion.com/images/meta/default.png"
+  "img": "https://app.notion.com/images/meta/default.png",
+  "type": "가이드"
  },
  {
   "id": 70,
@@ -891,7 +953,8 @@
    "https://styles.refero.design",
    "https://refero.design/mcp"
   ],
-  "img": "https://styles.refero.design/opengraph-image.png"
+  "img": "https://styles.refero.design/opengraph-image.png",
+  "type": "레퍼런스·자료"
  },
  {
   "id": 71,
@@ -905,7 +968,8 @@
   "links": [
    "https://componentry.dev"
   ],
-  "img": "https://componentry.dev/opengraph-image.png"
+  "img": "https://componentry.dev/opengraph-image.png",
+  "type": "라이브러리"
  },
  {
   "id": 72,
@@ -919,7 +983,8 @@
   "links": [
    "https://skiper-ui.com"
   ],
-  "img": "https://skiper-ui.com/og-main.png"
+  "img": "https://skiper-ui.com/og-main.png",
+  "type": "라이브러리"
  },
  {
   "id": 73,
@@ -934,7 +999,8 @@
    "https://github.com/Nutlope/hallmark",
    "https://www.usehallmark.com"
   ],
-  "img": "https://opengraph.githubassets.com/1/Nutlope/hallmark"
+  "img": "https://opengraph.githubassets.com/1/Nutlope/hallmark",
+  "type": "스킬"
  },
  {
   "id": 74,
@@ -950,7 +1016,8 @@
    "https://www.inkdrum.app",
    "https://brik.space"
   ],
-  "img": "https://theladylearner.com/wp-content/uploads/2026/09/260904-s-01-00_min.webp"
+  "img": "https://theladylearner.com/wp-content/uploads/2026/09/260904-s-01-00_min.webp",
+  "type": "가이드"
  },
  {
   "id": 75,
@@ -965,7 +1032,8 @@
    "https://orbal.app",
    "https://orbal.app/releases/Orbal-0.15.dmg"
   ],
-  "img": "https://orbal.app/opengraph-image?bd66f369ab1c47e6"
+  "img": "https://orbal.app/opengraph-image?bd66f369ab1c47e6",
+  "type": "소프트웨어"
  },
  {
   "id": 76,
@@ -981,7 +1049,8 @@
    "https://abduzeedo.com/tags/branding",
    "https://abduzeedo.com/tags/ux"
   ],
-  "img": "https://abduzeedo.com/og-image.jpg"
+  "img": "https://abduzeedo.com/og-image.jpg",
+  "type": "레퍼런스·자료"
  },
  {
   "id": 77,
@@ -1002,7 +1071,8 @@
    "https://searchsystem.co",
    "https://siteofsites.co"
   ],
-  "img": "https://anothergraphic.org/wp-content/uploads/2019/07/AnotherGraphic-logo_1200_630.jpg"
+  "img": "https://anothergraphic.org/wp-content/uploads/2019/07/AnotherGraphic-logo_1200_630.jpg",
+  "type": "레퍼런스·자료"
  },
  {
   "id": 78,
@@ -1016,7 +1086,8 @@
   "links": [
    "https://rollstory.tistory.com/314"
   ],
-  "img": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FqdHPW%2FdJMcagAxZmY%2FAAAAAAAAAAAAAAAAAAAAAGWKwGaVay5nw9rJXu8NsEepXAtEvRY2PHDTIFSahrlL%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3Dew3caayl%252BxZgS5EXEpC%252BUKNQjVk%253D"
+  "img": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FqdHPW%2FdJMcagAxZmY%2FAAAAAAAAAAAAAAAAAAAAAGWKwGaVay5nw9rJXu8NsEepXAtEvRY2PHDTIFSahrlL%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3Dew3caayl%252BxZgS5EXEpC%252BUKNQjVk%253D",
+  "type": "가이드"
  },
  {
   "id": 79,
@@ -1031,7 +1102,8 @@
    "https://rollstory.tistory.com/316",
    "https://rollstory.tistory.com/314"
   ],
-  "img": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FF9kZR%2FdJMcabTCLch%2FAAAAAAAAAAAAAAAAAAAAAPYImBXTSQrqD9OhpscVXn3FahJJ4kLbuUqHKJyqzwQr%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3De1yCNcX1rtWTbGZTlaYcIP40QxM%253D"
+  "img": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FF9kZR%2FdJMcabTCLch%2FAAAAAAAAAAAAAAAAAAAAAPYImBXTSQrqD9OhpscVXn3FahJJ4kLbuUqHKJyqzwQr%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3De1yCNcX1rtWTbGZTlaYcIP40QxM%253D",
+  "type": "가이드"
  },
  {
   "id": 80,
@@ -1047,7 +1119,8 @@
    "https://claude.com/ko/skills",
    "https://claude.com/ko/connectors"
   ],
-  "img": "https://assets.claude.com/db862608b8c0db2f4d859ff4b21b222415ce7bc8.jpg?w=1200&h=630&fit=crop"
+  "img": "https://assets.claude.com/db862608b8c0db2f4d859ff4b21b222415ce7bc8.jpg?w=1200&h=630&fit=crop",
+  "type": "플러그인·MCP"
  },
  {
   "id": 81,
@@ -1063,7 +1136,8 @@
    "https://github.com/jmathai/elodie",
    "https://github.com/jmathai/immich-exif"
   ],
-  "img": "https://social.news.hada.io/topic/26297"
+  "img": "https://social.news.hada.io/topic/26297",
+  "type": "가이드"
  },
  {
   "id": 82,
@@ -1074,7 +1148,8 @@
   "src": "SNS 캡션",
   "summary": "영역별 1~3위 모음(게시자 주장, 근거 미확인). 에이전트·레퍼런스 수집·기획/글쓰기·이미지·영상 생성·영상 편집·오디오. 막히는 단계 1개만 골라 먼저 써보라는 조언.",
   "svcs": "피클 / Muse / Claude Duet / Nano Banana / Seedance / Kling / CapCut / ElevenLabs",
-  "links": []
+  "links": [],
+  "type": "소프트웨어"
  },
  {
   "id": 83,
@@ -1089,7 +1164,8 @@
    "https://immich.app",
    "http://demo.immich.app"
   ],
-  "img": "https://immich.app/img/social-preview.png"
+  "img": "https://immich.app/img/social-preview.png",
+  "type": "소프트웨어"
  },
  {
   "id": 84,
@@ -1104,7 +1180,8 @@
    "https://hopglade.unbundio.com",
    "https://hopglade.unbundio.com/pricing"
   ],
-  "img": "https://hopglade.unbundio.com/og/hopglade-ko.png"
+  "img": "https://hopglade.unbundio.com/og/hopglade-ko.png",
+  "type": "소프트웨어"
  },
  {
   "id": 85,
@@ -1119,7 +1196,8 @@
    "https://cheermenow.ktreesolution.com",
    "https://cheermenow.ktreesolution.com/demo"
   ],
-  "img": "https://cheermenow.ktreesolution.com/og-image.png"
+  "img": "https://cheermenow.ktreesolution.com/og-image.png",
+  "type": "소프트웨어"
  },
  {
   "id": 86,
@@ -1134,7 +1212,8 @@
    "https://github.com/microsoft/markitdown",
    "https://pypi.org/project/markitdown"
   ],
-  "img": "https://opengraph.githubassets.com/1/microsoft/markitdown"
+  "img": "https://opengraph.githubassets.com/1/microsoft/markitdown",
+  "type": "라이브러리"
  },
  {
   "id": 87,
@@ -1149,7 +1228,8 @@
    "https://orca.dev",
    "https://github.com/stablyai/orca"
   ],
-  "img": "https://orca.dev/og-image.png?v=2"
+  "img": "https://orca.dev/og-image.png?v=2",
+  "type": "소프트웨어"
  },
  {
   "id": 88,
@@ -1163,7 +1243,8 @@
   "links": [
    "https://mattoel.com/components/cinematic-footer"
   ],
-  "img": "https://framerusercontent.com/images/BF01N4DBAGXNbYrEyACXyMtvbjQ.png?width=1600&height=1200"
+  "img": "https://framerusercontent.com/images/BF01N4DBAGXNbYrEyACXyMtvbjQ.png?width=1600&height=1200",
+  "type": "라이브러리"
  },
  {
   "id": 89,
@@ -1180,7 +1261,8 @@
    "https://www.realtimecolors.com",
    "https://60fps.design"
   ],
-  "img": "https://outclass.design/logos/og.png"
+  "img": "https://outclass.design/logos/og.png",
+  "type": "레퍼런스·자료"
  },
  {
   "id": 90,
@@ -1194,7 +1276,8 @@
   "links": [
    "https://github.com/anomalyco/baku"
   ],
-  "img": "https://opengraph.githubassets.com/1/anomalyco/baku"
+  "img": "https://opengraph.githubassets.com/1/anomalyco/baku",
+  "type": "소프트웨어"
  },
  {
   "id": 91,
@@ -1208,7 +1291,8 @@
   "links": [
    "https://github.com/shanraisshan/claude-code-best-practice"
   ],
-  "img": "https://opengraph.githubassets.com/1/shanraisshan/claude-code-best-practice"
+  "img": "https://opengraph.githubassets.com/1/shanraisshan/claude-code-best-practice",
+  "type": "가이드"
  },
  {
   "id": 92,
@@ -1222,7 +1306,8 @@
   "links": [
    "https://github.com/parallel-web/parallel-llms-txt/blob/HEAD/public/articles/best-mcp-servers-for-meta-muse.md"
   ],
-  "img": "https://opengraph.githubassets.com/1/parallel-web/parallel-llms-txt"
+  "img": "https://opengraph.githubassets.com/1/parallel-web/parallel-llms-txt",
+  "type": "플러그인·MCP"
  },
  {
   "id": 93,
@@ -1236,7 +1321,8 @@
   "links": [
    "https://github.com/KeyboardMaestro/cinematic-presentation-skill"
   ],
-  "img": "https://opengraph.githubassets.com/1/KeyboardMaestro/cinematic-presentation-skill"
+  "img": "https://opengraph.githubassets.com/1/KeyboardMaestro/cinematic-presentation-skill",
+  "type": "스킬"
  },
  {
   "id": 94,
@@ -1250,7 +1336,8 @@
   "links": [
    "https://github.com/nexu-io/opendesign-tv"
   ],
-  "img": "https://opengraph.githubassets.com/1/nexu-io/opendesign-tv"
+  "img": "https://opengraph.githubassets.com/1/nexu-io/opendesign-tv",
+  "type": "소프트웨어"
  },
  {
   "id": 95,
@@ -1263,7 +1350,8 @@
   "svcs": "쿠팡 파트너스 / GitHub Pages",
   "links": [
    "https://today-radar.github.io"
-  ]
+  ],
+  "type": "레퍼런스·자료"
  },
  {
   "id": 96,
@@ -1278,7 +1366,8 @@
    "https://github.com/edwardkim/rhwp",
    "https://ctrbute.com/edwardkim/rhwp/2026"
   ],
-  "img": "https://opengraph.githubassets.com/1/edwardkim/rhwp"
+  "img": "https://opengraph.githubassets.com/1/edwardkim/rhwp",
+  "type": "소프트웨어"
  },
  {
   "id": 97,
@@ -1292,7 +1381,8 @@
   "links": [
    "https://ctrbute.com/"
   ],
-  "img": "https://ctrbute.com/og/home-en.png"
+  "img": "https://ctrbute.com/og/home-en.png",
+  "type": "소프트웨어"
  },
  {
   "id": 98,
@@ -1306,7 +1396,8 @@
   "links": [
    "https://3d-icons.pablostanley.com/"
   ],
-  "img": "https://3d-icons.pablostanley.com/preview.jpg"
+  "img": "https://3d-icons.pablostanley.com/preview.jpg",
+  "type": "레퍼런스·자료"
  },
  {
   "id": 99,
@@ -1320,7 +1411,8 @@
   "links": [
    "https://github.com/SnailSploit/Claude-Red"
   ],
-  "img": "https://opengraph.githubassets.com/1/SnailSploit/Claude-Red"
+  "img": "https://opengraph.githubassets.com/1/SnailSploit/Claude-Red",
+  "type": "스킬"
  },
  {
   "id": 100,
@@ -1333,7 +1425,8 @@
   "svcs": "Windows 10/11 / OneDrive",
   "links": [
    "https://pc-clean-yuyup1ark.pages.dev/"
-  ]
+  ],
+  "type": "소프트웨어"
  },
  {
   "id": 101,
@@ -1347,7 +1440,8 @@
   "links": [
    "https://github.com/google-gemini/gemini-skills"
   ],
-  "img": "https://opengraph.githubassets.com/1/google-gemini/gemini-skills"
+  "img": "https://opengraph.githubassets.com/1/google-gemini/gemini-skills",
+  "type": "스킬"
  },
  {
   "id": 102,
@@ -1362,7 +1456,8 @@
    "https://voicestudio.sh",
    "https://github.com/debpalash/VoiceStudio"
   ],
-  "img": "https://voicestudio.sh/og/home.png"
+  "img": "https://voicestudio.sh/og/home.png",
+  "type": "소프트웨어"
  },
  {
   "id": 103,
@@ -1376,7 +1471,8 @@
   "links": [
    "https://github.com/anthropics/rattle"
   ],
-  "img": "https://opengraph.githubassets.com/1/anthropics/rattle"
+  "img": "https://opengraph.githubassets.com/1/anthropics/rattle",
+  "type": "라이브러리"
  },
  {
   "id": 104,
@@ -1394,7 +1490,8 @@
    "https://github.com/iperov/DeepFaceLive",
    "https://github.com/iperov/DeepFaceLab"
   ],
-  "img": "https://opengraph.githubassets.com/1/hacksider/Deep-Live-Cam"
+  "img": "https://opengraph.githubassets.com/1/hacksider/Deep-Live-Cam",
+  "type": "소프트웨어"
  },
  {
   "id": 105,
@@ -1409,7 +1506,8 @@
    "https://photosorter.handykang.com/",
    "https://photosorter.handykang.com/guide/"
   ],
-  "img": "https://photosorter.handykang.com/og-image.png"
+  "img": "https://photosorter.handykang.com/og-image.png",
+  "type": "소프트웨어"
  },
  {
   "id": 106,
@@ -1423,7 +1521,8 @@
   "links": [
    "https://github.com/Bndrwe/bob"
   ],
-  "img": "https://opengraph.githubassets.com/1/Bndrwe/bob"
+  "img": "https://opengraph.githubassets.com/1/Bndrwe/bob",
+  "type": "소프트웨어"
  },
  {
   "id": 107,
@@ -1437,7 +1536,8 @@
   "links": [
    "https://github.com/j-keen/TabMonitor"
   ],
-  "img": "https://opengraph.githubassets.com/1/j-keen/TabMonitor"
+  "img": "https://opengraph.githubassets.com/1/j-keen/TabMonitor",
+  "type": "소프트웨어"
  },
  {
   "id": 108,
@@ -1451,7 +1551,8 @@
   "links": [
    "https://github.com/quirinal36/html-to-pptx"
   ],
-  "img": "https://opengraph.githubassets.com/1/quirinal36/html-to-pptx"
+  "img": "https://opengraph.githubassets.com/1/quirinal36/html-to-pptx",
+  "type": "소프트웨어"
  },
  {
   "id": 109,
@@ -1465,7 +1566,8 @@
   "links": [
    "https://github.com/kimjs3176-prog/html-deck-skill"
   ],
-  "img": "https://opengraph.githubassets.com/1/kimjs3176-prog/html-deck-skill"
+  "img": "https://opengraph.githubassets.com/1/kimjs3176-prog/html-deck-skill",
+  "type": "스킬"
  },
  {
   "id": 110,
@@ -1480,7 +1582,8 @@
    "https://ssamtool.com/tool/cut/",
    "https://ssamtool.com/tool/cut/guide/mcp/"
   ],
-  "img": "https://ssamtool.com/tool/cut/open-graph/default.jpg"
+  "img": "https://ssamtool.com/tool/cut/open-graph/default.jpg",
+  "type": "소프트웨어"
  },
  {
   "id": 111,
@@ -1491,7 +1594,8 @@
   "src": "캡션(차밍스애드)",
   "summary": "East Asian Graphics Archive, typo/graphic posters, Another Graphic, Stickers Gallery, Siteinspire, CataLab. 캡션 기준이며 URL 미제공. IR·주총 문서엔 앞의 두 곳이 새 후보.",
   "svcs": "",
-  "links": []
+  "links": [],
+  "type": "레퍼런스·자료"
  },
  {
   "id": 112,
@@ -1506,7 +1610,8 @@
    "https://github.com/A7s-AI/a7s-builder",
    "https://builder.a7s.ai"
   ],
-  "img": "https://opengraph.githubassets.com/1/A7s-AI/a7s-builder"
+  "img": "https://opengraph.githubassets.com/1/A7s-AI/a7s-builder",
+  "type": "소프트웨어"
  },
  {
   "id": 113,
@@ -1523,7 +1628,8 @@
    "https://github.com/917Dhj/DeepPaperNote",
    "https://github.com/Spark-To-Paper-Skills/paperjury"
   ],
-  "img": "https://opengraph.githubassets.com/1/Imbad0202/academic-research-skills"
+  "img": "https://opengraph.githubassets.com/1/Imbad0202/academic-research-skills",
+  "type": "스킬"
  },
  {
   "id": 114,
@@ -1547,7 +1653,8 @@
    "https://github.com/JuliusBrussee/caveman",
    "https://github.com/vercel-labs/skills"
   ],
-  "img": "https://opengraph.githubassets.com/1/obra/superpowers"
+  "img": "https://opengraph.githubassets.com/1/obra/superpowers",
+  "type": "플러그인·MCP"
  },
  {
   "id": 115,
@@ -1565,7 +1672,8 @@
    "https://github.com/arinspunk/claude-talk-to-figma-mcp",
    "https://github.com/google-labs-code/design.md"
   ],
-  "img": "https://opengraph.githubassets.com/1/vercel-labs/agent-skills"
+  "img": "https://opengraph.githubassets.com/1/vercel-labs/agent-skills",
+  "type": "스킬"
  },
  {
   "id": 116,
@@ -1579,7 +1687,8 @@
   "links": [
    "https://github.com/DanielOu1208/stardive"
   ],
-  "img": "https://opengraph.githubassets.com/1/DanielOu1208/stardive"
+  "img": "https://opengraph.githubassets.com/1/DanielOu1208/stardive",
+  "type": "소프트웨어"
  },
  {
   "id": 117,
@@ -1593,7 +1702,8 @@
   "links": [
    "https://m.insper.co.kr/"
   ],
-  "img": "https://m.insper.co.kr/resources/frontoffice/images/sns/insper_ogtag_kakao_800x800.jpg"
+  "img": "https://m.insper.co.kr/resources/frontoffice/images/sns/insper_ogtag_kakao_800x800.jpg",
+  "type": "사례·작품"
  },
  {
   "id": 118,
@@ -1607,7 +1717,8 @@
   "links": [
    "https://github.com/Leonxlnx/cinetic"
   ],
-  "img": "https://opengraph.githubassets.com/1/Leonxlnx/cinetic"
+  "img": "https://opengraph.githubassets.com/1/Leonxlnx/cinetic",
+  "type": "소프트웨어"
  },
  {
   "id": 119,
@@ -1622,7 +1733,8 @@
    "https://github.com/fastrepl/anarlog",
    "https://anarlog.so/download"
   ],
-  "img": "https://opengraph.githubassets.com/1/fastrepl/anarlog"
+  "img": "https://opengraph.githubassets.com/1/fastrepl/anarlog",
+  "type": "소프트웨어"
  },
  {
   "id": 120,
@@ -1638,7 +1750,8 @@
    "https://github.com/funnest-xyz/funnest-charts",
    "https://charts.funnest.xyz"
   ],
-  "img": "https://opengraph.githubassets.com/1/funnest-xyz/funnest-charts"
+  "img": "https://opengraph.githubassets.com/1/funnest-xyz/funnest-charts",
+  "type": "라이브러리"
  },
  {
   "id": 121,
@@ -1652,7 +1765,8 @@
   "links": [
    "https://github.com/google-gemini/demolab"
   ],
-  "img": "https://opengraph.githubassets.com/1/google-gemini/demolab"
+  "img": "https://opengraph.githubassets.com/1/google-gemini/demolab",
+  "type": "스킬"
  },
  {
   "id": 122,
@@ -1667,7 +1781,8 @@
    "https://oh-my-design.kr/ko",
    "https://github.com/kwakseongjae/oh-my-design"
   ],
-  "img": "https://oh-my-design.kr/og-image.png"
+  "img": "https://oh-my-design.kr/og-image.png",
+  "type": "레퍼런스·자료"
  },
  {
   "id": 123,
@@ -1681,7 +1796,8 @@
   "links": [
    "https://logo.style/brand"
   ],
-  "img": "https://logo.style/og/brand-guidelines.png"
+  "img": "https://logo.style/og/brand-guidelines.png",
+  "type": "레퍼런스·자료"
  },
  {
   "id": 124,
@@ -1695,7 +1811,8 @@
   "links": [
    "https://outclass.design"
   ],
-  "img": "https://outclass.design/logos/og.png"
+  "img": "https://outclass.design/logos/og.png",
+  "type": "레퍼런스·자료"
  },
  {
   "id": 125,
@@ -1709,7 +1826,8 @@
   "links": [
    "https://21st.dev"
   ],
-  "img": "https://21st.dev/opengraph-image.png"
+  "img": "https://21st.dev/opengraph-image.png",
+  "type": "라이브러리"
  },
  {
   "id": 126,
@@ -1723,7 +1841,8 @@
   "links": [
    "https://aceternity.com"
   ],
-  "img": "https://www.aceternity.com/banner.jpg"
+  "img": "https://www.aceternity.com/banner.jpg",
+  "type": "라이브러리"
  },
  {
   "id": 127,
@@ -1737,7 +1856,8 @@
   "links": [
    "https://mobbin.com"
   ],
-  "img": "https://mobbin.com/mobbin-marketing-pages/images/og/mobbin.png"
+  "img": "https://mobbin.com/mobbin-marketing-pages/images/og/mobbin.png",
+  "type": "레퍼런스·자료"
  },
  {
   "id": 128,
@@ -1750,7 +1870,8 @@
   "svcs": "",
   "links": [
    "https://youtu.be/7xTGNNLPyMI"
-  ]
+  ],
+  "type": "가이드"
  },
  {
   "id": 129,
@@ -1763,7 +1884,8 @@
   "svcs": "",
   "links": [
    "https://jalammar.github.io/illustrated-transformer/"
-  ]
+  ],
+  "type": "가이드"
  },
  {
   "id": 130,
@@ -1777,7 +1899,8 @@
   "links": [
    "https://cookbook.openai.com"
   ],
-  "img": "https://developers.openai.com/open-graph.png"
+  "img": "https://developers.openai.com/open-graph.png",
+  "type": "가이드"
  },
  {
   "id": 131,
@@ -1791,7 +1914,8 @@
   "links": [
    "https://www.anthropic.com/engineering/building-effective-agents"
   ],
-  "img": "https://assets.claude.com/62ee69f140ef8421d0390ef6f39e411d785b0be1.jpg"
+  "img": "https://assets.claude.com/62ee69f140ef8421d0390ef6f39e411d785b0be1.jpg",
+  "type": "가이드"
  },
  {
   "id": 132,
@@ -1805,7 +1929,8 @@
   "links": [
    "https://pair.withgoogle.com/guidebook"
   ],
-  "img": "https://pair.withgoogle.com/guidebook-v2/images/gbv2-social.png"
+  "img": "https://pair.withgoogle.com/guidebook-v2/images/gbv2-social.png",
+  "type": "가이드"
  },
  {
   "id": 133,
@@ -1819,7 +1944,8 @@
   "links": [
    "https://huggingface.co/learn/llm-course/chapter1/1"
   ],
-  "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/learn/llm-course/chapter1/1.png"
+  "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/learn/llm-course/chapter1/1.png",
+  "type": "가이드"
  },
  {
   "id": 134,
@@ -1833,7 +1959,8 @@
   "links": [
    "https://github.com/n8n-io/werk"
   ],
-  "img": "https://opengraph.githubassets.com/1/n8n-io/werk"
+  "img": "https://opengraph.githubassets.com/1/n8n-io/werk",
+  "type": "기타"
  },
  {
   "id": 135,
@@ -1846,7 +1973,8 @@
   "svcs": "",
   "links": [
    "https://land-book.com/"
-  ]
+  ],
+  "type": "레퍼런스·자료"
  },
  {
   "id": 136,
@@ -1860,7 +1988,8 @@
   "links": [
    "https://github.com/tt-a1i/archify"
   ],
-  "img": "https://opengraph.githubassets.com/1/tt-a1i/archify"
+  "img": "https://opengraph.githubassets.com/1/tt-a1i/archify",
+  "type": "스킬"
  },
  {
   "id": 137,
@@ -1874,7 +2003,8 @@
   "links": [
    "https://skills.hgko.dev/"
   ],
-  "img": "https://skills.hgko.dev/og/home.jpg"
+  "img": "https://skills.hgko.dev/og/home.jpg",
+  "type": "스킬"
  },
  {
   "id": 138,
@@ -1885,7 +2015,8 @@
   "src": "Instagram 스크린샷",
   "summary": "클로드 편집 작업용 GitHub 스킬 7개 설치 목록(스크린샷 기준).",
   "svcs": "Claude",
-  "links": []
+  "links": [],
+  "type": "스킬"
  },
  {
   "id": 139,
@@ -1899,7 +2030,8 @@
   "links": [
    "https://github.com/sunkimk/pinterest-mcp"
   ],
-  "img": "https://opengraph.githubassets.com/1/sunkimk/pinterest-mcp"
+  "img": "https://opengraph.githubassets.com/1/sunkimk/pinterest-mcp",
+  "type": "플러그인·MCP"
  },
  {
   "id": 140,
@@ -1914,7 +2046,8 @@
    "https://github.com/pbakaus/impeccable",
    "https://github.com/coreyhaines31/marketingskills"
   ],
-  "img": "https://opengraph.githubassets.com/1/pbakaus/impeccable"
+  "img": "https://opengraph.githubassets.com/1/pbakaus/impeccable",
+  "type": "스킬"
  },
  {
   "id": 141,
@@ -1929,7 +2062,8 @@
    "https://github.com/LewisOrton/tailremote",
    "https://tailremote.com/"
   ],
-  "img": "https://opengraph.githubassets.com/1/LewisOrton/tailremote"
+  "img": "https://opengraph.githubassets.com/1/LewisOrton/tailremote",
+  "type": "소프트웨어"
  },
  {
   "id": 142,
@@ -1943,7 +2077,8 @@
   "links": [
    "https://tailscale.com/"
   ],
-  "img": "https://cdn.sanity.io/images/w77i7m8x/production-v2/8e0455b2d9b33c6151016afdf2ea81d7623c2f04-1200x628.png"
+  "img": "https://cdn.sanity.io/images/w77i7m8x/production-v2/8e0455b2d9b33c6151016afdf2ea81d7623c2f04-1200x628.png",
+  "type": "소프트웨어"
  },
  {
   "id": 143,
@@ -1957,7 +2092,8 @@
   "links": [
    "https://rustdesk.com"
   ],
-  "img": "https://rustdesk.com/_astro/default.BnGe5sEj_Mm9fb.webp"
+  "img": "https://rustdesk.com/_astro/default.BnGe5sEj_Mm9fb.webp",
+  "type": "소프트웨어"
  },
  {
   "id": 144,
@@ -1975,7 +2111,8 @@
    "https://mockups-design.com",
    "https://graphicburger.com"
   ],
-  "img": "https://www.mockupworld.co/wp-content/uploads/2021/11/mockupworld-mockups-social.png"
+  "img": "https://www.mockupworld.co/wp-content/uploads/2021/11/mockupworld-mockups-social.png",
+  "type": "레퍼런스·자료"
  },
  {
   "id": 145,
@@ -1994,7 +2131,8 @@
    "https://github.com/lewislulu/html-ppt-skill",
    "https://github.com/hugohe3/ppt-master",
    "https://github.com/chuspeeism/dashi-ppt-skill"
-  ]
+  ],
+  "type": "스킬"
  },
  {
   "id": 146,
@@ -2007,7 +2145,8 @@
   "svcs": "shadcn/React/WebGL2",
   "links": [
    "https://liquidglass.onemorethink.dev"
-  ]
+  ],
+  "type": "라이브러리"
  },
  {
   "id": 147,
@@ -2021,7 +2160,8 @@
   "links": [
    "https://github.com/zanwei/design-dna"
   ],
-  "img": "https://opengraph.githubassets.com/1/zanwei/design-dna"
+  "img": "https://opengraph.githubassets.com/1/zanwei/design-dna",
+  "type": "스킬"
  },
  {
   "id": 148,
@@ -2035,7 +2175,8 @@
   "links": [
    "https://guanmo-ai.github.io/ui-moments"
   ],
-  "img": "https://guanmo-ai.github.io/ui-moments/assets/og.jpg"
+  "img": "https://guanmo-ai.github.io/ui-moments/assets/og.jpg",
+  "type": "레퍼런스·자료"
  },
  {
   "id": 149,
@@ -2049,7 +2190,8 @@
   "links": [
    "https://ingotui.com/systems/loopo"
   ],
-  "img": "https://ingotui.com/systems/loopo/opengraph-image"
+  "img": "https://ingotui.com/systems/loopo/opengraph-image",
+  "type": "레퍼런스·자료"
  },
  {
   "id": 150,
@@ -2063,7 +2205,8 @@
   "links": [
    "https://gestalt-wall.vercel.app"
   ],
-  "img": "https://gestalt-wall.vercel.app/opengraph-image.png?opengraph-image.1cbmy38en9shk.png"
+  "img": "https://gestalt-wall.vercel.app/opengraph-image.png?opengraph-image.1cbmy38en9shk.png",
+  "type": "레퍼런스·자료"
  },
  {
   "id": 151,
@@ -2074,7 +2217,8 @@
   "src": "캡션",
   "summary": "화면을 다 만들었는데 어색하면 7가지 중 하나일 때가 많다는 캡션. ①한 단어만 다음 줄로 떨어짐: 줄은 뜻 단위로 끊고 '무료 배송'처럼 붙어야 할 말은 같은 줄에. ②관련 정보끼리 떨어짐: 간격이 모두 같으면 묶음이 안 보임, 제목과 설명은 가깝게 다른 묶음은 멀리. ③굵기가 너무 많음: 4가지면 중요한 곳이 흐려짐, 제목만 굵게 나머지는 보통. ④제목 위아래 간격이 다름: 위 32·아래 6처럼 들쑥날쑥하면 리듬이 깨짐, 8·16 같은 간격 값을 정해 맞춤. 캡션에 ⑤~⑦은 포함되지 않았어요(붙여넣기에서 잘림).",
   "svcs": "",
-  "links": []
+  "links": [],
+  "type": "가이드"
  },
  {
   "id": 152,
@@ -2088,7 +2232,8 @@
   "links": [
    "https://github.com/storytold/vectorcraft"
   ],
-  "img": "https://opengraph.githubassets.com/1/storytold/vectorcraft"
+  "img": "https://opengraph.githubassets.com/1/storytold/vectorcraft",
+  "type": "플러그인·MCP"
  },
  {
   "id": 153,
@@ -2101,7 +2246,8 @@
   "svcs": "Claude/Codex/Gemini/MCP",
   "links": [
    "https://www.threads.com/share/EMY8Ml2X9"
-  ]
+  ],
+  "type": "사례·작품"
  },
  {
   "id": 154,
@@ -2114,7 +2260,8 @@
   "svcs": "Claude/Codex/Gemini/Slack",
   "links": [
    "https://www.threads.com/share/FY9rqAs83"
-  ]
+  ],
+  "type": "사례·작품"
  },
  {
   "id": 155,
@@ -2129,7 +2276,8 @@
    "https://drive.google.com/drive/folders/1v6Iub8srUwNfIT4OJkraIuoN6IvUdsWS",
    "https://blog.naver.com/bnmbi",
    "https://www.instagram.com/bu_cae_/"
-  ]
+  ],
+  "type": "소프트웨어"
  },
  {
   "id": 156,
@@ -2143,7 +2291,8 @@
   "links": [
    "https://github.com/anthropics/skills"
   ],
-  "img": "https://opengraph.githubassets.com/1/anthropics/skills"
+  "img": "https://opengraph.githubassets.com/1/anthropics/skills",
+  "type": "스킬"
  },
  {
   "id": 157,
@@ -2160,7 +2309,8 @@
    "https://github.com/pbakaus/impeccable",
    "https://github.com/blader/humanizer",
    "https://github.com/anthropics/skills"
-  ]
+  ],
+  "type": "스킬"
  },
  {
   "id": 158,
@@ -2174,7 +2324,8 @@
   "links": [
    "https://codelabs.developers.google.com/design-to-code-with-antigravity-stitch",
    "https://mobbin.com/mcp"
-  ]
+  ],
+  "type": "가이드"
  },
  {
   "id": 159,
@@ -2187,7 +2338,8 @@
   "svcs": "UIARC/React/MCP",
   "links": [
    "https://uiarc.dev/pricing"
-  ]
+  ],
+  "type": "라이브러리"
  },
  {
   "id": 160,
@@ -2202,7 +2354,8 @@
    "https://github.com/kuratlielia/uiarc",
    "https://uiarc.dev/pricing"
   ],
-  "img": "https://opengraph.githubassets.com/1/kuratlielia/uiarc"
+  "img": "https://opengraph.githubassets.com/1/kuratlielia/uiarc",
+  "type": "라이브러리"
  },
  {
   "id": 161,
@@ -2215,7 +2368,8 @@
   "svcs": "WebAssembly/GitHub Pages",
   "links": [
    "https://miniminiminiminin.github.io/jorip-watch/"
-  ]
+  ],
+  "type": "사례·작품"
  },
  {
   "id": 162,
@@ -2228,7 +2382,8 @@
   "svcs": "Martius",
   "links": [
    "https://tool.martius.kr"
-  ]
+  ],
+  "type": "소프트웨어"
  },
  {
   "id": 163,
@@ -2241,7 +2396,8 @@
   "svcs": "Martius",
   "links": [
    "https://exam.martius.kr"
-  ]
+  ],
+  "type": "소프트웨어"
  },
  {
   "id": 164,
@@ -2254,7 +2410,8 @@
   "svcs": "Martius",
   "links": [
    "https://kifrs.martius.kr"
-  ]
+  ],
+  "type": "소프트웨어"
  },
  {
   "id": 165,
@@ -2267,7 +2424,8 @@
   "svcs": "Martius",
   "links": [
    "https://agropick.martius.kr"
-  ]
+  ],
+  "type": "소프트웨어"
  },
  {
   "id": 166,
@@ -2280,7 +2438,8 @@
   "svcs": "Martius",
   "links": [
    "https://ai-daily.martius.kr"
-  ]
+  ],
+  "type": "소프트웨어"
  },
  {
   "id": 167,
@@ -2293,7 +2452,8 @@
   "svcs": "Martius",
   "links": [
    "https://life.martius.kr"
-  ]
+  ],
+  "type": "소프트웨어"
  },
  {
   "id": 168,
@@ -2306,7 +2466,8 @@
   "svcs": "Martius",
   "links": [
    "https://zip.martius.kr"
-  ]
+  ],
+  "type": "소프트웨어"
  },
  {
   "id": 169,
@@ -2319,7 +2480,8 @@
   "svcs": "Claude Code/Codex/바이브코딩",
   "links": [
    "https://taehyeonglim.github.io/vibe-noob-escape/"
-  ]
+  ],
+  "type": "가이드"
  },
  {
   "id": 170,
@@ -2333,7 +2495,8 @@
   "links": [
    "https://github.com/chrisryugj/kordoc"
   ],
-  "img": "https://opengraph.githubassets.com/1/chrisryugj/kordoc"
+  "img": "https://opengraph.githubassets.com/1/chrisryugj/kordoc",
+  "type": "플러그인·MCP"
  },
  {
   "id": 171,
@@ -2347,7 +2510,8 @@
   "links": [
    "https://overview.manyfast.io/snsdemo",
    "https://manyfast.io/p/_LP5_AbsFtccQ3s6Ng_Keg"
-  ]
+  ],
+  "type": "사례·작품"
  },
  {
   "id": 172,
@@ -2361,7 +2525,8 @@
   "links": [
    "https://github.com/LuoJiangYong/muse-video-skill"
   ],
-  "img": "https://opengraph.githubassets.com/1/LuoJiangYong/muse-video-skill"
+  "img": "https://opengraph.githubassets.com/1/LuoJiangYong/muse-video-skill",
+  "type": "스킬"
  },
  {
   "id": 173,
@@ -2374,7 +2539,8 @@
   "svcs": "FileSsok/FileTidy/로컬 LLM",
   "links": [
    "https://github.com/Bonvoyez/filessok"
-  ]
+  ],
+  "type": "소프트웨어"
  },
  {
   "id": 174,
@@ -2388,7 +2554,8 @@
   "links": [
    "https://github.com/dkssudgo112/dynamic-immunity"
   ],
-  "img": "https://opengraph.githubassets.com/1/dkssudgo112/dynamic-immunity"
+  "img": "https://opengraph.githubassets.com/1/dkssudgo112/dynamic-immunity",
+  "type": "소프트웨어"
  },
  {
   "id": 175,
@@ -2399,7 +2566,8 @@
   "src": "게시글(캡션) + 검색 확인",
   "summary": "[게시글 설명만, 영상 링크 없음] 작성자가 Opus 5.6에 '알아서 최고 품질 영상을 만들어라'고 시켜 우주 탄생부터 인류 발전, 화성 시대까지를 담은 영상을 얻었고, 같은 방식으로 만든 Astra 6.3 영상을 '아득히 넘어선다'고 평가. 영상 AI가 아니라 코드로만 제작했다고 함. 스택: Python + Blender + PyTorch + CUDA, RTX 3080으로 렌더링. 확인된 배경: Claude Opus 5.6은 2026-12-21 출시(Sonnet 5.6과 함께), 'Astra 6.3'은 OpenAI GPT-6.3 Astra(12/11 출시)로 영상 생성 모델이 아니라 Codex에서 코드·Blender·ffmpeg로 영상을 만드는 방식(Astra 쪽 7편 실험 글 기준 편당 9~21분, API 환산 $1.39~4.33). 미확인: 영상 자체(미시청), 두 영상의 우열(작성자 주관), 프롬프트·작업 시간, 렌더 설정, 소스 공개 여부.",
   "svcs": "Claude Opus 5.6/GPT-6.3 Astra/Blender",
-  "links": []
+  "links": [],
+  "type": "사례·작품"
  },
  {
   "id": 176,
@@ -2413,7 +2581,8 @@
   "links": [
    "https://github.com/referodesign/refero_skill"
   ],
-  "img": "https://opengraph.githubassets.com/1/referodesign/refero_skill"
+  "img": "https://opengraph.githubassets.com/1/referodesign/refero_skill",
+  "type": "스킬"
  },
  {
   "id": 177,
@@ -2426,7 +2595,8 @@
   "svcs": "Opus 5.6/OpenStreetMap/ChatGPT image/Muse",
   "links": [
    "https://rideseoul.asapai.co.kr"
-  ]
+  ],
+  "type": "사례·작품"
  },
  {
   "id": 178,
@@ -2439,7 +2609,8 @@
   "svcs": "M2E/AI DATA/아카이브",
   "links": [
    "http://www.m2e.kr"
-  ]
+  ],
+  "type": "사례·작품"
  },
  {
   "id": 179,
@@ -2450,7 +2621,8 @@
   "src": "게시글(캡션)",
   "summary": "새 홈페이지를 열면 오픈 당일 끝내라는 4가지: ①구글 서치콘솔 소유 확인 + XML 사이트맵 제출 ②네이버 서치어드바이저 소유 확인 + 사이트맵·RSS 등록 ③'검색엔진 차단' 체크박스 해제 여부를 실제 소스에서 확인 ④도메인 DNS에 SPF·DMARC 추가. 안 하면 한 달 뒤 검색이 안 된다는 주장. 회사 홈페이지(irkudos.co.kr) 작업 시 체크리스트로 활용 가능. 미확인: 게시글 출처·작성자, '오픈 당일 무조건'·'한 달 뒤' 같은 시점 주장, 검색 노출에 미치는 실제 효과. 참고: SPF·DMARC는 검색 노출이 아니라 메일 발송 신뢰도(스팸 처리) 관련이며, DKIM은 글에 없음.",
   "svcs": "Google Search Console/Naver Search Advisor/SPF/DMARC",
-  "links": []
+  "links": [],
+  "type": "가이드"
  },
  {
   "id": 180,
@@ -2461,7 +2633,8 @@
   "src": "게시글(캡션)",
   "summary": "정보보호학과 출신 개발사 대표가 올린 배포 전 점검 5가지(AI로 만든 사이트에 특히 권장): ①권한 확인은 서버에서(버튼만 숨기면 API 직접 호출 가능) ②/orders/123을 124로 바꿨을 때 남의 주문이 보이면 IDOR, 로그인이 되어도 '이 사람 주문이 맞는지' 검사가 없으면 발생 ③NEXT_PUBLIC_ 값은 브라우저에 공개되므로 비밀 키 금지 ④Supabase는 RLS부터 확인(꺼져 있으면 공개 키만으로 데이터 읽힐 수 있음) ⑤비밀번호는 SHA-256 대신 Argon2·bcrypt(해시가 빠르면 대입 공격도 빠름). 웹앱·서비스(의결권 앱, e-AGM 등) 배포 전 체크리스트로 활용 가능. 미확인: 작성자 신원·경력, 댓글에 있다는 점검 프롬프트(내용 미공개), 5가지 외 항목.",
   "svcs": "IDOR/Supabase RLS/Next.js/Argon2/bcrypt",
-  "links": []
+  "links": [],
+  "type": "가이드"
  },
  {
   "id": 181,
@@ -2472,7 +2645,8 @@
   "src": "게시글(캡션)",
   "summary": "전문용어를 다 꺼내지 말고 세 줄로 정리하자는 글: SEO = 검색하면 보이게, AEO = 질문하면 답이 되게, GEO = AI에 물으면 언급되게. 셋이 겹치는 부분이 많아 어디부터 손댈지 이 기준으로 정리한다고 함. 회사 홈페이지(irkudos.co.kr) 오픈·개선 시 우선순위 기준으로 활용 가능(관련: 홈페이지 오픈 체크 4가지 카드 179). 미확인: 작성자, 본문에 있다는 우선순위 정리 내용(캡션에 미포함), AEO·GEO 효과를 뒷받침하는 근거.",
   "svcs": "SEO/AEO/GEO",
-  "links": []
+  "links": [],
+  "type": "가이드"
  },
  {
   "id": 182,
@@ -2483,7 +2657,8 @@
   "src": "게시글(캡션)",
   "summary": "도시가 무너지고 빈 택시 한 대가 빠져나가는 영상(소리 포함). 작성자 주장: Claude Opus 5.6(xhigh)이 렌더러·물리·소리를 코드로 작성, Blender와 AI 영상 생성기는 미사용, 재질과 하늘만 무료 자료(Poly Haven) 사용, 나머지는 코드. 제작 과정은 질문하면 답해 준다고 함. 관련: 175번(Opus 5.6으로 코드만으로 만든 우주~화성 영상). 미확인: 영상 원본·링크(캡션에 URL 없음), 작성자, 실제 제작 방식과 'xhigh' 설정, 코드 공개 여부.",
   "svcs": "Claude Opus 5.6/Poly Haven",
-  "links": []
+  "links": [],
+  "type": "사례·작품"
  },
  {
   "id": 183,
@@ -2497,7 +2672,8 @@
   "links": [
    "https://github.com/doorlessai/explainer-video"
   ],
-  "img": "https://opengraph.githubassets.com/1/doorlessai/explainer-video"
+  "img": "https://opengraph.githubassets.com/1/doorlessai/explainer-video",
+  "type": "스킬"
  },
  {
   "id": 184,
@@ -2511,7 +2687,8 @@
   "links": [
    "https://www.instagram.com/p/DhVJuyrkqNO/",
    "https://www.instagram.com/p/DhVJuyrkqNO/?img_index=4&cnvx=MTJtbTE3NGR2cjJ0dQ=="
-  ]
+  ],
+  "type": "가이드"
  },
  {
   "id": 185,
@@ -2526,7 +2703,8 @@
    "https://www.threads.com/@hwanmago/post/DhVdxEQjiZf",
    "https://www.threads.com/share/H5sTQnEtM",
    "https://unpkg.com/@google/stitch@0.13.0/README.md"
-  ]
+  ],
+  "type": "소프트웨어"
  },
  {
   "id": 186,
@@ -2540,7 +2718,8 @@
   "links": [
    "https://github.com/lymvista/DeskDive"
   ],
-  "img": "https://opengraph.githubassets.com/1/lymvista/DeskDive"
+  "img": "https://opengraph.githubassets.com/1/lymvista/DeskDive",
+  "type": "소프트웨어"
  },
  {
   "id": 187,
@@ -2553,7 +2732,8 @@
   "svcs": "Python/Hugging Face/PP-OCR/Tesseract/docTR",
   "links": [
    "https://engineering.runpulse.com/caspian-ocr-mini"
-  ]
+  ],
+  "type": "라이브러리"
  },
  {
   "title": "greensock/gsap-skills — GSAP 공식 AI 스킬 8종 (스크롤 애니메이션, MIT)",
@@ -2568,7 +2748,8 @@
    "https://github.com/greensock/gsap-skills",
    "https://gsap.com"
   ],
-  "id": 188
+  "id": 188,
+  "type": "스킬"
  },
  {
   "title": "Motion AI Kit — Motion(구 Framer Motion) 공식 스킬·MCP (React 애니메이션)",
@@ -2582,7 +2763,8 @@
    "https://motion.dev/docs/ai-kit",
    "https://motion.dev"
   ],
-  "id": 189
+  "id": 189,
+  "type": "플러그인·MCP"
  },
  {
   "title": "transitions.dev — 에이전트용 UI 전환 라이브러리 66종 + Builder·Motion Agent",
@@ -2595,7 +2777,8 @@
   "links": [
    "https://transitions.dev"
   ],
-  "id": 190
+  "id": 190,
+  "type": "소프트웨어"
  },
  {
   "title": "vercel-react-view-transitions — React View Transition API 스킬 (Vercel Labs)",
@@ -2609,6 +2792,19 @@
    "https://skills.sh/vercel-labs/agent-skills/vercel-react-view-transitions",
    "https://github.com/vercel-labs/agent-skills"
   ],
-  "id": 191
+  "id": 191,
+  "type": "스킬"
+ },
+ {
+  "id": 192,
+  "type": "사례·작품",
+  "title": "3D Builds로 사진을 3D 모델로 — Blender·CAD 없이 (사용 후기)",
+  "url": "",
+  "cat": "디자인/UX",
+  "tag": "3D Builds·사진→3D·CAD",
+  "src": "게시글(캡션, 이미지 비교 사진)",
+  "summary": "작성자 후기: 3D Builds로 작업해 보니 Blender와 CAD가 이제 필요 없다는 주장. 비교 이미지는 왼쪽이 원본 사진, 오른쪽이 3D Builds 결과이며, 사진의 왜곡까지 그대로 따라 그려 버린다는 관찰(작성자 설명). 3D Builds는 Claude Artifact의 3D 모델링 유형(3D 출력·STEP·STL·3MF·DXF 파일 생성 등 지원). 미확인: 비교 이미지(이 대화에서는 보이지 않음), 작성자, 'Blender·CAD 불필요' 주장의 범위(치수 정확도·공차·출력 적합성), 사용한 프롬프트와 작업 시간. 참고: 사진 왜곡을 그대로 재현한다면 치수가 중요한 용도에서는 보정이 필요할 수 있음.",
+  "svcs": "3D Builds/Claude Artifact",
+  "links": []
  }
 ]
