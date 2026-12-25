@@ -2144,5 +2144,22 @@
    "https://github.com/anthropics/skills"
   ],
   "img": "https://opengraph.githubassets.com/1/anthropics/skills"
+ },
+ {
+  "id": 157,
+  "title": "발표 자료 스킬 5종 (frontend-slides·UI UX Pro Max·Impeccable·Humanizer·PPTX)",
+  "url": "",
+  "cat": "디자인/UX",
+  "tag": "Claude 스킬·발표자료",
+  "src": "캡션(클로드 #클로드스킬) + 검색 확인",
+  "summary": "발표 자료 품질을 올리는 스킬 5개를 추린 캡션. ①frontend-slides(zarazhangrui): 텍스트나 PPTX로 단일 HTML 슬라이드 제작, 스타일 미리보기로 고르기. ②UI UX Pro Max(nextlevelbuilder): 스타일·팔레트·폰트 조합 카탈로그. ③Impeccable(pbakaus): audit·critique·polish 등 디자인 명령과 안티패턴 규칙. ④Humanizer(blader): 위키백과 'Signs of AI writing' 기반 AI 말투 제거. ⑤PPTX: 앤트로픽 공식 스킬. 설치 예: frontend-slides는 /plugin marketplace add https://github.com/zarazhangrui/frontend-slides, Impeccable은 npx skills add pbakaus/impeccable, UI UX Pro Max는 npm install -g uipro-cli 후 uipro init --ai claude, Humanizer는 git clone https://github.com/blader/humanizer.git ~/.claude/skills/humanizer. 미확인: 캡션의 '스타일 3개 미리보기', Impeccable '점수' 기능, Humanizer '26가지'(확인된 자료는 24가지 표기), 각 SKILL.md 직접 열람, 댓글 정리 자료.",
+  "svcs": "frontend-slides/ui-ux-pro-max/impeccable/humanizer/pptx",
+  "links": [
+   "https://github.com/zarazhangrui/frontend-slides",
+   "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+   "https://github.com/pbakaus/impeccable",
+   "https://github.com/blader/humanizer",
+   "https://github.com/anthropics/skills"
+  ]
  }
 ]
