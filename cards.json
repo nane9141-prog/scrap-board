@@ -2115,5 +2115,20 @@
   "links": [
    "https://www.threads.com/share/FY9rqAs83"
   ]
+ },
+ {
+  "id": 155,
+  "title": "부캐의 포토픽 ver2 (AI 사진 정리 프로그램, 무료 배포)",
+  "url": "https://drive.google.com/drive/folders/1v6Iub8srUwNfIT4OJkraIuoN6IvUdsWS",
+  "cat": "기술/개발",
+  "tag": "사진 정리·AI",
+  "src": "Google Drive 공유 폴더 (@bu_cae_)",
+  "summary": "AI가 사진을 분류해 '삭제할 사진'을 골라 주는 개인 제작 PC 프로그램(Windows·Mac용 zip). 무료 배포지만 비밀번호는 재테크 브리핑 오픈카톡방 공지에 있음. 사용 순서: 사본 폴더 만들기(처음엔 30장 테스트) → 프로그램 열고 비밀번호 입력 → '사본 만들었어요, 시작하기' → 사진 폴더 고르기 → '삭제할 사진' 확인 후 '완료하고 휴지통으로'(되돌리기 가능). 사진은 내 컴퓨터 안에서만 처리하고 인터넷으로 보내지 않는다고 안내. 짧은 동영상·JPG·PNG·아이폰 HEIC 지원. AI 판단이라 틀릴 수 있고 손실 책임은 제작자가 지지 않음. 파일 재배포 금지(저작권 @bu_cae_). 주의: 설치 시 Windows 'PC 보호'·맥 '열지 않음' 경고를 우회해야 하는 서명 없는 프로그램이라 출처를 믿을 때만 사용. 미확인: zip 안의 프로그램은 열어보지 않았고, '인터넷 미전송' 주장은 검증하지 못함.",
+  "svcs": "Windows/macOS",
+  "links": [
+   "https://drive.google.com/drive/folders/1v6Iub8srUwNfIT4OJkraIuoN6IvUdsWS",
+   "https://blog.naver.com/bnmbi",
+   "https://www.instagram.com/bu_cae_/"
+  ]
  }
 ]
