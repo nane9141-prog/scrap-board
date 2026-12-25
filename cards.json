@@ -2362,5 +2362,18 @@
    "https://github.com/LuoJiangYong/muse-video-skill"
   ],
   "img": "https://opengraph.githubassets.com/1/LuoJiangYong/muse-video-skill"
+ },
+ {
+  "id": 173,
+  "title": "FileSsok(파일쏙) — 로컬 AI로 파일 내용까지 읽어 폴더 분류 (구 FileTidy)",
+  "url": "https://github.com/Bonvoyez/filessok",
+  "cat": "기술/개발",
+  "tag": "파일 정리·로컬 LLM·무료",
+  "src": "게시글(제작자) — 저장소 미열람",
+  "summary": "[게시글 설명만, 저장소 미열람] FileTidy의 후속으로 이름을 FileSsok(파일쏙)으로 바꾸고 AI 기능을 추가. 제작자 설명: AI가 파일 내용까지 읽고 폴더 분류, 네트워크 연결 불필요, 마음에 안 들면 되돌리기 가능, 로컬 AI라 외부 전송 없음, 맥(실리콘·인텔)·윈도우 무료. 최초 1회 AI 모델 약 1.3GB 다운로드 필요, 가벼운 로컬 LLM이라 아직 완벽하지 않다고 밝힘. 기존 FileTidy 사용자는 새로 설치 필요. 미확인: 저장소 내용(fetch 한도로 못 읽음), 실제 분류 정확도, 사용 모델·라이선스, 되돌리기 범위, 설치 파일 서명·출처. 설치 파일을 받아 실행하는 앱이므로 릴리스 페이지에서 출처 확인 권장.",
+  "svcs": "FileSsok/FileTidy/로컬 LLM",
+  "links": [
+   "https://github.com/Bonvoyez/filessok"
+  ]
  }
 ]
