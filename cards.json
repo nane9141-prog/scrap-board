@@ -2175,5 +2175,18 @@
    "https://codelabs.developers.google.com/design-to-code-with-antigravity-stitch",
    "https://mobbin.com/mcp"
   ]
+ },
+ {
+  "id": 159,
+  "title": "UIARC (Arc) — AI가 읽는 React UI 컴포넌트·블록 라이브러리 (가격)",
+  "url": "https://uiarc.dev/pricing",
+  "cat": "디자인/UX",
+  "tag": "React UI·컴포넌트",
+  "src": "uiarc.dev/pricing",
+  "summary": "모션이 들어간 React UI 컴포넌트·블록 라이브러리 + AI 도구가 읽는 문서. 코어는 무료 오픈소스. Free($0): 코어 123개, 스타터 블록 15개, CLI, MCP 서버, AI 문서, 계정 불필요. Pro: 연 $149 또는 평생 $249(모션 컴포넌트 101개·블록 110개 추가, CLI·MCP에서 Pro 소스 제공, 1인). Team: $799 일시불 또는 연 $449, 최대 10명. 10명 초과·에이전시는 맞춤 라이선스. 개인·클라이언트·상업 제품에 사용 가능하나 소스를 UI 킷·템플릿으로 재판매 금지. 구매는 대체로 환불 불가(고장 시 환불). 미확인: 실제 컴포넌트 품질·번들 크기, 한국어/접근성 수준, 가격 변동.",
+  "svcs": "UIARC/React/MCP",
+  "links": [
+   "https://uiarc.dev/pricing"
+  ]
  }
 ]
