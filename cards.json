@@ -2161,5 +2161,19 @@
    "https://github.com/blader/humanizer",
    "https://github.com/anthropics/skills"
   ]
+ },
+ {
+  "id": 158,
+  "title": "Stitch + Antigravity 화면 기획 워크플로 (Mobbin MCP 플로우 조사)",
+  "url": "",
+  "cat": "디자인/UX",
+  "tag": "Stitch·Antigravity·Mobbin",
+  "src": "캡션 + 검색 확인",
+  "summary": "캡션의 흐름: ①Mobbin MCP로 화면 단위가 아닌 '가입 절차' 같은 플로우 단위로 조사 ②받은 플로우를 Neon에 전달 ③디자인 시스템을 적용해 Stitch로 앱·웹 미리보기 생성. 확인된 것: Google 공식 코드랩에 Stitch를 MCP로 Antigravity에 연결하는 방법이 있음(Stitch API 키 + MCP 설정, DESIGN.md 추출, React/Tailwind 구현). Mobbin MCP는 화면·멀티스텝 플로우 검색을 지원하고 Pro/Team/Enterprise 플랜 필요. 미확인: 캡션의 'Neon'이 무엇인지(자료 못 찾음), 'Stitch가 완전히 Antigravity에 붙었다'는 표현의 범위, 3단계 전체를 한 번에 돌린 사례, Mobbin 플랜·가격 현재 조건.",
+  "svcs": "Google Stitch/Antigravity/Mobbin MCP",
+  "links": [
+   "https://codelabs.developers.google.com/design-to-code-with-antigravity-stitch",
+   "https://mobbin.com/mcp"
+  ]
  }
 ]
