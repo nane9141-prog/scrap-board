@@ -2307,5 +2307,18 @@
   "links": [
    "https://zip.martius.kr"
   ]
+ },
+ {
+  "id": 169,
+  "title": "바이브코딩 입문 웹북 'vibe-noob-escape' (임태형, 무료 EPUB·PDF)",
+  "url": "https://taehyeonglim.github.io/vibe-noob-escape/",
+  "cat": "리서치/보고서",
+  "tag": "바이브코딩·입문·웹북",
+  "src": "사이트 확인 + 게시글",
+  "summary": "교육학 교수 임태형이 코딩 없이 AI를 쓰던 상태에서 약 6개월 만에 자기 AI 에이전트 시스템을 돌리기까지를 Threads 일일 게시물 10,057건으로 푼 '데이터 회고록'. 대상은 터미널·GitHub·설정이 부담스러운 비개발자 입문자. 구성: 프롤로그 + 1부 연대기(2025.7~2026.7 월별 12장, 다섯 번의 도약) + 2부 분석(지식·실천·사람·변곡점·방법론) + 3부 실전(초보자 팁 모음, 도구 변천사, 실패 박물관, 시스템 해부, FAQ, 에필로그, 도움 준 사람들). 무료: EPUB 0.6MB, PDF(A5, 418쪽, 4.4MB), 브런치 연재. 모든 권리 보유·무단 복제/2차 저작물 금지 표기. 페이지에 Claude Code 언급, Codex는 보이지 않음. 미확인: 본문 내용·품질, 게시글의 '작년 이맘때 시작'과 페이지의 2025년 7월 시작 표기 차이, 조회본은 12/24 저장본.",
+  "svcs": "Claude Code/Codex/바이브코딩",
+  "links": [
+   "https://taehyeonglim.github.io/vibe-noob-escape/"
+  ]
  }
 ]
