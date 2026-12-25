@@ -2541,5 +2541,18 @@
    "https://github.com/lymvista/DeskDive"
   ],
   "img": "https://opengraph.githubassets.com/1/lymvista/DeskDive"
+ },
+ {
+  "id": 187,
+  "title": "Caspian OCR Mini — GPU 없이 CPU에서 도는 12.39MB 오픈웨이트 OCR (Pulse Labs)",
+  "url": "https://engineering.runpulse.com/caspian-ocr-mini",
+  "cat": "기술/개발",
+  "tag": "OCR·오픈웨이트·CPU 추론",
+  "src": "Pulse Labs 엔지니어링 블로그 + 게시글",
+  "summary": "Pulse Labs의 CPU용 오픈웨이트 OCR(v1.0.0). 단어별 텍스트·신뢰도·4개 꼭짓점 좌표(픽셀) 반환. 크기: 초기 12.39MB(영문 인쇄), 모든 라우트 40.73MB, 라우터가 필요한 인식기만 추가 로드. 구조: 검출기 → 줄 이미지 → 전문 인식기 4종(Latin·필기체·CJK·다국어 'world'). 성능(자체 보류 7과제 1,269건): 73.88점으로 7개 중 1위, 비교 OCRia-nano 69.64·Indra 1.2 69.57·PP-OCRv6 Small 68.70·docTR 66.83·PP-OCRv6 Tiny 63.78·Tesseract 5 50.83. 속도: 16코어에서 18.50 pages/s(영수증·필기 혼합), 1코어 1.69 pages/s, 100만 페이지당 약 $14.69 추정. 사용: Python 3.10+, 태그 v1.0.3 clone 후 pip install, `pulse-caspian-ocr invoice.pdf --output words.json`, 첫 실행 시 Hugging Face에서 모델 다운로드. 라이선스: SDK·CLI는 Apache-2.0, 가중치는 Pulse Open-Weights v1.2(평가·결과 공개는 자유, 경쟁 제품 개발·유사 모델 학습은 서면 허가 필요, 사업 이용은 최근 12개월 매출과 외부 투자 모두 US$1M 미만일 때만) — 일반 오픈소스 라이선스가 아님. 한계: 필기체가 가장 약함(GNHK 40.18), 인접 문자 분리·희미한 문장부호 미해결, 512개 필드 테스트에서 깨끗한 스캔 501개 정확 vs 손상 시뮬레이션 414개(소수점 하나로 금액이 100배 달라질 수 있음). 미확인: 한국어 지원 여부(CJK 인식기가 한국어를 포함하는지 문서에 명시 없음), 게시글의 '공개 6과제 72.05점'(본문에서 확인 안 됨), 직접 설치·실행, 벤치마크 독립 검증(과제 정의·부분집합이 원본과 다르다고 문서가 명시). 문서 내용은 2026-12-25 저장본 기준. 참고: 상업 이용 시 라이선스 조건 확인 필요.",
+  "svcs": "Python/Hugging Face/PP-OCR/Tesseract/docTR",
+  "links": [
+   "https://engineering.runpulse.com/caspian-ocr-mini"
+  ]
  }
 ]
