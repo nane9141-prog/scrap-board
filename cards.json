@@ -2923,5 +2923,19 @@
    "https://kimrott.github.io/bro_coli/",
    "https://github.com/KIMROTT/bro_coli"
   ]
+ },
+ {
+  "id": 201,
+  "type": "라이브러리",
+  "title": "affectUI Gradient Floor — 하단에서 번지는 그라디언트 배경 (React 모션 컴포넌트)",
+  "url": "https://www.affectui.com/motion/gradient-floor",
+  "cat": "디자인/UX",
+  "tag": "React·모션·히어로 배경·shadcn",
+  "src": "affectui.com",
+  "summary": "affectUI의 React 모션 컴포넌트. 화면 하단 가장자리에서 흐린 색 그라디언트가 위로 번지고, 두 레이어가 천천히 움직이며 모양이 변한다. 히어로 섹션·AI 기능 소개·CTA 블록 배경용. React 19 필요, 단일 파일·외부 의존성 없음(메타 설명 기준). 설치는 shadcn CLI: npx shadcn@latest add https://www.affectui.com/r/gradient-floor.json 후 GradientFloor를 import. props: colors(3색 배열, 기본 주황·분홍·파랑), speed(모핑 주기 초, 0이면 정지), className, children. 그라디언트 레이어는 스크린 리더에서 숨김. 'affectUI Pro'의 일부로 표기, 제작자 계정 @flohoeller. 미확인: 구현 방식(CSS/Canvas/WebGL 미명시), 가격·라이선스, 실제 동작·성능, prefers-reduced-motion 대응 여부(저장본 2026-12-26 기준).",
+  "svcs": "React/shadcn",
+  "links": [
+   "https://www.affectui.com/motion/gradient-floor"
+  ]
  }
 ]
