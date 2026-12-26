@@ -3152,5 +3152,22 @@
   "links": [
    "https://github.com/NVIDIA/SkillSpector"
   ]
+ },
+ {
+  "id": 216,
+  "type": "라이브러리",
+  "title": "Midone UI AI chat 블록 20개(무료) + Cosmic UI — 대시보드에 AI 영역 붙이는 UI 킷 4링크",
+  "url": "http://midone-ui.com/blocks",
+  "cat": "디자인/UX",
+  "tag": "대시보드·AI 채팅 UI·Tailwind·React/Vue/Svelte·UI 킷",
+  "src": "midone-ui.com·cosmic-ui.com(렌더링 본문) + 게시글",
+  "summary": "대시보드에 'AI 영역'을 넣을 때 쓸 수 있는 UI 킷 링크 모음. ① Midone UI(midone-ui.com): Tailwind 기반 컴포넌트 45개·블록 678개, React·Vue·Svelte·HTML(+Laravel) 지원. 'AI chat' 블록 20개(응답·도구·파일·음성 대화 UI)와 'AI agents' 블록 1개가 무료이고, 컴포넌트·무료 블록은 MIT. 한 줄 명령으로 프로젝트에 추가하며 코딩 에이전트용 MCP 서버도 제공. Pro 블록·템플릿은 올 액세스 연 $149부터(연간·평생·팀 옵션). ② 데모(demo.midone-ui.com/resources): 영상 속 앱 라이브 데모로 제시된 링크인데, 읽힌 건 제목 'Kez'(AI-Ready UI Kits, Admin Dashboards & Developer Tools)뿐이라 화면 구성은 확인 못 함. Kez는 같은 사이트에 나오는 별도 Pro 템플릿. ③ Cosmic UI(cosmic-ui.com): 같은 제작사의 SF 스타일 UI, React·Vue용 컴포넌트 35개·디자인 44종·Pro 블록 102개·스토어 어드민 템플릿 Veltro(Pro). 컴포넌트마다 디자인을 골라 프롬프트 하나를 AI에 복사해 적용하는 방식. 활용: e-AGM 관리자 콘솔 등 대시보드에 AI 채팅/에이전트 패널을 넣을 때 레이아웃·상태 표현 레퍼런스로 참고(스택이 Tailwind·React/Vue/Svelte일 때 바로 적용 가능). 확인 못 한 것: 직접 설치·사용, AI chat 20개 블록의 개별 구성(페이지에 목록 없음), 20개가 프레임워크별로 모두 있는지, Cosmic UI 가격·라이선스, 스크립트 렌더링이라 수치(45/678/4.7점 등)는 사이트 표기 그대로.",
+  "svcs": "Tailwind CSS/React/Vue/Svelte/MCP",
+  "links": [
+   "http://midone-ui.com/blocks",
+   "http://midone-ui.com",
+   "http://demo.midone-ui.com/resources",
+   "http://cosmic-ui.com"
+  ]
  }
 ]
