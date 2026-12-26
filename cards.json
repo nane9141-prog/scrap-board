@@ -2814,8 +2814,8 @@
   "url": "https://github.com/Krocean/PPHTML-BD",
   "cat": "디자인/UX",
   "tag": "PPT·HTML·에이전트 스킬",
-  "src": "GitHub Krocean/PPHTML-BD + 게시글",
-  "summary": "웹 페이지(HTML)를 PowerPoint 슬라이드 안에서 라이브로 실행하게 해 주는 오픈소스 에이전트 스킬(MIT). 원리: .pptm 파일 속 작은 매크로가 슬라이드쇼 중 HTML 영역 위에 Edge WebView2를 띄움(페이지 내용은 파일에 저장, WebView2가 없으면 IE11 엔진 사본, 그다음 정지 이미지). 요구 사항: Windows 10/11, PowerPoint 데스크톱 앱(Microsoft 365 또는 Office 2013+), Claude Code·Codex·Gemini CLI 같은 AI 에이전트. 웹 PowerPoint·Mac은 미지원. 구성: PowerShell 스크립트(new-deck·html2ppt·ppt2html·check-html·doctor 등), 예시 페이지 23개, 시퀀스 템플릿 5개, 테마 17개, 한국어 문서(영문 요약 포함). 설치: 에이전트에게 저장소 URL로 설치를 요청하거나 skills 폴더에 clone(Claude Code는 %USERPROFILE%\\.claude\\skills\\ppt-html) 후 doctor.ps1 실행. 보안 주의: .pptm은 매크로가 필요해 [콘텐츠 사용]을 눌러야 하고 파일 속성에서 차단 해제가 필요할 수 있음. 저장소는 정식 보안 검토를 두지 않았고 회사 정책으로 막힐 수 있으며, 그 경우 웹 .html 버전을 쓰라고 안내. 게시글의 영상 속 PPT(Skydive-Studio.pptm)는 내려받거나 열어 보지 않음. 한계(저장소 표기): Windows 11·PowerPoint LTSC 2024·Edge 157 한 대에서만 테스트, 다른 PC·Office 버전·터치·한글 입력·소리·영상 재생 미검증. 미확인: 직접 설치·실행, 매크로 코드 검토, 영상 속 Skydive PPT의 실제 모습. 저장소 내용은 2026-11-21 저장본 기준이라 그 뒤 변경은 반영 안 됨. 관련: 발표 자료 스킬 156·157·93·109번, HTML→PPTX 변환 108번.",
+  "src": "GitHub Krocean/PPHTML-BD + 게시글 + Threads 영상 캡처",
+  "summary": "웹 페이지(HTML)를 PowerPoint 슬라이드 안에서 라이브로 실행하게 해 주는 오픈소스 에이전트 스킬(MIT). 원리: .pptm 파일 속 작은 매크로가 슬라이드쇼 중 HTML 영역 위에 Edge WebView2를 띄움(페이지 내용은 파일에 저장, WebView2가 없으면 IE11 엔진 사본, 그다음 정지 이미지). 요구 사항: Windows 10/11, PowerPoint 데스크톱 앱(Microsoft 365 또는 Office 2013+), Claude Code·Codex·Gemini CLI 같은 AI 에이전트. 웹 PowerPoint·Mac은 미지원. 구성: PowerShell 스크립트(new-deck·html2ppt·ppt2html·check-html·doctor 등), 예시 페이지 23개, 시퀀스 템플릿 5개, 테마 17개, 한국어 문서(영문 요약 포함). 설치: 에이전트에게 저장소 URL로 설치를 요청하거나 skills 폴더에 clone(Claude Code는 %USERPROFILE%\\.claude\\skills\\ppt-html) 후 doctor.ps1 실행. 보안 주의: .pptm은 매크로가 필요해 [콘텐츠 사용]을 눌러야 하고 파일 속성에서 차단 해제가 필요할 수 있음. 저장소는 정식 보안 검토를 두지 않았고 회사 정책으로 막힐 수 있으며, 그 경우 웹 .html 버전을 쓰라고 안내. 게시글의 영상 속 PPT(Skydive-Studio.pptm)는 내려받거나 열어 보지 않음. 한계(저장소 표기): Windows 11·PowerPoint LTSC 2024·Edge 157 한 대에서만 테스트, 다른 PC·Office 버전·터치·한글 입력·소리·영상 재생 미검증. 미확인: 직접 설치·실행, 매크로 코드 검토, 영상 속 Skydive PPT의 실제 모습. 저장소 내용은 2026-11-21 저장본 기준이라 그 뒤 변경은 반영 안 됨. 관련: 발표 자료 스킬 156·157·93·109번, HTML→PPTX 변환 108번. 게시물 영상 마지막 화면(캡처): '무료 오픈소스 / 누구나 가져다 쓸 수 있습니다' 문구와 이 저장소 링크, 견적서·일정표·가격 제안서·계약서·자기소개서·수료증·인수 확인서 등 한국어 문서 샘플 카드가 보임. 게시물 반응은 좋아요 90·댓글 146·리포스트 4·공유 6(캡처 시점). 샘플이 슬라이드 형태인지는 영상 본편을 못 봐서 불명.",
   "svcs": "PowerPoint/WebView2/PowerShell/Claude Code/Codex/Gemini CLI",
   "links": [
    "https://github.com/Krocean/PPHTML-BD",
@@ -2836,20 +2836,6 @@
   "links": [
    "https://krocean.github.io/ppt-html-100-decks/",
    "https://github.com/Krocean/ppt-html-100-decks"
-  ]
- },
- {
-  "id": 195,
-  "type": "기타",
-  "title": "DOCHTML-BD — 문서 샘플(견적서·계약서 등)을 보여주는 무료 오픈소스 (Krocean, 저장소 미열람)",
-  "url": "https://github.com/Krocean/DOCHTML-BD",
-  "cat": "디자인/UX",
-  "tag": "HTML 문서·오픈소스·문서 샘플",
-  "src": "Threads 영상 캡처(이미지) · 저장소 미열람",
-  "summary": "Threads 영상의 마지막 화면 캡처에서 확인한 내용: '무료 오픈소스 / 누구나 가져다 쓸 수 있습니다' 문구와 github.com/Krocean/DOCHTML-BD 링크(작성자 Krocean). 화면에는 견적서, 일정표, 가격 제안서, 계약서, 자기소개서, 수료증, 인수 확인서 등 한국어 문서 샘플 카드가 위아래로 늘어서 있고 '끝까지 보셨군요. 고맙습니다'로 끝남. 게시물 반응: 좋아요 90, 댓글 146, 리포스트 4, 공유 6(캡처 시점). 관련: 같은 작성자의 PPHTML-BD(193번)와 이름이 비슷해 문서판일 가능성이 있지만, 이는 이름과 샘플에서 한 추측임. 미확인: 저장소 내용(주소가 이미지에만 있어 읽기 도구가 열지 못했고 검색에서도 찾지 못함), 용도·요구 사항(매크로 사용 여부 포함)·라이선스(화면 문구로는 '무료 오픈소스'만 확인), 영상 본편, 주소 철자(캡처에서 읽은 그대로이며 커서가 일부 가림). 저장소 링크를 텍스트로 다시 붙여넣어 주시면 읽고 카드를 보강할 수 있음.",
-  "svcs": "HTML/문서 템플릿",
-  "links": [
-   "https://github.com/Krocean/DOCHTML-BD"
   ]
  }
 ]
