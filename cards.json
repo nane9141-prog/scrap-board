@@ -3046,5 +3046,19 @@
    "https://www.getmaxim.ai/topics/microsoft-presidio",
    "https://pasqualepillitteri.it/en/news/5538/microsoft-presidio-pii-data-protection-ai"
   ]
+ },
+ {
+  "id": 209,
+  "type": "사례·작품",
+  "title": "A Portal into the Artist's Mind (Opus 5.6 에디션) — 화풍 34개 속을 걷는 무료 게임·단편 영화",
+  "url": "http://artists-mind.alexzerntev.chatgpt.site/opus",
+  "cat": "디자인/UX",
+  "tag": "AI 제작 사례·화풍·게임·서브에이전트·Godot",
+  "src": "artists-mind.alexzerntev.chatgpt.site/opus + 게시글",
+  "summary": "해안 풍경을 걸으며 여러 화풍의 그림 속으로 들어가는 무료 게임이자 단편 영화. 지도 조각마다 다른 화풍이 펼쳐지고, 되돌아가면 방금 떠난 그림으로 다시 들어갈 수 있음. 화풍 타임라인 34개(채색 필사본·인상주의·점묘법·우키요에·수묵화·아르누보·큐비즘·다다·초현실주의·팝아트·사이버펑크 등). 게시글 요지: 단순 필터가 아니라 화풍마다 붓터치와 공간 구조 자체가 달라짐. 제작 통계(페이지 기재, Opus 5.6): 14시간 20분, 서브에이전트 215개(출력 반환 기준), 모델 응답 39,495회, 캐시 제외 토큰 약 4.4억, 캐시 포함 약 100.8억 — 게시글의 '100억 토큰'은 캐시 포함 수치. 같은 기획을 GPT-6.3 Astra로 만든 에디션도 있음(27시간 25분, 서브에이전트 0, 캐시 포함 약 13.1억). 페이지는 토큰 집계 방식이 도구마다 달라 비용 비교에는 쓸 수 없다고 명시. 사용 기술: Godot 4.8·GDScript, Blender·MakeHuman, Python(붓질 배치·영상 스크립트), FFmpeg. 다운로드: Windows ZIP 1.74GB(서명되지 않은 빌드, Windows 10/11·Vulkan 필요, 해제 약 5GB), macOS·Linux 빌드, SHA-256 제공, 오프라인 플레이, 섬광·움직이는 패턴 포함. 라이선스: 개인 비상업적 플레이 무료, 재배포·2차 창작·상업 이용은 서면 허가 필요(© 제작자 Alex Zerntev). 참고점: 화풍별 '붓질 배치+공간 구조' 접근, 역할 부여한 서브에이전트(화가·평론가) 대량 병렬 제작 방식 — 영상·브랜딩 작업 레퍼런스. 주의: 서명 안 된 대용량 실행 파일이라 설치 전 공식 링크·체크섬 확인 권장, 본 카드 작성 중 다운로드·실행하지 않음. 미확인: 실제 플레이 품질, '리트리버' 등 게시글 표현의 맥락, 200개 이상 서브에이전트가 맡은 구체 역할, 페이지가 http 주소(암호화 없음).",
+  "svcs": "Claude Opus 5.6/Godot/Blender/FFmpeg",
+  "links": [
+   "http://artists-mind.alexzerntev.chatgpt.site/opus"
+  ]
  }
 ]
