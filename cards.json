@@ -3076,5 +3076,21 @@
    "https://apps.apple.com/kr/app/id1502097971",
    "https://www.kmooc.kr/intro"
   ]
+ },
+ {
+  "id": 211,
+  "type": "가이드",
+  "title": "보리스 체르니(Claude Code 제작자)의 현재 사용법 12가지 + 내 Claude Code 점검 프롬프트",
+  "url": "",
+  "cat": "기술/개발",
+  "tag": "Claude Code·사용 습관·auto mode·프로젝트·루틴",
+  "src": "게시글(캡션, 출처 표기: bcherny X) + 정리 기사 3건으로 원 스레드 확인",
+  "summary": "12가지(게시글 번역 요약): ① 일은 대부분 프로젝트(Projects)에 크게 맡김 ② 내 컴퓨터 말고 클라우드에서 실행 ③ 허락 버튼 대신 auto mode ④ Claude가 스스로 확인할 방법(검증 스킬 등)을 줌 ⑤ 반복 일은 예약(루틴)으로 ⑥ 순서 말고 원하는 결과를 말함 ⑦ 회사 도구를 MCP로 연결 ⑧ 제품·디자인·보안 원칙을 문서로 둠 ⑨ 코드 검토도 Claude가 ⑩ '0.5초 안에 뜨게'처럼 목표를 수치로 줌 ⑪ 어려운 건 영상·그림으로 설명시킴 ⑫ 안 될 것 같은 일도 시켜봄. 원 출처 확인: 보리스 체르니의 2026-12-23 X 스레드로, 관련 기사들이 12가지 습관으로 정리(작업의 95%를 Projects에서, 5%는 Slack용 Tag, 세션은 클라우드, 승인은 auto mode — 둘째 Claude가 도구 호출을 검토, 주간 유지보수는 루틴). 일부는 팀·기업 요금제가 필요하고(자동 검토·Slack 연동 등 추가 비용) 나머지는 개인 유료 요금제에서 가능하다고 정리한 글도 있음. 게시글의 점검 프롬프트(복붙): 읽기만 하고 아무것도 바꾸지 말 것, 비밀번호·키 값은 열지도 출력하지도 말 것, 최근 대화·CLAUDE.md·설정·스킬을 보고 7개 항목(결과 중심 지시·스스로 확인 수단·예약 반복·도구 연결·원칙 문서·권한 확인으로 멈춤·과도한 쪼개기)을 잘함/부족/확인 못 함으로 표시, 판단마다 근거 1개, 추측은 추측이라 표기, 효과 큰 3개만 골라 바꿀 내용·단점을 보여주고 내가 고른 것만 적용. 활용: 사용 중인 Claude Code 환경 점검, 반복 작업 예약화·원칙 문서화 아이디어. 주의: auto mode·클라우드 실행은 권한 범위를 정해 두고 회사 자료·보안 정책 확인 후 사용 — 위 프롬프트는 읽기 전용 지시지만 실행 전 내용 확인 권장. 미확인: 원 스레드 원문 직접 열람(X는 읽지 않음), 게시글 번역의 정확도, 한국어 환경·내 요금제에서의 제공 여부.",
+  "svcs": "Claude Code/Projects/auto mode/MCP",
+  "links": [
+   "https://www.testmuai.com/blog/boris-cherny-claude-code/",
+   "https://fourweekmba.com/how-claude-codes-creator-uses-claude-code-now-12-habits/",
+   "https://www.inside.com.tw/article/43247-claude-code-boris-cherny-12-habits-projects-cloud-auto-mode-verify-routines"
+  ]
  }
 ]
