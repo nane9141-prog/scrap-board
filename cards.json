@@ -3169,5 +3169,20 @@
    "http://demo.midone-ui.com/resources",
    "http://cosmic-ui.com"
   ]
+ },
+ {
+  "id": 217,
+  "type": "레퍼런스·자료",
+  "title": "hanbok-prompt-kit — AI 이미지·영상용 한복·조선 궁궐 프롬프트 도감 (MIT, v0.3.3)",
+  "url": "https://github.com/yeonseo-studio/hanbok-prompt-kit",
+  "cat": "브랜딩/영상",
+  "tag": "한복·AI 프롬프트·네거티브·고증·오픈소스·갓",
+  "src": "GitHub yeonseo-studio/hanbok-prompt-kit(클론, 커밋 2026-12-26) + 게시글",
+  "img": "https://opengraph.githubassets.com/1/yeonseo-studio/hanbok-prompt-kit",
+  "summary": "AI가 한복을 기모노·한푸로 섞어 그리는 문제를 줄이려는 한국 한복·조선 궁궐 프롬프트 도감. 저장소를 직접 열어 확인: data/catalog.json 63항목(복식·머리·장신구·소품)과 palace-backgrounds.json 25곳(궁궐·한옥·지방·제주·서원), 가이드 7종(혼동 방지 네거티브, 부위별 구조, 사계절, 신분·품계, 갓 7종, 생애주기·신발, 실전 프롬프트 18종 T01~T18), 샘플 이미지 11장(9:16, AI 생성). 항목마다 한국어·영문·로마자 명칭, 구조 특징, 색감, 영문 프롬프트 블록, 항목별 네거티브가 들어 있음. 핵심 방식: 동정·고름·배래 같은 부위 명칭을 앵커로 넣고, 기모노·한푸·자금성·사무라이 등은 네거티브로 밀어냄. 조립식: [인물 프롬프트]+[배경 프롬프트]+[빛·렌즈]+[긍정 앵커], 네거티브는 전역+항목+배경 3겹. Midjourney·Flow/Veo·Nano Banana·Stable Diffusion/ComfyUI별 사용 팁 포함. 라이선스: 코드·프롬프트·카탈로그 텍스트 MIT(© 2026 yeonseo, 연서AI스튜디오), 참고 사실은 각 기관 이용조건(SOURCES.md). 참고 유튜브 5곳은 외부 링크로만 소개하며 제휴·감수 관계 없음. 활용: 한복·궁궐 장면 AI 영상/이미지 제작 시 복붙 프롬프트·네거티브 레퍼런스, 사극형 인트로·프로모션 영상 비주얼 참고. 확인 못 한 것: 프롬프트로 실제 생성해 본 결과, 고증의 정확성(저장소가 공식·공공 자료로 확인했다고 밝히나 제3자 감수 없음), 샘플 이미지의 별도 이용 조건(README는 코드·텍스트만 MIT로 명시), 유튜브 5개 링크의 유효성.",
+  "svcs": "Midjourney/Veo/Flow/Nano Banana/Stable Diffusion/ComfyUI",
+  "links": [
+   "https://github.com/yeonseo-studio/hanbok-prompt-kit"
+  ]
  }
 ]
