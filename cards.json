@@ -3121,5 +3121,21 @@
   "links": [
    "https://github.com/openai/openai-live-esp32"
   ]
+ },
+ {
+  "id": 214,
+  "type": "사례·작품",
+  "title": "자체 ADE로 맥 전체를 앱에서 제어 — Aside+Ego Lite 기능을 합친 자체 에이전트 브라우저 (프로필 자동 선택·작업 후 칼같이 닫기)",
+  "url": "",
+  "cat": "기술/개발",
+  "tag": "에이전트 브라우저·ADE·Aside·Ego Lite·직접 제작",
+  "src": "게시글(캡션) + Ego Lite·Aside 비교 글 3건",
+  "summary": "게시글(작성자 후기): 자체 ADE를 만들어 앱으로 내 맥의 모든 것을 제어. 처음엔 Aside를 모바일로 스트리밍하다 Ego Lite로 바꿨지만, 에이전트용 브라우저치고 버그·메모리 사용량·불편이 많아 자체 브라우저에 Aside+Ego Lite 기능을 합쳐 하나로 제작. 핵심은 에이전트가 스스로 프로필을 골라 작업하고 끝나면 칼같이 닫는 것. 배경 정보(검색 확인): Ego Lite는 Citro Labs의 오픈소스 브라우저로, 사람과 에이전트가 한 브라우저를 동시에 쓰도록 설계 — 에이전트는 같은 브라우저의 별도 Space에서 일하고 내 탭은 영향받지 않음, 첫 실행 때 Chrome 데이터(로그인·쿠키·확장·북마크)를 가져오면 에이전트가 로그인 상태를 상속, Claude Code 등에서 /ego-browser 스킬로 호출, 여러 Space 병렬 실행 가능, 무료. Aside는 브라우저 안에 자체 에이전트가 있음(카드 202·203). 사용자 비교 글(한 달·63건): Aside 29건·Ego Lite 19건 우세·15건 무승부, 검색·조회는 Aside, 자료 추출·파일 저장·노션 하위 페이지는 Ego Lite가 강점, 토큰 소모는 Ego Lite가 더 많다는 측정도 있음(화면을 Claude가 직접 읽기 때문). 활용: 에이전트에게 브라우저를 맡길 때 '프로필 분리+작업 후 정리' 규칙, 반복 업무엔 Ego Lite·검색엔 Aside처럼 역할을 나누는 접근. 주의: 로그인 쿠키를 가져오는 구조이므로 에이전트가 접근할 프로필 범위를 정하고, 자체 제작 도구는 보안 검증이 필요. 미확인: 작성자가 만든 앱의 이름·공개 여부·구현 방식(게시글에 없음), ADE의 정확한 뜻(Orca 카드 87의 'ADE'와 같은 용어로 보이나 확인 못 함), Ego Lite 현재 버전·버그 상태.",
+  "svcs": "Aside/Ego Lite/Claude Code",
+  "links": [
+   "https://github.com/citrolabs/ego-lite/wiki",
+   "https://daleseo.com/ego-lite/",
+   "https://www.gpters.org/ai-agent/post/ego-lite와-aside를-한-달-써-보고-둘-다-남긴-이유-mxd163zw"
+  ]
  }
 ]
