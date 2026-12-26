@@ -3184,5 +3184,19 @@
   "links": [
    "https://github.com/yeonseo-studio/hanbok-prompt-kit"
   ]
+ },
+ {
+  "id": 218,
+  "type": "레퍼런스·자료",
+  "title": "Accordee 데모 — 리드 CRM 테이블 UX(열 리사이즈·정렬·필터·표시 설정)",
+  "url": "http://demo.accordee.app/leads",
+  "cat": "디자인/UX",
+  "tag": "CRM·데이터 테이블·열 리사이즈·정렬·대시보드 UX",
+  "src": "demo.accordee.app/leads(WebFetch) + 게시글 캡션",
+  "summary": "B2B 팀용 AI 기반 CRM 'Accordee'의 Leads 화면 데모. 게시글 캡션은 'CRM 테이블에 드래그앤드롭·리사이즈·정렬 UX'. 확인된 화면: 상단 탭(Open·My leads·Won·Lost·All 건수 표시), 요약 지표(열린 파이프라인·가중 금액·승률·평균 마감일), 테이블 컬럼(회사·단계·금액·확률·예상 마감일·담당자 연락처·다음 단계·유입 경로·담당자·최근 활동). 보기 설정: 테이블/개요 카드 전환, 행 높이, 열 너비 조정과 초기화, 열 표시·숨김, 필터(Stage/Owner/Tag), 정렬, 내보내기. 소개 문구상 완성된 Next.js 코드베이스를 한 번 결제해 소유·배포하는 판매 형태(현재 v4.0.0 표기), AI 에이전트와 Stripe MCP 연동 언급. 활용: e-AGM 관리자 콘솔·운영관리 시스템의 목록 테이블(열 폭·표시·행 높이·필터 설정 UX) 레퍼런스. 확인 못 한 것: 드래그앤드롭(행·열 순서 이동)은 페이지 텍스트에서 확인되지 않아 캡션 주장만 있음, 실제 조작감, 가격·라이선스 조건, 제작자(페이지에 명시 없음), 코드 품질.",
+  "svcs": "Next.js/Stripe MCP",
+  "links": [
+   "http://demo.accordee.app/leads"
+  ]
  }
 ]
