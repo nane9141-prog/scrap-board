@@ -3213,5 +3213,21 @@
   "links": [
    "https://github.com/scrolltide/ai-studio-skill"
   ]
+ },
+ {
+  "id": 220,
+  "type": "가이드",
+  "title": "내가 지운 AI 말투를 규칙 파일(스킬)로 — 개인 금지 표현 44개 + 검사 스크립트 운영법",
+  "url": "",
+  "cat": "비즈니스/마케팅",
+  "tag": "AI 글쓰기·말투 교정·스킬·humanizer·한국어",
+  "src": "게시글 캡션(URL 없음, 저자·원문 미확인) + 웹 검색으로 humanizer 계열 확인",
+  "summary": "Claude 초안을 고칠 때마다 같은 표현('세 개의 축', '판정합니다', '오르내립니다', 줄표 —)을 지우던 작성자가, '자연스럽게 써 줘'를 반복하는 대신 지운 표현을 모아 규칙 파일(스킬)로 만든 운영법. ①Claude가 글을 쓸 때마다 규칙 파일을 읽음 ②다 쓰면 스크립트가 걸리는 문장을 찾아 줌 ③같은 지적이 두 번 나오면 목록에 한 줄 추가, 현재 검사 규칙 44개. 결론: 회사 글을 AI로 쓴다면 좋은 프롬프트를 찾기보다 내가 고친 표현을 모아 두는 데 시간을 쓰는 편이 낫다. 맥락: 영어권에는 위키백과 편집자 모임(WikiProject AI Cleanup)이 정리한 'AI 글의 징후' 목록(Wikipedia:Signs of AI writing)을 바탕으로 한 humanizer 스킬(Siqi Chen, blader/humanizer)이 있고, 검색으로 확인한 바 초기 버전은 24개 패턴, 현재 README는 35개 패턴·최종 'AI 티' 점검 후 재작성 단계·본인 글 샘플 기반 문체 보정을 설명하며 MIT. 중국어판 humanizer-zh(op7418)도 확인됨(설치는 npx skills add 또는 ~/.claude/skills 복사). 활용: 영어 목록 번역본보다 본인이 반복해서 지운 한국어 표현을 쌓는 방식이 한국어 IR·보고서 글에 직접 맞음. 이미 카드 157에 Humanizer가 발표 자료 스킬 5종 중 하나로 있음. 운영 요령(원문 요지): 지적 2회 반복 시 1줄 추가, 스크립트 검사와 규칙 읽기 병행. 확인 못 한 것: 작성자와 원 게시 위치, 44개 규칙의 실제 목록·스크립트(미공개), 게시글의 '중국어판 별 2만 5천 개' 수치(검색에서는 영어 원본 blader/humanizer가 2만 3천여 개로 보인 등록처 기록이 있었고 중국어판 수치는 못 찾음), '베이징 디자이너'라는 제작자 설명 검증.",
+  "svcs": "Claude Skills/Wikipedia Signs of AI writing/humanizer",
+  "links": [
+   "https://github.com/blader/humanizer",
+   "https://github.com/op7418/humanizer-zh",
+   "https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing"
+  ]
  }
 ]
