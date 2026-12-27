@@ -3344,5 +3344,21 @@
    "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
    "https://github.com/nolly-studio/cult-ui"
   ]
+ },
+ {
+  "id": 228,
+  "type": "사례·작품",
+  "title": "경복궁 3D 제작 소스 공개 — Blender Python + Claude Opus 5.6, 광화문에서 v50까지 (Airship Studio)",
+  "url": "https://github.com/Rneayan/gyeongbokgung-procedural-3d",
+  "cat": "브랜딩/영상",
+  "tag": "3D·Blender·절차적 모델링·Claude Code·반복 개선·경복궁",
+  "src": "GitHub Rneayan/gyeongbokgung-procedural-3d(클론, 커밋 2026-12-27) + 제작기 블로그(WebFetch) + 게시글",
+  "img": "https://opengraph.githubassets.com/1/Rneayan/gyeongbokgung-procedural-3d",
+  "summary": "광화문 하나에서 시작해 경복궁 전체를 v50까지 고치며 만든 Blender Python 코드의 열람용 공개본. 저장소 확인: src(독립 데모와 초기 지오메트리 함수), production-reference(광화문 초기 스크립트, v50까지의 모델링·재질·조명·수정 스크립트, 카메라·샷 계획), docs(제작 노트·출처), media(v50 50샷 리뷰 보드, 무음 미리보기 MP4, 데모 렌더). 독립 데모: Blender 5.3.x(5.3.1 테스트)에서 blender -b --factory-startup --python src/demo.py -- 출력폴더 로 단순화한 문루·마당 장면(약 6.5만 면)과 PNG 생성, 외부 참고 파일·텍스처·폰트 불필요. 공개 제외: 최종 v50 장면 파일(약 2.9GB), 이전 장면 버전, 외부 에셋, 사운드트랙이라 일부 스크립트는 단독 실행 불가. 라이선스: 열람용 공개로 일반적 재사용 라이선스 없음(RIGHTS.md), 플랫폼의 보기·포크 권한과 제3자 라이선스는 별개. 제작기(작성자 서술): 수정마다 덮어쓰지 않고 버전 번호를 올림. v05~v14 낮에 짧은 피드백으로 그림체 확정, v16~v35는 목표 버전·멈춤 조건(사용 한도·아침 8시)·저장 규칙을 걸어 새벽에 위임하고 클로드가 카메라 시점마다 이미지를 열어 약한 곳을 수정, v36~v50은 석상·재질·향로·비단 등 세부 보정과 부작용 재점검. 광화문 v01~v02는 Codex, 이후는 Claude Code가 담당, AGENTS.md와 인수인계 문서를 공유 폴더에 둠. 수치: v38 파일 5.5GB·프레임 2,569ms → 최적화 후 62ms, v39 1.7GB, 최종 영상은 96컷·2분 4초, 촬영 약 8시간 10분·2,898장. 한계: 음악은 사람이 선택, 컷 연출·분위기는 사람 판단 필요, 향로 용머리 등 일부 조형은 실물과 다름, 작성자 평가는 2~3년차 직원 수준, 한 대화를 길게 이어가면 토큰의 약 95%가 이전 내용 재읽기에 쓰임. 자료는 국가유산청 도면·이미지, OpenStreetMap, Poly Haven 등 참고(국가유산청 3D 파일은 미사용). 활용: 목표·멈춤 조건·버전 저장 규칙을 걸어 에이전트에 반복 개선을 맡기는 워크플로(영상·디자인 작업에도 적용 가능)와 코드로 만드는 3D 장면의 구조 참고 — 카드 175(Opus 5.6 코드 영상)와 같은 계열. 주의: 코드를 가져다 쓸 수 없는 열람용이며 문화유산 정밀 복원이 아닌 시각적 해석. 확인 못 한 것: 데모 직접 실행, 제작 비용·토큰 사용량, 영상 본편, 코드 품질, 영문 제작기와의 차이.",
+  "svcs": "Blender 5.3/Python/Claude Code/Codex/OpenStreetMap/Poly Haven",
+  "links": [
+   "https://github.com/Rneayan/gyeongbokgung-procedural-3d",
+   "https://www.airshipstudio.net/blog/claude-opus-5-6-guide-vs-my-workflow.html"
+  ]
  }
 ]
