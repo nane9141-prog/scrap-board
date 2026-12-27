@@ -3360,5 +3360,20 @@
    "https://github.com/Rneayan/gyeongbokgung-procedural-3d",
    "https://www.airshipstudio.net/blog/claude-opus-5-6-guide-vs-my-workflow.html"
   ]
+ },
+ {
+  "id": 229,
+  "type": "소프트웨어",
+  "title": "AnythingLLM — 내 PC에서 돌리는 올인원 AI 앱 (문서 채팅·에이전트·MCP, MIT)",
+  "url": "https://github.com/Mintplex-Labs/anything-llm",
+  "cat": "기술/개발",
+  "tag": "로컬 AI·문서 채팅·RAG·에이전트·MCP·오픈소스",
+  "src": "GitHub Mintplex-Labs/anything-llm(WebFetch 저장본 2026-10-23) + 게시글",
+  "img": "https://opengraph.githubassets.com/1/Mintplex-Labs/anything-llm",
+  "summary": "개인용 ChatGPT처럼 쓰는 올인원 AI 앱으로 기본적으로 로컬에서 실행. 문서(PDF·TXT·DOCX 등)를 넣고 출처 표시와 함께 문서 내용으로 대화, 내장 로컬 LLM 엔진 또는 OpenAI·Anthropic 등 클라우드 LLM 선택 연결, 노코드 에이전트 빌더·커스텀 에이전트·예약 작업(cron), MCP 호환, 도구 자동 선택, 자동 메모리, 개발자용 API. 다중 사용자 권한 관리는 Docker 버전만 지원. 설치: 데스크톱 앱(Mac·Windows·Linux), Docker, AWS·GCP·Render 등 배포 템플릿. 라이선스 MIT. 별 약 67.5k·포크 7.6k(저장본 2026-10-23, 게시글은 6.9만으로 표기 — 현재 수치는 직접 확인 필요). 활용: 계약서·내부 자료를 외부 서비스에 올리기 꺼려질 때 로컬 모델+로컬 저장으로 문서 Q&A 환경 구성, 소규모 팀 내부 문서 챗봇 후보. 주의(게시글이 말하지 않은 것): ①'내 PC에서 돌린다'와 '문서가 밖으로 안 나간다'는 다름 — 클라우드 LLM(OpenAI 등)을 연결하면 질문과 검색된 문서 조각이 해당 업체로 전송되므로, 민감 문서는 로컬 모델을 선택해야 함. ②익명 사용 통계(PostHog: 설치 유형, 문서 추가·삭제 이벤트(내용 제외), 벡터 DB·LLM 종류, 채팅 전송 이벤트)를 수집하며 DISABLE_TELEMETRY=true 또는 앱 설정에서 끌 수 있음. ③로컬 모델 품질·속도는 PC 사양에 좌우. 확인 못 한 것: 최신 릴리스 버전(페이지에서 v1.11.2만 보임), 실제 설치·문서 인용 정확도, 한국어 문서 성능, 로컬 모델 권장 사양, 예약 작업·MCP 세부 동작.",
+  "svcs": "AnythingLLM/OpenAI/Anthropic/Docker/MCP/PostHog",
+  "links": [
+   "https://github.com/Mintplex-Labs/anything-llm"
+  ]
  }
 ]
