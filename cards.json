@@ -3293,5 +3293,23 @@
    "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
    "https://huggingface.co/blog/CohereLabs/cohere-transcribe-03-2026-release"
   ]
+ },
+ {
+  "id": 225,
+  "type": "레퍼런스·자료",
+  "title": "편집 디자인 과제 사이트 5곳 — Fonts In Use·It's Nice That·Google Fonts·Coolors·Mockups Design",
+  "url": "http://fontsinuse.com",
+  "cat": "디자인/UX",
+  "tag": "편집 디자인·책·잡지·브로슈어·서체·팔레트·목업",
+  "src": "각 사이트 직접 렌더링 확인(2026-12-27) + 게시글",
+  "summary": "책·잡지·브로슈어 과제용 사이트 5곳(게시글 분류). ①Fonts In Use(fontsinuse.com): 독립 타이포그래피 아카이브, 포맷 필터에 Books 7,211·Magazines/Periodicals 1,993·Booklets/Pamphlets 2,623건, 주제·서체별 탐색 가능 → 서체 고를 때 실제 사용례 확인. ②It's Nice That(itsnicethat.com): 디자인·크리에이티브 매체, 인기 태그에 Book·Magazine·Zine·Typography·Font 등이 있어 표지 방향이 막힐 때 사례 탐색. ③Google Fonts(fonts.google.com): 언어(Language)·글꼴 성격(Feeling)·분류(세리프·산세리프 등) 필터, 확인 시점 1,961개 패밀리 → 한글 서체 탐색 시 언어 필터 사용(필터 존재는 확인, '한국어 선택 시 무료 한글 서체만'은 직접 선택해 보지 않음). ④Coolors(coolors.co): 팔레트 생성기, Image Picker로 사진에서 색을 뽑아 팔레트 생성, 대비 검사·팔레트 시각화 도구도 제공(일부 기능은 가입·유료 가능성 있음). ⑤Mockups Design(mockups-design.com): 무료 PSD 목업, 사이트 문구상 가입·리다이렉트 없음·브라우저 온라인 편집 지원, Book 카테고리에 Perfect bound novel·Softcover A5 등이 있고 하드커버 여부는 확인 못 함. 라이선스: 상업적 이용·고객 작업 가능, 출처 표기 불필요, 단 PSD 등 원본 파일 재배포와 스톡 사이트 판매 금지(샘플 디자인을 바꾼 뒤 평면 이미지로 저장한 결과물은 공유 가능). 활용: IR 보고서·주총 소집통지서 등 편집물 시안의 서체·색·목업 레퍼런스. 참고: Mockups Design은 카드 144(목업 사이트 5곳)에도 있음. 확인 못 한 것: Coolors 무료 한도, Google Fonts의 한국어 필터 결과 수, 하드커버 목업 유무, 각 사이트의 광고·쿠키 동의 정책.",
+  "svcs": "Fonts In Use/It's Nice That/Google Fonts/Coolors/Mockups Design",
+  "links": [
+   "http://fontsinuse.com",
+   "http://itsnicethat.com",
+   "http://fonts.google.com",
+   "http://coolors.co",
+   "http://mockups-design.com"
+  ]
  }
 ]
