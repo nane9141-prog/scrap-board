@@ -3455,5 +3455,22 @@
    "http://github.com/Shubhamsaboo/awesome-llm-apps",
    "http://github.com/florinpop17/app-ideas"
   ]
+ },
+ {
+  "id": 235,
+  "type": "라이브러리",
+  "title": "GNM + GLR v4 + mesh-2-hair — 3D 머리·얼굴 모델 & 헤어 생성 도구 3종 (인도네시아어 게시글)",
+  "url": "https://github.com/google/GNM",
+  "cat": "기술/개발",
+  "tag": "3D 모델링·얼굴 랜드마크·헤어 그루밍·WebGPU·오픈소스",
+  "src": "GitHub·Hugging Face 3개 페이지(WebFetch 저장본 2026-10~12) + 게시글",
+  "img": "https://opengraph.githubassets.com/1/google/GNM",
+  "summary": "인도네시아어 게시글('Antigravity model Helium + GNM + GLR + mesh2hair = 참조 사진만 넣으면 3D 모델링이 끝')이 묶은 3개 저장소. ①GNM(google): 정식 명칭 Generative aNthropometric Model and Ecosystem, 3D 파라메트릭 인체 모델+인식 스택이 목표이고 첫 공개 패키지는 GNM Head(머리·얼굴 3D 통계 모델). 정체성·표정·머리 자세 분리 제어, 눈알·치아·혀 포함, NumPy·JAX·PyTorch·TensorFlow 지원, Apache-2.0, 별 1.6k(저장본 2026-10-15), 기술 보고서 arXiv 2607.23687. 사진→3D 입출력은 페이지에 명시 없음. ②GLR v4(google/glr-v4, Hugging Face): 얼굴 2D 랜드마크 검출 모델(729점: 얼굴 663+혀 66), ViT 기반, 입력은 얼굴 크롭 RGB 1장(448×448), 출력은 점 좌표와 불확실성, GNM 얼굴 모션 재구성용 2D 대응점 제공, 단일 얼굴·단일 프레임 기준, 얼굴 인식·생체 감시·다중 인물은 사용 범위 밖, gnm 패키지로 모델 자동 다운로드, Small 약 33MB·Large 약 1.59GB(TFLite), Apache-2.0. ③mesh-2-hair(vibegameengine): Tripo·Meshy·Rodin·ZBrush 등으로 만든 단일 메시 GLB 캐릭터 흉상을 넣으면 머리 재구성과 3D 스트랜드 헤어·수염 그루밍을 생성, 브라우저 WebGPU에서 실행, 7종 브러시 스컬프트·XPBD 물리, Unreal Engine 5/MetaHuman용 Alembic(.abc)·obj·json·glb 내보내기, Node 20+·WebGPU 브라우저 필요, MIT, 별 10(저장본 2026-12-14). 활용: 3D 아바타·캐릭터 제작 파이프라인 연구, 이미 만든 흉상 메시에 헤어를 붙이는 용도. 정정할 점: 게시글은 '참조 사진만 넣으면 끝'이라 하지만, 확인한 페이지상 GLR은 2D 랜드마크 검출기이고 mesh-2-hair는 사진이 아니라 이미 만들어진 GLB 메시를 입력으로 받음. 세 도구를 사진 한 장으로 이어 주는 자동 파이프라인은 페이지에서 확인되지 않으며, 'Antigravity model Helium (extra high)'도 확인 못 함(Antigravity 쪽 모델명으로 보이나 미검증). 주의: mesh-2-hair는 별 10개의 신생 프로젝트라 성숙도 낮음, GLR은 얼굴 인식·감시 용도 금지. 확인 못 한 것: GNM 가중치 배포 여부·설치법, 세 도구의 실제 연동 결과, Helium 모델의 정체, 게시글 영상·시연.",
+  "svcs": "GNM/GLR/WebGPU/Unreal Engine 5/Antigravity",
+  "links": [
+   "https://github.com/google/GNM",
+   "https://huggingface.co/google/glr-v4",
+   "https://github.com/vibegameengine/mesh-2-hair"
+  ]
  }
 ]
