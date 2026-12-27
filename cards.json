@@ -3488,5 +3488,20 @@
    "https://github.com/google/or-tools",
    "https://developers.google.com/optimization/scheduling/employee_scheduling"
   ]
+ },
+ {
+  "id": 237,
+  "type": "소프트웨어",
+  "title": "AI에게 원하는 디자인을 설명할 때 쓰는 도구 4가지 — NameThatUI·design-dna·CSS Peeper·craftui",
+  "url": "",
+  "cat": "디자인/UX",
+  "tag": "디자인 프롬프트·디자인 토큰·UI 용어·크롬 확장·DESIGN.md",
+  "src": "게시글(캡션만, URL 없음) + 검색으로 확인한 공식 페이지(namethatui.com, csspeeper.com)",
+  "summary": "'예쁘게 만들어 줘'만으로는 원하는 디자인이 안 나오니 UI 요소의 이름과 구체적인 수치를 함께 전달하라는 게시글의 도구 4종(링크 없이 이름만 소개). ①NameThatUI: UI 요소를 설명하면 정확한 명칭과 프롬프트를 알려 준다고 소개. 검색으로 확인한 정체는 macOS AppKit·SwiftUI와 웹 UI 패턴의 시각 사전(namethatui.com), 무료, 디자이너·개발자 Argo가 2026-07-12 공개. 프롬프트 생성까지 하는지는 미확인. ②design-dna: 레퍼런스의 색·타이포·간격을 디자인 토큰으로 정리 — 같은 이름의 스킬이 카드 147(zanwei/design-dna)에 있으나 게시글이 가리키는 것이 그것인지는 불분명(같은 이름의 다른 도구·크롬 확장도 있음). ③CSS Peeper: 웹사이트에 적용된 색·폰트·스타일을 보는 크롬 확장(csspeeper.com), 스토어 표기 사용자 50만, 무료로 시작하며 전체 기능은 요금제 페이지 안내, 스토어 상세의 버전 0.5.6은 2023-11-20 업데이트로 표기. ④craftui: DESIGN.md(UI 컴포넌트와 디자인 규칙 파일)를 제공한다는 설명뿐 — 검색에서 같은 이름의 도구를 특정하지 못함(Craft 스타일 스킬·DESIGN.md 등 유사 결과만 있어 추정하지 않음). 활용: 시안 요청 때 '이 요소의 정식 이름 + 수치(색 코드·간격·폰트 크기)'를 함께 주는 워크플로, 레퍼런스 사이트에서 CSS Peeper로 값을 뽑아 프롬프트에 붙이기. 주의: CSS Peeper는 확장 권한(웹사이트 콘텐츠 접근) 확인 필요. 확인 못 한 것: craftui의 정체·링크, design-dna의 정확한 대상, NameThatUI의 프롬프트 기능, 각 도구의 실제 결과 품질. 정확한 링크를 붙여 주면 보완.",
+  "svcs": "NameThatUI/CSS Peeper/DESIGN.md/Chrome",
+  "links": [
+   "https://namethatui.com",
+   "https://csspeeper.com"
+  ]
  }
 ]
