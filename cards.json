@@ -3403,5 +3403,19 @@
    "http://promptify.website"
   ],
   "id": 231
+ },
+ {
+  "type": "레퍼런스·자료",
+  "title": "Kitbitz — 손그림 일러스트 2,000+ 무료 (CC0, SVG·PNG·Figma 키트·MCP)",
+  "url": "https://kitbitz.art",
+  "cat": "디자인/UX",
+  "tag": "일러스트·CC0·SVG·Figma 플러그인·MCP·상업 사용 가능",
+  "src": "kitbitz.art(Playwright 렌더링) + 게시글",
+  "summary": "손그림 스타일 일러스트 2,000개 이상(접속 시 2,043개 표기)을 무료로 제공하는 에셋 라이브러리. 홈페이지 표기: 벡터, CC0, 상업 사용 무료, SVG·PNG 다운로드, Figma 키트·컴포넌트, Figma 플러그인, AI 도구용 MCP 연결. 키트는 Nature·Cyberpunk·Medieval·Western·City·Space·Pirate·Dungeon·Interior·Winter·Halloween·Ruins 등. 여러 일러스트레이터 크레딧 표기. 활용: 홈페이지·세미나 프로모션·발표 자료의 손그림 삽화 소스(CC0라 출처 표기 의무 없다고 표기), Figma 작업 연결. 주의: CC0는 사이트 표기 기준이라 개별 에셋·키트 약관은 About/Docs에서 확인 권장. 스타일이 게임·판타지 쪽에 치우쳐 IR 자료·기업 사이트 톤과 맞는 에셋이 있는지는 별도 확인 필요. 확인 못 한 것: 비즈니스·인터페이스용 에셋 비중, 실제 SVG 품질·편집성, MCP·Figma 플러그인 동작, Docs·About 내용.",
+  "svcs": "Figma/SVG/MCP",
+  "links": [
+   "http://kitbitz.art"
+  ],
+  "id": 232
  }
 ]
