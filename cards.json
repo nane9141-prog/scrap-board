@@ -3238,7 +3238,7 @@
   "cat": "기술/개발",
   "tag": "Obsidian·rclone·구글 드라이브·백업·동기화·client_id",
   "src": "게시글 캡션(URL 없음, 작성자 미확인) + rclone 문서·포럼 검색",
-  "summary": "Obsidian 문서는 GitHub private repo에, 용량이 큰 이미지·동영상은 git에 넣기 부담스러워 D: 드라이브에 두고 문서에서 읽던 작성자가, HDD 소음에 디스크 고장 불안을 느껴 AI 에이전트(agy)에게 구글 드라이브 정리와 rclone 설치·설정을 시킨 사례. 구성: D:\\_sync 폴더를 구글 드라이브와 미러 동기화 + 삭제·변경된 구버전은 별도 아카이브로 보관. 도중 API 호출 한도 경고가 계속 떠서 구글에서 client_id를 직접 발급받음(발급은 다른 에이전트 'Skydive'가 수행). 본인은 rclone을 몰랐고 설치부터 에이전트가 처리. 검색으로 확인한 사실: ①rclone 구글 드라이브 기본 설정은 rclone 공용 client_id를 쓰며, 전 사용자가 공유하는 초당 쿼리 한도 때문에 rate limit 오류가 흔하고 포럼·문서가 자체 client_id 발급을 권함(공유 쿼터는 인증 단계 오류까지 부를 수 있음). ②rclone sync는 목적지를 원본과 같게 만들어 원본에 없는 파일을 목적지에서 삭제하므로 데이터 손실 가능, 공식 문서도 --dry-run 또는 --interactive로 먼저 시험하라고 안내, 삭제를 원치 않으면 copy 사용. ③--backup-dir을 쓰면 sync가 덮어쓰거나 지울 파일을 삭제 대신 지정 폴더로 옮겨 '구버전 아카이브'가 가능(작성자 구성과 같은 방식으로 보이나 실제 명령은 미공개). 점검 포인트(일반 지식): 미러는 백업이 아님 — 로컬 파일이 손상·랜섬웨어로 바뀌면 동기화로 클라우드에도 퍼질 수 있어 아카이브 보존 기간이 중요하고, rclone.conf에는 OAuth 토큰·client secret이 들어 있어 git·Obsidian 보관함에 넣지 않기, 처음엔 --dry-run으로 삭제 대상 확인, 자체 client_id 발급 후에도 기본 한도(대량 파일 체크 시 쿼리 폭증) 주의. 활용: 집 PC·NAS의 사진·영상 백업 구조 검토 시 참고(홈 IT 메모의 사진 백업 주제와 연결). 확인 못 한 것: 작성자와 원 게시 위치, 실제 rclone 명령·옵션(sync/--backup-dir 여부), 'agy'(문맥상 Antigravity로 추정, 미확인)와 'Skydive'의 정체, 구글 드라이브 용량·비용, 동기화 방향(양방향 여부).",
+  "summary": "Obsidian 문서는 GitHub private repo에, 용량이 큰 이미지·동영상은 git에 넣기 부담스러워 D: 드라이브에 두고 문서에서 읽던 작성자가, HDD 소음에 디스크 고장 불안을 느껴 AI 에이전트(agy)에게 구글 드라이브 정리와 rclone 설치·설정을 시킨 사례. 구성: D:\\_sync 폴더를 구글 드라이브와 미러 동기화 + 삭제·변경된 구버전은 별도 아카이브로 보관. 도중 API 호출 한도 경고가 계속 떠서 구글에서 client_id를 직접 발급받음(발급은 다른 에이전트 'Skydive'가 수행). 본인은 rclone을 몰랐고 설치부터 에이전트가 처리. 검색으로 확인한 사실: ①rclone 구글 드라이브 기본 설정은 rclone 공용 client_id를 쓰며, 전 사용자가 공유하는 초당 쿼리 한도 때문에 rate limit 오류가 흔하고 포럼·문서가 자체 client_id 발급을 권함(공유 쿼터는 인증 단계 오류까지 부를 수 있음). ②rclone sync는 목적지를 원본과 같게 만들어 원본에 없는 파일을 목적지에서 삭제하므로 데이터 손실 가능, 공식 문서도 --dry-run 또는 --interactive로 먼저 시험하라고 안내, 삭제를 원치 않으면 copy 사용. ③--backup-dir을 쓰면 sync가 덮어쓰거나 지울 파일을 삭제 대신 지정 폴더로 옮겨 '구버전 아카이브'가 가능(작성자 구성과 같은 방식으로 보이나 실제 명령은 미공개). 점검 포인트(일반 지식): 미러는 백업이 아님 — 로컬 파일이 손상·랜섬웨어로 바뀌면 동기화로 클라우드에도 퍼질 수 있어 아카이브 보존 기간이 중요하고, rclone.conf에는 OAuth 토큰·client secret이 들어 있어 git·Obsidian 보관함에 넣지 않기, 처음엔 --dry-run으로 삭제 대상 확인, 자체 client_id 발급 후에도 기본 한도(대량 파일 체크 시 쿼리 폭증) 주의. 활용: 집 PC·NAS의 사진·영상 백업 구조 검토 시 참고(홈 IT 메모의 사진 백업 주제와 연결). 확인 못 한 것: 작성자와 원 게시 위치, 실제 rclone 명령·옵션(sync/--backup-dir 여부), 'Skydive'의 정체('agy'는 Antigravity CLI의 명령어로 확인됨), 구글 드라이브 용량·비용, 동기화 방향(양방향 여부).",
   "svcs": "rclone/Google Drive/Obsidian/GitHub",
   "links": [
    "https://rclone.org/commands/rclone_sync/",
@@ -3258,6 +3258,21 @@
   "svcs": "DESIGN.md/AI.md",
   "links": [
    "https://github.com/21ar/open-ui"
+  ]
+ },
+ {
+  "id": 223,
+  "type": "소프트웨어",
+  "title": "Antigravity 스킬 30개 자동 큐레이션 — gemini-decision-2를 PreInvocation 훅에 붙인 오픈소스(작성자 주장)",
+  "url": "",
+  "cat": "기술/개발",
+  "tag": "Antigravity·스킬 관리·PreInvocation 훅·gemini-decision-2·스킬 라우팅",
+  "src": "게시글 캡션(GitHub·실측기 링크는 스레드 댓글에 있어 미확인) + Google 블로그·Antigravity 문서 검색",
+  "summary": "스킬이 30개쯤 되면 ①자연어로 시켜도 에이전트가 필요한 스킬을 잊고 기본 모드로 답하고 ②애매한데 무조건 자동 주입하면 엉뚱한 스킬이 끼어드는 문제를 풀려고, 구글 분류 전용 모델 gemini-decision-2를 Antigravity의 PreInvocation 훅에 붙인 오픈소스(작성자 주장). 동작(작성자 설명): 30개 스킬을 한 번에 동시 채점(0.56초, $1당 약 3,700회), 1개가 92% 이상으로 압도하면 조용히 자동 적용, 2개 이상 경합하면 작업 전 체크박스 카드로 조합을 질문(인터랙티브 큐레이션), 단답·/명령은 0ms 로컬 스킵, --scan 옵션으로 SKILL.md를 1초 스캔. 검색으로 확인한 배경: gemini-decision-2는 2026-12-15 공개된 Google의 결정(분류·라우팅·점수) 전용 모델로 텍스트를 생성하지 않고 정해진 질문에 답하며, 입력 $0.10/100만 토큰·출력 $0, 응답 지연 120~170ms로 소개됨(작성자의 '출력비 $0'와 일치). PreInvocation은 Antigravity 훅 이벤트로 모델 호출 직전에 실행됨. 작성자 수치 검증: $1당 3,700회는 호출당 입력 약 2,700토큰으로 계산돼 스킬 30개 설명을 보내는 규모로는 가격표와 모순되지 않음(0.56초·92% 임계값 정확도는 미검증). 주의: Antigravity IDE에서 플러그인 훅이 실행되지 않는다는 사용자 보고가 있어(CLI 기준 동작 여부 확인 필요) 환경별 동작 확인 필요. 활용: 스킬이 많아진 환경(Claude Code·Antigravity 공통 고민)에서 '언제 어떤 스킬을 쓸지' 라우팅 설계 참고, 자동 vs 확인 질문의 임계값 방식. 확인 못 한 것: GitHub 저장소 주소(스레드 댓글에 있어 게시글에 없음 — 링크를 붙여 주시면 카드를 보강), 코드·라이선스·설치법, 0.56초·92% 수치의 실측, 한국어 스킬 설명 채점 정확도, gemini-decision-2 사용에 API 키·비용 필요 여부(무료 티어는 AI Studio 프로토타입 한정으로 소개됨).",
+  "svcs": "Antigravity/gemini-decision-2/Decisions API/PreInvocation hook",
+  "links": [
+   "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+   "https://antigravity.google/docs/hooks"
   ]
  }
 ]
