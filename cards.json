@@ -3244,5 +3244,20 @@
    "https://rclone.org/commands/rclone_sync/",
    "https://rclone.org/drive/#making-your-own-client-id"
   ]
+ },
+ {
+  "id": 222,
+  "type": "레퍼런스·자료",
+  "title": "open-ui (21ar) — 500+ 앱의 UI 인터랙션 녹화 2,500개 + AI용 DESIGN.md 가이드",
+  "url": "https://github.com/21ar/open-ui",
+  "cat": "디자인/UX",
+  "tag": "UI 인터랙션·모션 레퍼런스·DESIGN.md·AI 에이전트·갤러리",
+  "src": "GitHub 21ar/open-ui(WebFetch 저장본 2026-12-22)",
+  "img": "https://opengraph.githubassets.com/1/21ar/open-ui",
+  "summary": "500개 이상 앱에서 수집한 UI 인터랙션(탭·스와이프·드래그 등) 녹화 2,500개 이상을 모은 공개 저장소. 소개 문구는 '실제 인터페이스가 탭·스와이프·드래그에 어떻게 반응하는지 보라'는 취지. 각 녹화에 디자이너와 AI 에이전트용 DESIGN.md 가이드가 붙고(예시 프롬프트상 트리거, 고정 요소, 전환이 안정되는 방식을 다룸), 폴더는 browse·design·guides·library·tools와 AI.md·APPS.md·index.html. 사용법: 별도 갤러리 사이트에서 둘러보거나, browse와 guides/index.json으로 예시를 찾거나, AI.md를 AI 에이전트에 읽혀 관련 예시 2개를 찾게 하는 방식. 저장본 기준 별 100·포크 18·커밋 3개로 초기 단계. 활용: 모바일·웹 모션 설계 시 '이 인터랙션을 다른 앱은 어떻게 처리하나' 레퍼런스 조사, 에이전트에게 모션 가이드 전달(e-AGM·주주패스 화면 전환 설계 참고). 주의: 저장소에서 라이선스 문구를 확인하지 못했고, 타사 앱 화면을 수집한 자료라 상업적 재사용·재배포 권리가 불명확 — 참고용으로만 보고 화면을 그대로 복제하지 말 것. 확인 못 한 것: 녹화 파일 형식(이미지 파일명은 image-0.png/jpg 형태), 용량(저장소 전체 클론이 2분 넘게 끝나지 않아 중단 — 대용량으로 보임), 갤러리 사이트(chatgpt.site 하위 도메인, 열어보지 않음), 수집 방법과 제작자, 최종 커밋일, README 뒷부분(페이지 134,896자 중 앞 100,000자만 읽음), 기술 스택.",
+  "svcs": "DESIGN.md/AI.md",
+  "links": [
+   "https://github.com/21ar/open-ui"
+  ]
  }
 ]
