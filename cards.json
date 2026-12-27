@@ -3417,5 +3417,24 @@
    "http://kitbitz.art"
   ],
   "id": 232
+ },
+ {
+  "id": 233,
+  "type": "라이브러리",
+  "title": "AI 에이전트 애니메이션 레포 14선 중 5개 — affectUI·Remotion Skills·Motion·lottie-web·anime.js",
+  "url": "https://github.com/motiondivision/motion",
+  "cat": "디자인/UX",
+  "tag": "애니메이션·모션·UI 슬롭 방지·Remotion·Lottie·React",
+  "src": "GitHub 5개 저장소(WebFetch 저장본 2026-10~12) + 게시글",
+  "img": "https://opengraph.githubassets.com/1/motiondivision/motion",
+  "summary": "'UI 슬롭 없애는 법 — 에이전트의 애니메이션 능력을 올려 줄 레포 14개' 게시글 중 본문에 실린 5개(나머지 9개는 게시글에 없음). ①affectUI: AI 에이전트 앱용 React 컴포넌트(에이전트 트리·도구 호출 카드·트레이스 차트 등+일반 UI), 컴포넌트당 .tsx 하나, shadcn CLI 설치, MCP 서버·llms.txt 제공, MIT, 별 437(저장본 2026-11-03), 일부 에이전트 컴포넌트는 유료 Pro 전용, React 19 필요. ②Remotion Skills: Remotion 프로젝트에서 Claude Code·Codex·Cursor 등이 모범 사례로 작업하게 하는 스킬 모음(best-practices·create·markup·studio·render·captions·maps 등 13개), 설치 npx remotion skills add, 별 약 8.9k(저장본 2026-12-07), 라이선스는 페이지에서 확인 못 함. ③Motion(구 Framer Motion): React(motion/react)·JS·Vue 애니메이션 라이브러리, 제스처·스프링·레이아웃 전환·스크롤 연동, npx motion-ai로 에이전트 스킬 설치·MCP·llms.txt, MIT, 별 36.7k(저장본 2026-12-16). ④lottie-web: After Effects 애니메이션(Bodymovin JSON)을 SVG·canvas·html로 재생, 이미지 시퀀스·비디오·오디오 미지원, MIT, 별 약 32.5k(저장본 2026-11-16), 최근 커밋 날짜 미확인. ⑤anime.js: 가벼운 JS 애니메이션 라이브러리(CSS·SVG·DOM·객체), 문서는 V4 기준, npm 패키지명 animejs로 보임, MIT, 별 약 74.0k(저장본 2026-10-30). 활용: 에이전트에 모션 라이브러리·스킬을 먼저 붙여 두면 정적인 AI 화면에 일관된 애니메이션을 얻기 쉬움 — 영상은 Remotion Skills, 웹 UI 모션은 Motion·anime.js, 디자이너 산출물은 lottie-web. 카드 201(affectUI Gradient Floor)과 같은 프로젝트, Remotion 관련 스킬은 이미 보드에서 다룬 Remotion 흐름과 이어짐. 주의: 별 수는 저장본 시점이고 affectUI는 일부 유료. 이 5개가 실제로 에이전트의 애니메이션 품질을 올려 주는지는 검증하지 않음. 확인 못 한 것: 나머지 9개 목록(이어지는 부분을 붙여 주면 추가), 각 레포의 최근 커밋 날짜, Remotion Skills 라이선스, 실제 결과물 품질, Remotion 상업 이용 조건.",
+  "svcs": "React/Vue/Remotion/Claude Code/shadcn/After Effects",
+  "links": [
+   "https://github.com/flohoeller/affectui",
+   "https://github.com/remotion-dev/skills",
+   "https://github.com/motiondivision/motion",
+   "https://github.com/airbnb/lottie-web",
+   "https://github.com/juliangarnier/anime"
+  ]
  }
 ]
