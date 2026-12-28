@@ -149,13 +149,13 @@ tr.row.done.open td,tr.row.done:hover td{opacity:1}
 /* 펼친 상세 */
 tr.dr{display:none}
 tr.row.open+tr.dr{display:table-row}
-tr.dr td{padding:0 32px 24px 68px;background:var(--soft)}
+tr.dr td{padding:4px 32px 24px 68px;background:var(--soft)}
 .il{list-style:none;margin:0;padding:0;display:grid;gap:8px}
 .il li{display:grid;grid-template-columns:24px minmax(0,1fr);column-gap:8px;align-items:start}
 .il li.plain{grid-template-columns:minmax(0,1fr)}
 .il .mk{color:var(--muted);font-variant-numeric:tabular-nums;text-align:center}
 .lead.il,ul.il{text-wrap:pretty}
-.detail{font-size:14px;line-height:1.7;word-break:keep-all;overflow-wrap:anywhere;display:grid;grid-template-columns:minmax(0,1fr);gap:0 48px}
+.detail{padding-top:24px;border-top:1px solid var(--line);font-size:14px;line-height:1.7;word-break:keep-all;overflow-wrap:anywhere;display:grid;grid-template-columns:minmax(0,1fr);gap:0 48px}
 .d-main,.d-side{min-width:0;max-width:88ch}
 .detail:not(.solo) .d-main{margin-bottom:24px}
 @media (min-width:1100px){.detail:not(.solo){grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}.detail:not(.solo) .d-side{padding-left:48px;border-left:1px solid var(--line);max-width:none}.detail.solo .d-main{max-width:100ch}.detail:not(.solo) .d-main{margin-bottom:0}.d-side>:last-child,.d-main>:last-child{margin-bottom:0}}
@@ -203,7 +203,7 @@ tr.dr td{padding:0 32px 24px 68px;background:var(--soft)}
   tr.row{display:grid;grid-template-columns:48px minmax(0,1fr) 48px;grid-template-rows:auto auto;padding:12px 4px 12px 0;border-bottom:1px solid var(--line)}
   tr.row td{padding:0;border:0;background:none!important}
   tr.row.open{background:var(--soft)}
-  tr.row.open{border-bottom-color:transparent}
+  tr.row.open{border-bottom:0}
   .c-chk{grid-column:1;grid-row:1/span 2;width:auto;padding:4px 0 0 16px!important}
   .c-ttl{grid-column:2;grid-row:1}
   .c-fav{grid-column:3;grid-row:1;width:auto;padding:0!important}
@@ -213,8 +213,9 @@ tr.dr td{padding:0 32px 24px 68px;background:var(--soft)}
   .mmeta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:4px;font-size:12px;color:var(--muted)}
   .mmeta .tp{line-height:20px}
   .cell-t{align-items:flex-start}
-  tr.dr td{padding:0 16px 16px 48px}
-  tr.row.open+tr.dr{display:block;background:var(--soft)}
+  tr.dr td{padding:4px 16px 16px 48px}
+  tr.row.open+tr.dr{display:block;background:var(--soft);border-bottom:1px solid var(--line)}
+  tr.dr td{border-bottom:0}
   tr.row.done .c-ttl,tr.row.done .c-url{opacity:.5}
   tr.row.done.open .c-ttl,tr.row.done.open .c-url{opacity:1}
   .grp{display:block}
