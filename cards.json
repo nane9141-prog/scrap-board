@@ -3536,5 +3536,20 @@
    "https://patch.gg/blendi/motion-lab",
    "https://github.com/gokayfem/conceptual-smooth-rigging"
   ]
+ },
+ {
+  "id": 240,
+  "type": "소프트웨어",
+  "title": "Open-Slide — 코딩 에이전트로 React 슬라이드를 만드는 오픈소스 (Claude Code·Codex, HTML·PDF·PPTX 내보내기, MIT)",
+  "url": "https://github.com/open-slide/open-slide",
+  "cat": "비즈니스/마케팅",
+  "tag": "슬라이드·React·AI 에이전트·발표·PPTX 내보내기·오픈소스",
+  "src": "GitHub open-slide/open-slide(WebFetch 저장본 2026-12-08) + 게시글",
+  "img": "https://opengraph.githubassets.com/1/open-slide/open-slide",
+  "summary": "코딩 에이전트가 React로 슬라이드를 쓰도록 만든 프레임워크. 모든 페이지는 1920×1080 고정 캔버스의 React 컴포넌트. 기능: 브라우저 에이전트 패널(Claude Code·Codex CLI 연결, A 키)로 덱 작성·수정, 코멘트 모드(요소 클릭·영역 드래그로 메모 → 에이전트가 일괄 반영), 비주얼 에디터(드래그·크기 조절·정렬 가이드·인라인 텍스트 편집), 전체 화면 재생과 발표자 보기(다음 슬라이드·노트·타이머), 페이지 전환·단계별 표시·공유 요소 모프, svgl 브랜드 로고 검색·Google Fonts, 정적 HTML·PDF·PPTX 내보내기, Vercel·Cloudflare Pages·Netlify 배포. 시작: npx @open-slide/cli init my-deck → cd my-deck → npm run dev. 에이전트 패널은 Claude Code 또는 Codex CLI가 설치돼 있어야 하고 기존 로그인을 쓰며 별도 API 키 불필요로 표기. MIT, 별 10.3k·포크 744(저장본 2026-12-08). 게시글 주장 대조: Claude Code·Codex 지원은 패널 기능으로 명시, Cursor는 번들 스킬(/create-slide·/apply-comments·/create-theme)이 'any coding agent'에서 동작한다는 수준이라 Cursor 전용 연동은 아님, PPTX 내보내기·MIT는 페이지에 명시. 활용: 코드 기반 발표 자료를 에이전트와 반복 수정하는 워크플로, 회사 소개·세미나 발표 덱 후보(React·웹 호스팅 배포 가능). 주의: 슬라이드가 웹 코드라 PPTX로 내보냈을 때 레이아웃·애니메이션·폰트 재현도는 직접 확인 필요, 한국어 폰트 처리도 미확인. 확인 못 한 것: PPTX 내보내기 품질(편집 가능 여부 포함), Node 버전 요구, 한국어 폰트 지원, 최신 릴리스, 실제 설치·실행 테스트.",
+  "svcs": "React/Claude Code/Codex/Vercel/Cloudflare Pages/Netlify",
+  "links": [
+   "https://github.com/open-slide/open-slide"
+  ]
  }
 ]
