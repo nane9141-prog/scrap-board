@@ -3551,5 +3551,23 @@
   "links": [
    "https://github.com/open-slide/open-slide"
   ]
+ },
+ {
+  "id": 241,
+  "type": "레퍼런스·자료",
+  "title": "디자인 레퍼런스 2탄 — 섹션별 갤러리 5곳 (navbar.gallery·footer.design·cta.gallery·60fps.design·Land-book)",
+  "url": "http://navbar.gallery",
+  "cat": "디자인/UX",
+  "tag": "섹션 갤러리·내비게이션·푸터·CTA·모션·랜딩 레퍼런스",
+  "src": "각 사이트(WebFetch 저장본) + 게시글",
+  "summary": "섹션 하나를 만들 때 Claude Code에 링크째 던지기 좋은 레퍼런스 갤러리 5곳(게시글: 죽은 링크는 뺐다고 함). 신규 3곳을 읽음: ①navbar.gallery — 실제 사이트의 내비게이션 바 모음, 데스크톱과 메뉴를 연 모바일 캡처 제공, 목록 표기 537개(메타 설명은 600+라 수치 불일치), 유형(Mega Menu 155·Dropdown 131·Full Screen 106 등)·스타일·기술(Next.js·Webflow·Framer)·업종별 분류, ⌘K 검색, 열람 무료로 보이나 가격 정책 명시 없음, Mobbin 후원 배너, 운영 Christina Liubynska. ②footer.design — 푸터 디자인 큐레이션 갤러리('The only footer gallery on earth'), 스타일별(Typographic·Illustrative·Grid·Animated·Dark·Large Type 등) 분류, 총 개수 미표기, 로그인 없이 열람 가능하나 무료 여부는 페이지만으로 확정 불가, 운영 주체 불명(사이트 제작 NOOON 표기). ③cta.gallery — CTA(버튼·구매 유도·다운로드·폼·모달·뉴스레터·가격 구독) 디자인 큐레이션, 총 수 미표기, 열람 무료 여부 명시 없음, 운영 webestica, 스크린샷 저작권은 각 원저작자. 기존 카드와 겹침: 60fps.design은 카드 89(UI 디자인 무료 리소스 4선)에 이미 있고, Land-book은 카드 135에 이미 있어 이번에 다시 읽지 않음. 활용: 헤더·푸터·CTA 같은 섹션 단위로 레퍼런스 링크를 에이전트에 주고 구조를 따라 만들게 하기(홈페이지·프로모션 사이트 섹션 작업). 주의: 갤러리 이미지의 저작권은 각 원저작자 — 그대로 복제하지 말고 구조·패턴 참고용으로. 확인 못 한 것: 세 사이트의 정확한 항목 수(footer·cta), 무료/유료 범위, 한국어 사이트 비중, 링크 생존 여부 외 실제 활용 결과, 게시글의 '1탄' 내용.",
+  "svcs": "navbar.gallery/footer.design/cta.gallery/60fps.design/Land-book",
+  "links": [
+   "http://navbar.gallery",
+   "http://footer.design",
+   "http://cta.gallery",
+   "http://60fps.design",
+   "http://land-book.com"
+  ]
  }
 ]
