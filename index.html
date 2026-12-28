@@ -262,9 +262,6 @@ tr.dr td{padding:4px 32px 24px 68px;background:var(--soft)}
   <div class="panel" id="fpanel" hidden>
     <div role="group" aria-label="유형" class="wide"><span class="lbl">유형</span><div class="typewrap" id="typeNav"></div></div>
     <div><label class="lbl" for="tagSel">태그</label><select class="ctl flat" id="tagSel"><option value="">전체</option></select></div>
-    <div role="group" aria-label="배치"><span class="lbl">배치</span>
-      <div class="seg two" id="layoutSeg"><button type="button" data-l="cat">카테고리별</button><button type="button" data-l="flat">한 목록</button></div>
-    </div>
     <div class="wide" role="group" aria-label="표시"><span class="lbl">표시</span>
       <div class="btnrow"><button type="button" class="ctl" id="sumBtn" aria-pressed="true">설명 한 줄</button><button type="button" class="ctl" id="thumbBtn" aria-pressed="true">썸네일</button></div>
     </div>
@@ -445,7 +442,6 @@ function render(keepScroll,focusId,focusKind){
   var st=$("stats");st.textContent="";
   [[tot-dn,"안 본 것"],[fv,"즐겨찾기"]].forEach(function(p){var s=el("span");s.appendChild(el("b","",String(p[0])));s.appendChild(document.createTextNode(" "+p[1]));st.appendChild(s)});
   [].forEach.call(document.querySelectorAll("#viewSeg button"),function(b){b.setAttribute("aria-pressed",b.dataset.v===S.view?"true":"false")});
-  [].forEach.call(document.querySelectorAll("#layoutSeg button"),function(b){b.setAttribute("aria-pressed",b.dataset.l===S.layout?"true":"false")});
   $("sortQuick").value=S.sort;$("tagSel").value=S.tag;
   $("sumBtn").setAttribute("aria-pressed",S.sum?"true":"false");
   $("thumbBtn").setAttribute("aria-pressed",S.thumb?"true":"false");
@@ -465,9 +461,9 @@ function render(keepScroll,focusId,focusKind){
     else if(S.view==="fav"){msg="즐겨찾기한 카드가 없어요";lab="전체 보기";fn=function(){S.view="all";ls("sb_view","all");render()}}
     else{msg="조건에 맞는 카드가 없어요";lab="필터 해제";fn=function(){S.cat="";S.tag="";S.type="";S.view="all";ls("sb_view","all");render()}}
     e.appendChild(el("p","",msg));var bt=el("button","ctl",lab);bt.type="button";bt.onclick=fn;e.appendChild(bt);main.appendChild(e);return fin()}
-  var flat=S.layout==="flat";
+  var flat=true;
   var ncol=7;
-  if(!flat&&S.view!=="fav"&&!S.q){
+  if(S.view!=="fav"&&!S.q){
     var favs=sorted(list.filter(function(c){return S.fav[c.id]}));
     if(favs.length){var fs=el("section","favs");fs.setAttribute("aria-label","즐겨찾기");fs.appendChild(el("h2","","즐겨찾기 "+favs.length));var ul=el("ul");favs.forEach(function(c){var li=el("li");var b=el("button","",leadOf(c).ti.name);b.type="button";b.title=c.title;b.onclick=function(){var r=document.querySelector('tr.row[data-id="'+c.id+'"]');if(r){var sec=r.closest("tbody");if(sec&&sec.classList.contains("closed")){sec.classList.remove("closed");S.closed[c.cat]=0;save()}r.scrollIntoView({block:"center"});var tt=r.querySelector(".ttl");if(tt)tt.focus()}};li.appendChild(b);ul.appendChild(li)});fs.appendChild(ul);main.appendChild(fs)}
   }
@@ -520,7 +516,7 @@ $("sumBtn").onclick=function(){S.sum=!S.sum;ls("sb_sum",S.sum?"1":"0");render(tr
 $("thumbBtn").onclick=function(){S.thumb=!S.thumb;ls("sb_thumb",S.thumb?"1":"0");render(true)};
 $("fbtn").onclick=function(){var p=$("fpanel"),open=p.hidden;p.hidden=!open;this.setAttribute("aria-expanded",open?"true":"false")};
 function seg(id,key,attr,store){$(id).onclick=function(e){var b=e.target.closest("button");if(!b)return;S[key]=b.dataset[attr];ls(store,S[key]);render()}}
-seg("viewSeg","view","v","sb_view");seg("layoutSeg","layout","l","sb_layout");
+seg("viewSeg","view","v","sb_view");
 $("top").onclick=function(){window.scrollTo(0,0)};
 window.addEventListener("scroll",function(){$("top").style.display=window.scrollY>600?"grid":"none"},{passive:true});
 document.addEventListener("keydown",function(e){
