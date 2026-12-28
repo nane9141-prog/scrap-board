@@ -58,6 +58,9 @@ input[type=search]:focus-visible{outline:2px solid var(--accent);outline-offset:
 .seg button[aria-pressed=true]{background:var(--surface);color:var(--ink);font-weight:650;box-shadow:var(--sh-sm)}
 .seg.two{grid-template-columns:repeat(2,1fr);margin-top:0}
 
+.toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:12px;font-size:13px;color:var(--muted)}
+.toolbar #count{font-variant-numeric:tabular-nums}
+.toolbar select{width:auto;min-height:36px;padding:4px 28px 4px 12px;border:0;border-radius:999px;background-color:var(--surface);box-shadow:var(--sh-sm);font-size:13.5px;font-weight:600;color:var(--ink)}
 .panel{margin-top:12px;padding:16px;background:var(--surface);border-radius:16px;box-shadow:var(--sh-sm);display:flex;flex-direction:column;gap:18px}
 .panel[hidden]{display:none}
 .lbl{font-size:13px;font-weight:650;margin:0 0 8px;display:block}
@@ -177,10 +180,11 @@ select{width:100%;min-height:44px;padding:8px 12px;border:1px solid var(--line);
     <button type="button" data-v="done">확인함</button>
     <button type="button" data-v="all">전체</button>
   </div>
+  <div class="toolbar"><span id="count" aria-live="polite"></span><label class="vh" for="sortQuick">정렬</label><select id="sortQuick"><option value="new">최신순</option><option value="old">오래된순</option><option value="name">이름순</option></select></div>
   <div class="panel" id="fpanel" hidden>
     <div role="group" aria-label="유형"><span class="lbl">유형</span><div class="typewrap" id="typeNav"></div></div>
     <div class="two">
-      <div><label class="lbl" for="sortSel">정렬</label><select id="sortSel"><option value="new">최근순</option><option value="old">오래된순</option><option value="name">이름순</option></select></div>
+      <div><label class="lbl" for="sortSel">정렬</label><select id="sortSel"><option value="new">최신순</option><option value="old">오래된순</option><option value="name">이름순</option></select></div>
       <div><label class="lbl" for="tagSel">태그</label><select id="tagSel"><option value="">전체</option></select></div>
     </div>
     <div role="group" aria-label="배치"><span class="lbl">배치</span>
@@ -331,7 +335,7 @@ function render(keepScroll,focusId,focusKind){
   [[tot-dn,"안 본 것"],[fv,"즐겨찾기"]].forEach(function(p){var s=el("span");s.appendChild(el("b","",String(p[0])));s.appendChild(document.createTextNode(" "+p[1]));st.appendChild(s)});
   [].forEach.call(document.querySelectorAll("#viewSeg button"),function(b){b.setAttribute("aria-pressed",b.dataset.v===S.view?"true":"false")});
   [].forEach.call(document.querySelectorAll("#layoutSeg button"),function(b){b.setAttribute("aria-pressed",b.dataset.l===S.layout?"true":"false")});
-  $("sortSel").value=S.sort;$("tagSel").value=S.tag;
+  $("sortSel").value=S.sort;$("sortQuick").value=S.sort;$("tagSel").value=S.tag;
   $("sumBtn").setAttribute("aria-pressed",S.sum?"true":"false");
   $("thumbBtn").setAttribute("aria-pressed",S.thumb?"true":"false");
   var nb=(S.type?1:0)+(S.tag?1:0)+(S.sort!=="new"?1:0),bd=$("fbadge");bd.textContent=nb;bd.className="badge"+(nb?" on":"");
@@ -341,6 +345,7 @@ function render(keepScroll,focusId,focusKind){
     var b=el("button","chip");b.type="button";b.setAttribute("aria-pressed",S.type===t?"true":"false");b.appendChild(document.createTextNode(t));b.appendChild(el("span","n",String(n)));
     b.onclick=function(){S.type=S.type===t?"":t;render(true)};tn.appendChild(b)});
   var list=base.filter(function(c){return!S.cat||c.cat===S.cat});
+  $("count").textContent=list.length+"개";
   if(!list.length){
     var e=el("div","empty");
     var msg,lab,fn;
@@ -393,7 +398,7 @@ $("importFile").onchange=function(e){var f=e.target.files[0];if(!f)return;var r=
   r.onload=function(){try{var j=JSON.parse(r.result);S.done=j.done||{};S.fav=j.fav||{};save();render(true);toast("백업을 불러왔어요")}catch(x){toast("파일을 읽지 못했어요")}};r.readAsText(f);e.target.value=""};
 $("q").oninput=function(){S.q=this.value.trim();render(true)};
 $("tagSel").onchange=function(){S.tag=this.value;render()};
-$("sortSel").onchange=function(){S.sort=this.value;ls("sb_sort",S.sort);render()};
+$("sortSel").onchange=$("sortQuick").onchange=function(){S.sort=this.value;ls("sb_sort",S.sort);render()};
 $("sumBtn").onclick=function(){S.sum=!S.sum;ls("sb_sum",S.sum?"1":"0");render(true)};
 $("thumbBtn").onclick=function(){S.thumb=!S.thumb;ls("sb_thumb",S.thumb?"1":"0");render(true)};
 $("fbtn").onclick=function(){var p=$("fpanel"),open=p.hidden;p.hidden=!open;this.setAttribute("aria-expanded",open?"true":"false")};
