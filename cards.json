@@ -3670,5 +3670,21 @@
    "https://github.com/EddizEge/nobody",
    "https://lab.edizegemercan.com/play/nobody/"
   ]
+ },
+ {
+  "id": 249,
+  "type": "레퍼런스·자료",
+  "title": "AI 디자인용 레퍼런스 사이트 — jiro.build · humanmade.site · header.design (+ footer·cta는 카드 241)",
+  "url": "https://jiro.build",
+  "cat": "디자인/UX",
+  "tag": "AI 프롬프트 라이브러리·랜딩 템플릿·히어로·유료(연말 세일)·MCP",
+  "src": "사이트 3곳 직접 열람(로컬 렌더링, http↔https 리디렉션 루프) + 게시글",
+  "summary": "AI에게 '고급스럽게'가 아니라 '이 사이트 구조로'라고 레퍼런스를 함께 주라는 팁과 사이트 5곳. 이 중 footer.design·cta.gallery는 카드 241(섹션별 갤러리 5곳)에 이미 있어 제외하고, 신규 3곳을 로컬 브라우저로 열어 읽음. ①jiro.build — '디자인 프롬프트 라이브러리'. 사이트 표기 2,045+ 템플릿·컴포넌트, 매주 월요일 신규, 각 디자인이 Claude·Codex·Lovable·Cursor 등에 붙여넣는 프롬프트 형태, MCP·Jiro Builder 메뉴, 상업·클라이언트 작업 사용 가능 표기. 가격: 연말 세일 평생 $197(정가 $329 표기), 3개월 $79. '17,287+ 빌더가 사용'은 사이트 주장. ②humanmade.site — 바이브코딩으로 만든 랜딩페이지 템플릿 큐레이션(Vibe-coded landing pages with human taste). 카테고리 필터(SaaS·식음료·이커머스·에이전시 등), 템플릿마다 프롬프트 복사 또는 소스코드 받기, Free/Pro 구분, MCP 연동. 가격: 연 $97 또는 평생 $189. ③header.design — 애니메이션 헤더(히어로) 모음, 프롬프트+소스코드 제공, 사이트 표기 220+개, MCP 메뉴. 가격: 연말 세일 평생 $148(정가 $247 표기). 정정·보완할 점: 게시글은 가격을 언급하지 않지만 세 곳 모두 유료 중심(일부 무료 템플릿만 있는 것으로 보임). 표기 가격은 연말 세일가라 시기에 따라 바뀜. 게시글의 'jiro에 랜딩페이지 소스코드까지'는 jiro 메인·가격 페이지에서는 '프롬프트' 중심으로 보여 소스코드 제공 범위는 확인하지 못함(humanmade·header.design은 소스 제공 명시). 유료 구매 전 무료 샘플로 결과물이 마음에 드는지 먼저 볼 것. 남의 디자인 프롬프트를 그대로 쓰면 결과물이 원본과 비슷해질 수 있으니 구조만 참고하는 방식이 안전. 활용: 홈페이지·랜딩 작업에서 AI에 구조 레퍼런스와 함께 지시할 때(카드 241과 같이 사용). 확인 못 한 것: 3곳 모두 결제·가입은 하지 않았고 실제 프롬프트 결과 품질은 미검증. 운영자 정보, 판매 수치(17,287+ 등)는 사이트 자체 표기. 'AI 디자인이 촌스러운 이유는 레퍼런스 부재'라는 진단은 작성자 의견.",
+  "svcs": "Jiro/humanmade/header.design/Claude/Codex/Cursor/Lovable",
+  "links": [
+   "https://jiro.build",
+   "https://humanmade.site",
+   "https://header.design"
+  ]
  }
 ]
