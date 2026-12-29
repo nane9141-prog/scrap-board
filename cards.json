@@ -3583,5 +3583,20 @@
   "links": [
    "https://antigravity.google/docs/apps/"
   ]
+ },
+ {
+  "id": 243,
+  "type": "스킬",
+  "title": "design-skills (cuellarfr) — UX 전략·리서치·비평·접근성 등 디자인 스킬 10종 (MIT)",
+  "url": "https://github.com/cuellarfr/design-skills",
+  "cat": "디자인/UX",
+  "tag": "UX 전략·JTBD·디자인 비평·접근성·저니맵·디자인 시스템·UX 라이팅·스킬 모음",
+  "src": "GitHub cuellarfr/design-skills(클론, README·ux-strategy SKILL.md 직접 열람) + 게시글",
+  "img": "https://opengraph.githubassets.com/1/cuellarfr/design-skills",
+  "summary": "UX·디자인 업무용 스킬 10종 묶음(MIT, 저장소 전체가 마크다운 문서 114개 + 설치용 json 2개 + 소개 html 1개, 실행 스크립트 없음). 구성: ux-research · design-critique · accessibility-audit · journey-mapping · design-systems · ux-strategy · interaction-design · design-ops · ux-writing · design-elevation. 각 스킬은 SKILL.md(본문) + references(깊은 자료) + templates(양식) + examples(예시) 구조로, 필요할 때만 참고 자료를 불러오는 방식. 게시글이 꼽은 ux-strategy: 예쁜 화면이 아니라 사업 목표·고객 가치·경쟁 위치·성과 지표 4가지를 먼저 잇고 설계로 가는 스킬. 기법은 Opportunity Solution Tree·Jobs to Be Done·경쟁 분석·가치 제안·HEART 지표 등이며 전략 브리프·경쟁 분석·OST 템플릿과 예시 2개가 들어 있음. 설치: npx skills add cuellarfr/design-skills (Claude Code·Cursor·Codex 등 공통), 특정 스킬만 --skill ux-strategy, Claude Code는 /plugin marketplace add cuellarfr/design-skills. 직접 확인한 안전성: 클론해 구조와 ux-strategy SKILL.md를 열람, 설치·삭제·키 접근 스크립트 없음, 외부 지시 삽입 의심 내용 없음(token은 디자인 토큰 설명). 활용: 서비스 기획 단계(전자주총 운영관리·IR 미팅 서비스 등)에서 화면 그리기 전에 ux-strategy로 사업 모델과 사용자 경험을 정리하고, design-critique·accessibility-audit·design-elevation으로 완성 화면 검토. 이미 쓰는 baseline-ui·apple-design 같은 시각 마감 스킬과 역할이 달라 겹치지 않고 앞단(전략·리서치)을 보완. 확인 못 한 것: 별 개수·설치 수, 클론본이 마지막 커밋 1개만 포함(커밋 날짜 2026-09-30)이라 갱신 빈도, 게시글의 '10번 중 8번 딱 맞는다'는 작성자 체감일 뿐 검증된 수치가 아님, Antigravity·nanobanana3 조합과 Mobbin 연동은 이 레포와 무관한 작성자 워크플로(Mobbin은 카드 127·158에 있음). 주의: 스킬 10개를 한꺼번에 설치하면 에이전트가 불러올 후보가 늘어 엉뚱한 스킬이 켜질 수 있으니 필요한 것(ux-strategy·design-critique 등)만 --skill로 골라 설치.",
+  "svcs": "Claude Code/Cursor/Codex/Antigravity/Mobbin",
+  "links": [
+   "https://github.com/cuellarfr/design-skills"
+  ]
  }
 ]
