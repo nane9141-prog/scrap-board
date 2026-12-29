@@ -3704,5 +3704,35 @@
    "https://webgradients.com/",
    "https://d3-graph-gallery.com/"
   ]
+ },
+ {
+  "id": 251,
+  "type": "플러그인·MCP",
+  "title": "REA (Reverse Engineer Anything) — 에이전트가 앱·웹을 로컬 분석해 근거를 주는 역공학 도구 (MIT)",
+  "url": "https://github.com/morluto/rea",
+  "cat": "기술/개발",
+  "tag": "역공학·MCP·Hopper/Ghidra·보안 연구·허가된 대상 전용",
+  "src": "GitHub 레포(클론, README·DISCLAIMER·LICENSE 열람) + 게시글",
+  "img": "https://opengraph.githubassets.com/1/morluto/rea",
+  "summary": "코딩 에이전트가 앱·게임·웹사이트의 동작을 로컬에서 분석해 근거와 함께 설명해 주게 하는 역공학 도구 'REA: Reverse Engineer Anything'(레포 클론 후 README·DISCLAIMER·LICENSE 열람, 마지막 커밋 2026-12-29, MIT). 빌드된 결과물이나 녹화본이 있을 때 함수·모듈 관계·네트워크 요청 같은 증거와 '어디까지 확인했는지'를 돌려주고, MCP로 쓰거나 터미널에서 개별 분석 실행. 네이티브 분석은 Hopper·Ghidra·IDA·Kuna 중 하나를 쓰고, 설정 도구가 Hopper 설치를 제안. 설치는 `npx rea-agents setup`(기존 설정을 백업한 뒤 에이전트에 등록). 공식 배포처는 이 레포·rea.tools·npm rea-agents로 한정. 주의할 점: ①DISCLAIMER에 따르면 DRM·라이선스 검사·치트 방지 우회, 허가 없는 인증·접근 통제 우회, 상용 소프트웨어의 보호된 코드·자산 복제는 지원하지 않으며, 역공학은 국가·라이선스에 따라 제한될 수 있음. '마음에 드는 기능을 분석해 내 프로젝트에 만들어 줌'을 경쟁사 서비스에 쓰면 약관·저작권 문제 소지. 내 소유·허가받은 대상(자사 앱 점검, 보안 연구, 호환성)에만 사용. ②설정 단계가 에이전트 설정 파일을 수정하고 외부 분석 도구를 설치할 수 있으므로 실행 전 계획 확인. ③분석 대상 파일·녹화가 AI 제공사로 전송될 수 있으니 기밀 파일은 피할 것. 활용: 자사 앱·시연 빌드의 동작 점검, 레거시 프로그램 이해, 보안 점검(카드 215·244·245 계열). 확인 못 한 것: 게시글의 '★51만'은 클론본으로 확인 불가(README는 스타 배지만 있음), 분석 품질·Hopper 연동 동작은 실행하지 않아 미검증, 설치·실행 안 함. 게시글의 '웹사이트 속을 뜯어본다'는 표현은 README에서 '앱·게임·웹사이트를 로컬에서 분석'으로 설명됨(대상은 가진 결과물이나 녹화본).",
+  "svcs": "REA/Hopper/Ghidra/IDA/MCP/npm",
+  "links": [
+   "https://github.com/morluto/rea"
+  ]
+ },
+ {
+  "id": 252,
+  "type": "스킬",
+  "title": "agent-skills (Addy Osmani) — 개발 단계마다 품질 게이트가 붙은 스킬 26종 + 명령 10개 (MIT)",
+  "url": "https://github.com/addyosmani/agent-skills",
+  "cat": "기술/개발",
+  "tag": "스킬·spec·TDD·코드 리뷰·접근성·/ship",
+  "src": "GitHub 레포(클론, README·구성 열람) + 게시글",
+  "img": "https://opengraph.githubassets.com/1/addyosmani/agent-skills",
+  "summary": "Addy Osmani의 '실무급 엔지니어링 스킬' 26종 + 슬래시 명령 10개(레포 클론 후 README·구성 열람, 마지막 커밋 2026-12-22, MIT). 개발 수명주기 6단계 정의→계획→구현→검증→리뷰→배포를 /spec·/plan·/build·/test·/review·/ship 등으로 연결하고 단계마다 품질 게이트를 둠(/constraints, /webperf, /a11y, /code-simplify 포함). 스킬 예: spec-driven-development, test-driven-development, code-review-and-quality, security-and-hardening, accessibility-engineering, interview-me(요구사항을 한 번에 한 질문씩 묻기), doubt-driven-development, context-engineering. 설치: `npx skills add addyosmani/agent-skills`(전체 26종) 또는 `--skill 이름`으로 개별 설치, Claude Code는 `/plugin marketplace add addyosmani/agent-skills` 후 `/plugin install agent-skills@addy-agent-skills`. `/build auto`는 계획을 한 번 승인하면 전 작업을 자동 구현(작업별 검증은 유지). 내장 /review와 이름이 겹치므로 `/agent-skills:review`로 호출. 활용: 전자주총·의결권 앱 같은 개발 작업에서 사양 먼저→작은 단위 구현→검증을 에이전트에 강제하고 싶을 때. 카드 40(gstack), 카드 114(애드온 42종)와 같은 계열이라 전부 설치하면 규칙이 겹칠 수 있으니 필요한 스킬만 골라 쓰는 편이 안전. 주의할 점: 스킬은 에이전트가 읽고 따르는 지침이라 설치 전 SKILL.md 내용 확인, `/build auto`는 승인 범위(수정 파일·명령 실행)를 먼저 확인. 확인 못 한 것: 게시글의 '★13만'은 확인 불가, 스킬의 실제 효과는 실행하지 않아 미검증, 설치 안 함.",
+  "svcs": "Claude Code/Cursor/Codex/skills CLI",
+  "links": [
+   "https://github.com/addyosmani/agent-skills"
+  ]
  }
 ]
