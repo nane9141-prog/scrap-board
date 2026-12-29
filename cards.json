@@ -3686,5 +3686,23 @@
    "https://humanmade.site",
    "https://header.design"
   ]
+ },
+ {
+  "id": 250,
+  "type": "레퍼런스·자료",
+  "title": "AI UI용 디자인 자료 11선 중 신규 5곳 — component.gallery · ui-patterns · Storybook 쇼케이스 · webgradients · D3 Graph Gallery",
+  "url": "https://component.gallery/",
+  "cat": "디자인/UX",
+  "tag": "컴포넌트 비교·UI 패턴 170개·그라데이션 180개·D3 차트·무료 중심",
+  "src": "사이트 5곳 직접 열람(보관 사본 2026-12-28~29) + 게시글",
+  "summary": "AI로 UI를 만들 때 쓸 디자인 자료를 모아 오픈소스로 공개하려는 작성자가 먼저 공유한 11곳(작성자는 댓글로 추가 자료를 받는 중). 이 중 6곳은 기존 카드에 있어 제외: styles.refero.design→카드 70, oh-my-design.kr→카드 122(카드 41도 언급), transitions.dev→카드 190, realtimecolors·60fps.design→카드 89(60fps는 카드 241도), krds.go.kr(KRDS)→카드 5. 신규 5곳을 읽음. ①component.gallery(The Component Gallery) — 디자인 시스템에서 모은 UI 컴포넌트 예시 저장소, 컴포넌트 60개·디자인 시스템 91개·예시 2,563개 표기, 시스템별 기술 스택·코드 예시·접근성 항목 표시, 운영 Iain Bean. 버튼·탭 등을 디자인 시스템별로 비교하기 좋음. ②ui-patterns.com/patterns — UI·설득형 디자인 패턴 라이브러리, 약 170개(폼 입력·온보딩·내비게이션 등 UI 패턴과 인지 편향·희소성·사회적 증거 같은 설득 패턴), 각 패턴의 해결 문제·사용 시점·작동 방식·사례 설명. 탐색은 무료로 보이고 90쪽 PDF 가이드는 이메일·뉴스레터 동의 필요, 카드 덱 등 일부 유료. 저작권 Anders Toxboe(2007–2026). ③storybook.js.org/showcase — 실제 팀들의 Storybook 프로젝트 모음(Chakra UI·Airbnb·SAP·Grafana·JetBrains·Microsoft Fluent UI 등 노출), 전체 개수 미표기('1000s'는 홍보 문구), 검색 필터 제공, 열람 무료로 보임. ④webgradients.com — CSS 그라데이션 180개, 'Copy CSS' 한 번에 복사, 개인·상업 용도 무료 표기, Sketch·Photoshop·Figma 파일 제공, 운영 Itmeo(제작 Dima Braven). ⑤d3-graph-gallery.com — D3.js 차트 예제 모음, 페이지 나열 37개('수백 개'는 소개 문구), 각 차트의 수정 가능한 소스 코드 제공, 운영 Yan Holtz(R·React Graph Gallery도 운영). 페이지에 라이선스 표기 없음. 활용: 디자인 지시 전에 구조 레퍼런스를 함께 주는 자료로 사용(카드 249와 함께). 주총·IR 대시보드의 차트는 d3-graph-gallery, 컴포넌트 상태·접근성 비교는 component.gallery, 포털 UI 패턴 점검은 ui-patterns가 적합. 주의할 점: d3 예제는 라이선스가 명시되지 않아 회사 서비스에 그대로 옮기기 전에 사이트의 이용 조건을 확인. 그라데이션은 상업 무료이지만 접근성(글자·배경 대비)을 별도로 점검. ui-patterns의 PDF는 이메일 입력이 필요. 확인 못 한 것: 위 5곳은 읽기 도구가 보관한 사본(2026-12-28~29 저장본)으로 읽었고 최신 상태와 다를 수 있음. 각 사이트의 수치는 사이트 표기. 작성자의 오픈소스 저장소 주소는 게시글에 없음(수집 중). krds 링크는 같은 사이트의 소개 페이지라 새 카드를 만들지 않음.",
+  "svcs": "Component Gallery/UI-Patterns/Storybook/WebGradients/D3.js",
+  "links": [
+   "https://component.gallery/",
+   "https://ui-patterns.com/patterns",
+   "https://storybook.js.org/showcase/",
+   "https://webgradients.com/",
+   "https://d3-graph-gallery.com/"
+  ]
  }
 ]
