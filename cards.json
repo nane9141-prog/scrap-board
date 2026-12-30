@@ -3990,5 +3990,22 @@
    "https://github.com/anomalyco/blood",
    "https://blood-lang.org"
   ]
+ },
+ {
+  "id": 271,
+  "type": "스킬",
+  "title": "GitHub 이번 회차 TOP 5 — Horizon · Agent Sprite Forge · LinkedIn Skills (+ UI UX Pro Max·DemoLab은 기존 카드)",
+  "url": "",
+  "cat": "기술/개발",
+  "tag": "뉴스 레이더·2D 게임 아트·링크드인·Claude 스킬·Codex·Apify",
+  "src": "사용자 붙여넣은 TOP 5 글 + 저장소 클론 읽기(README, 설치·실행 안 함)",
+  "summary": "GitHub 이번 회차 TOP 5 소개 글(주간 픽은 Horizon, '설치 전에는 저장소를 꼭 직접 확인'). 5곳 중 UI UX Pro Max(카드 55)와 DemoLab(카드 121)은 이미 카드가 있어 이 카드에는 나머지 3곳만 링크로 담음. ① Horizon(Thysrael, MIT): AI가 골라주는 뉴스 레이더. RSS·Hacker News·Reddit·Telegram·X·GitHub·Google News 등 여러 소스를 모아 관심사 프로필(마크다운 폴더 복사로 기준 수정) 기준으로 점수·요약해 다국어 마크다운 브리핑을 만들고 GitHub Pages·이메일·WeChat·웹훅으로 전달. Python 3.11.5+, uv 권장, 대화형 설정 마법사, Docker·GitHub Actions 일일 실행 지원, 모델은 Claude·GPT·Gemini 등(ChatGPT 구독 로그인 옵션). README 배지에 2026-12-28 GitHub Trending 주간 1위 표기. ② Agent Sprite Forge(0x0funky, MIT): 말 한마디로 2D 게임 아트(캐릭터·동작·맵·브라우저 플레이 게임)를 만드는 스킬. Claude Code·Codex·Grok·Antigravity용. Claude Code는 지휘만 하고 그림은 못 그려서 Codex·Grok·Antigravity CLI 중 하나가 필요(README 비교: Codex 단독 6장 13분, Claude+Codex+Grok 13장 65분 등). API 키 없이 구독 로그인만으로 가능, Python+numpy·Pillow·scipy 설치. 한국어 README 있음. 손·얼굴은 직접 확인 필요, 크롬·엣지에서 Windows 1대로만 시험, 알려진 한계 문서 있음. 생성물은 각 AI 제공사 약관 적용, 남의 캐릭터·인물 따라 그리지 말 것. 영상 속 게임 HUNDRED BONES는 저장소·라이선스 밖의 별도 작품. ③ LinkedIn Skills(sergebulaev, MIT): 내 말투로 링크드인 글·댓글·답글을 초안 작성하는 12개 스킬(글쓰기·댓글·답글 처리·글 점검·훅 추출·7일 콘텐츠 플랜·직원 옹호 프로그램·리퍼포저·인터뷰어·프로필 최적화·휴머나이저 등). 모든 스킬이 초안을 보여주고 승인 전에는 게시하지 않는 구조. Claude Code·Codex·claude.ai 플러그인·OpenClaw에서 설치. 일부 스킬은 게시물·댓글을 읽으려면 Apify 토큰(무료 크레딧 월 $5, 결과 1천건당 $1~5)이 선택적으로 필요하고 없으면 붙여넣기로 대체. 같은 제작자의 X·Instagram·YouTube·TikTok·Threads·Facebook용 번들이 따로 있음. 참고(기존 카드로 확인): UI UX Pro Max는 카드 55, DemoLab은 카드 121(스킬 4종 deep-research·gemini-frontend-design·nano-banana-parallax·research-visuals — 이름만 보면 '제미나이 팀 스킬 모음'이 맞음, 클론 확인). 주의할 점: 설치는 플러그인·스크립트로 ~/.claude 등에 파일을 쓰므로 실행 전 저장소를 읽고 판단. Horizon의 X 수집은 Apify(월 $49~) 또는 Playwright+쿠키 방식인데 쿠키 방식은 계정·약관 위험이 있어 보임(판단) — 개인 계정 쿠키를 넣지 말 것. LinkedIn 스킬은 자동 게시 도구가 아니라 초안 도구지만 플랫폼 약관·AI 생성 표기 정책은 직접 확인. 확인 못 한 것: 클론은 읽기 전용(설치·실행 안 함), 스타 수·현재 인기도는 미확인, 각 도구의 실제 품질·결과물은 시험하지 않음. 글의 '주간 픽 Horizon'은 글쓴이 선택. 열람한 최신 커밋: Horizon 2026-12-30, Sprite Forge 2026-12-30, LinkedIn Skills 2026-12-23.",
+  "svcs": "Horizon/Agent Sprite Forge/LinkedIn Skills",
+  "links": [
+   "https://github.com/Thysrael/Horizon",
+   "https://github.com/0x0funky/agent-sprite-forge",
+   "https://github.com/sergebulaev/linkedin-skills"
+  ],
+  "img": "https://opengraph.githubassets.com/1/Thysrael/Horizon"
  }
 ]
