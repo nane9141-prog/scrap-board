@@ -3902,5 +3902,23 @@
   "links": [
    "https://warm-outrigger-c27.notion.site/AI-430c9a1d314281d6a458dd77d6daaa43"
   ]
+ },
+ {
+  "id": 265,
+  "type": "레퍼런스·자료",
+  "title": "디자인 공부 사이트 5곳 — Hack Design · Figma Learn · Laws of UX · Growth.Design · Learn UI Design",
+  "url": "",
+  "cat": "디자인/UX",
+  "tag": "디자인 학습·UX 원칙·Figma 기초·UX 사례·UI 기초",
+  "src": "사용자 붙여넣은 게시글(링크 없음) + 웹 검색으로 공식 주소 확인",
+  "summary": "디자인 공부 시간을 줄여 준다는 사이트 5곳 모음(게시글에는 사이트명만 있고 링크는 없어 검색으로 공식 주소를 찾음). ①Hack Design — 디자이너들이 만든 무료 디자인 수업, 매주 이메일로 레슨을 받는 방식(구독자 40만+ 표기) ②Figma Learn — 피그마 공식 'Figma Design for beginners' 코스, 포트폴리오 웹사이트를 처음부터 만들며 텍스트·도형·프레임·오토 레이아웃·컴포넌트·프로토타이핑을 익힘 ③Laws of UX — 인터페이스 설계에 참고할 UX 원칙(피츠·힉·제이콥의 법칙 등)을 법칙별 한 장씩 정리한 모음, 열람 시점 30개 나열 ④Growth.Design — 심리학 기반 UX 사례(Duolingo·Tinder·Spotify·Amazon 등), 열람 시점 공개 목록 47개(허브는 '50+' 표기) ⑤Learn UI Design — 타이포·색·레이아웃·컴포넌트를 다루는 UI 디자인 영상 강의와 블로그 글. 정정할 점: Learn UI Design의 강의 본체는 54개 영상(36시간 이상)의 유료·모집 기간제 강의이고, 무료인 것은 블로그 글(예: 5가지 연습 글)임. Growth.Design도 사례는 무료지만 강의(Product Psychology Masterclass·CLEAR UI)는 유료. 게시글의 '52개'는 열람 목록(47개)과 달라 정확한 수는 미확인. 활용: 기초는 Hack Design·Figma Learn, 판단 기준은 Laws of UX, 실제 앱 분석은 Growth.Design, UI 시각 기초는 Learn UI Design 글로 나눠 쓰기. 서비스 화면을 설계·검수할 때 Laws of UX를 체크리스트로 쓸 만함. 주의할 점: Laws of UX의 제작자는 Jon Yablonski이며 본인도 '법칙이 아니라 참고 원칙'이라고 밝힘. Hack Design은 오래된 프로젝트라 도구 내용이 최신이 아닐 수 있음. 확인 못 한 것: 각 사이트 실제 콘텐츠 품질과 최신 여부, Figma 코스의 영상 수·소요 시간, Hack Design 현재 레슨 구성, Laws of UX 제작자/라이선스 표기는 직접 열람하지 못함(검색 결과 요약과 목록 파일만 확인).",
+  "svcs": "Hack Design/Figma/Laws of UX/Growth.Design/Learn UI Design",
+  "links": [
+   "https://hackdesign.org/",
+   "https://help.figma.com/hc/en-us/articles/30848209492887",
+   "https://lawsofux.com/",
+   "https://growth.design/case-studies/",
+   "https://learnui.design/"
+  ]
  }
 ]
