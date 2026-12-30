@@ -3845,5 +3845,19 @@
    "https://quixel.com/news/update-megascans-are-going-free-again"
   ],
   "id": 260
+ },
+ {
+  "type": "레퍼런스·자료",
+  "title": "NVIDIA SimReady Assets — 시뮬레이션용 3D 에셋 3,285개(USD, CC-BY-4.0, 506GB) Hugging Face 데이터셋",
+  "url": "https://huggingface.co/datasets/nvidia/simready-assets",
+  "cat": "기술/개발",
+  "tag": "3D 에셋·USD·시뮬레이션·로보틱스·CC-BY-4.0",
+  "src": "Hugging Face 데이터셋 페이지 열람(WebFetch, 보관 사본 12/26) + 사용자 게시글",
+  "summary": "NVIDIA의 오픈소스 'SimReady Assets' 데이터셋(Hugging Face): 시뮬레이션에 바로 쓸 수 있는 3D 에셋 모음. 페이지 기준 총 3,285개, USD 형식(.usd/.usda), 라이선스 표기 cc-by-4.0, 전체 용량 506GB. 샘플 파일명으로 보면 자동차 부품, 주방·식품(케이크·국자 등), 공구·장비, 가정·매장용품(책·후추통·보관 상자·카운터탑) 등이 포함. SimReady Central이 이런 OEM 큐레이션 데이터셋을 모아 보여 주며, 관련 글로 Isaac Lab·Newton 기반 Sim2Real, 로봇 피크앤플레이스 시뮬레이션 워크플로가 연결됨. 받는 방법: Files and versions 탭에서 파일 다운로드, 'Copy to bucket' 기능. 페이지에서 로그인·승인 필요(gated) 안내는 확인되지 않음. 정정할 점: 게시글은 '2549개 오브젝트'라고 했으나 열람 시점 페이지는 3,285개로 표시됨(이후 추가됐거나 집계 기준이 다를 수 있음). 활용: 로보틱스·물리 시뮬레이션·합성 데이터용 3D 오브젝트 확보. 영상·그래픽 작업에 쓰려면 USD를 지원하는 도구(Omniverse, Blender USD 가져오기 등)가 필요. 주의할 점: 506GB라 통째로 받지 말고 필요한 에셋만 받을 것. cc-by-4.0은 출처 표기가 조건이며 상업 이용 여부 설명은 페이지에 없으므로 라이선스 원문 확인. 확인 못 한 것: 전체 카테고리, 데이터셋 업데이트 날짜(보관 사본 2026-12-26), 에셋 품질·물리 속성 정확도, 개별 에셋의 라이선스 예외는 미확인. 다운로드는 하지 않음.",
+  "svcs": "NVIDIA SimReady/Hugging Face/USD/Isaac Lab",
+  "links": [
+   "https://huggingface.co/datasets/nvidia/simready-assets"
+  ],
+  "id": 261
  }
 ]
