@@ -4007,5 +4007,25 @@
    "https://github.com/sergebulaev/linkedin-skills"
   ],
   "img": "https://opengraph.githubassets.com/1/Thysrael/Horizon"
+ },
+ {
+  "id": 272,
+  "type": "스킬",
+  "title": "2026 깃허브 AI 오픈소스 TOP10 — OpenClaw · mattpocock skills · ECC · DeepSeek Harness · Hermes · Karpathy skills · Ponytail (+REA·Superpowers·Orca는 기존 카드)",
+  "url": "",
+  "cat": "기술/개발",
+  "tag": "깃허브 스타 순위·에이전트·스킬 모음·하네스·미검증 순위",
+  "src": "사용자 붙여넣은 TOP10 글 + GitHub 저장소 페이지(WebFetch, 저장본)",
+  "summary": "'2026년 깃허브를 뒤집은 AI 오픈소스 TOP10'(스타 수 순위) 정리 글. 글 주장: 작년 1위 13만 → 올해 10위 밖, 올해 1위 50만(그중 41만은 한 달 만에) — 출처·집계 기준 없음, 미검증. 순위(글 표기 스타): 1 REA 508,251 · 2 OpenClaw 395,748 · 3 Matt Pocock skills 355,702 · 4 Superpowers 330,090 · 5 ECC 327,060 · 6 DeepSeek Harness 298,983 · 7 Hermes Agent 275,579 · 8 Karpathy skills 242,754 · 9 Ponytail 218,500 · 10 Orca 206,142. 이미 카드가 있는 3곳: REA(카드 251), Superpowers(카드 3·114에 포함), Orca(카드 87). 이 카드에는 새 7곳만 링크. ① OpenClaw(MIT): 내 기기에서 도는 오픈소스 AI 비서. WhatsApp·Telegram·Slack·Discord·iMessage 등 20여 개 메신저 채널, macOS·iOS·Android·Windows·Linux 앱, 로컬 Gateway, 모델·하네스를 플러그인으로 교체, 상태·메모리·자격증명을 사용자 기기에 저장. 인바운드 메시지를 신뢰할 수 없는 입력으로 보라는 보안 가이드와 샌드박싱 설정 있음(열람본 기준). ② mattpocock/skills(MIT): 저자의 .agents 디렉터리에서 가져온 실무 엔지니어용 스킬 모음. /grill-me·/grill-with-docs(작업 전 질문으로 설계 정렬), GLOSSARY.md·ADR, /tdd, /diagnosing-bugs, /improve-codebase-architecture, /to-spec·/to-tickets·/implement·/code-review·/pr. Claude Code·Codex·Copilot·Gemini CLI 등에 설치. ③ ECC(affaan-m, MIT): 에이전트 하네스 성능 최적화 시스템. 에이전트 72·스킬 329·명령 99, 훅·규칙·메모리·지속 학습, AgentShield 보안 스캔, 계획→테스트→구현→리뷰→검증 흐름. Claude Code는 네이티브 플러그인, 나머지는 제한된 어댑터. 열람본 릴리스 2.2.3(2026-10-01). ④ DeepSeek Harness(MIT): 'Everything is a Plugin' 플러그인 중심 에이전트 하네스(Cordis 기반), npx @deepseek-ai/dsh web로 로컬 웹 UI(127.0.0.1:3080) 실행. 개발자 프리뷰라 호환성 깨지는 변경 가능. ⑤ Hermes Agent(Nous Research, MIT): 경험에서 스킬을 만들고 고치는 자기 개선형 에이전트. Telegram·Discord·Slack·WhatsApp·Signal·CLI 게이트웨이, 메모리·세션 검색, 자연어 cron 예약, 서브에이전트, 로컬·Docker·SSH·Modal 실행. ⑥ Karpathy skills(multica-ai, MIT): 카파시가 지적한 LLM 코딩 문제를 바탕으로 한 단일 CLAUDE.md. 4원칙: 코딩 전에 생각(가정 명시·모호하면 질문), 단순함 우선, 외과적 수정(요청 부분만), 목표 중심 실행(성공 기준·테스트 반복). Claude Code 플러그인 또는 프로젝트 CLAUDE.md에 추가, Cursor 규칙 포함. ⑦ Ponytail(DietrichGebert, MIT): 에이전트를 '가장 게으른 시니어 개발자'처럼 만들어 필요한 최소 코드만 쓰게 함(검증·보안·접근성은 줄이지 않음). /ponytail-review·audit·debt·gain·help, Claude Code에서 비용·토큰·테스트 결과를 보여주는 band. 정정할 점: ①스타 수는 열람본(저장 시점 2026-11-05~12-26, 저장소마다 다름)과 비교만 가능: REA 약 483.8k, OpenClaw 약 394.9k, mattpocock 약 329.3k, Superpowers 약 336.8k, ECC 약 329.2k, DeepSeek 약 272.9k, Hermes 약 263.7k, Karpathy 약 237.5k, Ponytail 약 199k, Orca 약 123.8k. 글 수치와 일치 여부는 시점이 달라 확정 불가, 특히 Orca는 글 206k vs 열람 123.8k(2026-11-13)로 차이가 큼. 순위(3위 mattpocock vs 4위 Superpowers)도 열람본 숫자로는 뒤바뀔 수 있음. ②'카파시 스킬'은 카파시 본인이 만든 것이 아니라 multica-ai가 카파시의 지적을 바탕으로 만든 단일 CLAUDE.md이고, '65줄'은 확인 못 함. ③ '레아가 프로그램이 어떻게 돌아가는지 뜯어보는 도구'는 맞지만 리버스 엔지니어링 도구이므로 본인이 권한 있는 대상에만 사용(카드 251 참고). 활용: 에이전트 규칙·스킬 레퍼런스 모음(신뢰 판단용 스타 순위가 아니라 용도별로 고를 것): 작업 전 질문 = Superpowers·mattpocock, 간결한 코드 = Ponytail·Karpathy, 메신저 비서 = OpenClaw·Hermes, 병렬 에이전트 = Orca, 하네스 = ECC·DeepSeek. 주의할 점: 스타 수는 품질·안전 보증이 아님. OpenClaw·Hermes처럼 메신저·로컬 권한을 쓰는 에이전트는 외부 메시지를 데이터로 취급하고 샌드박스·권한을 먼저 확인. ECC처럼 스킬·명령이 수백 개인 묶음은 필요한 것만 골라 설치하고 설치 전 저장소를 읽을 것. 모두 설치·실행하지 않았음. 확인 못 한 것: 마지막 커밋·릴리스 날짜(대부분 열람본에 없음), 글의 연간 순위 집계 기준, 현재 스타 수, 각 도구의 실제 품질. 열람 내용은 저장본 기준.",
+  "svcs": "OpenClaw/ECC/DeepSeek Harness/Hermes Agent/Ponytail",
+  "links": [
+   "https://github.com/openclaw/openclaw",
+   "https://github.com/mattpocock/skills",
+   "https://github.com/affaan-m/ECC",
+   "https://github.com/deepseek-ai/deepseek-harness",
+   "https://github.com/NousResearch/hermes-agent",
+   "https://github.com/multica-ai/andrej-karpathy-skills",
+   "https://github.com/DietrichGebert/ponytail"
+  ]
  }
 ]
