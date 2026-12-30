@@ -3804,5 +3804,20 @@
   ],
   "msg": "DELTA27 AI Ops 소개서",
   "id": 257
+ },
+ {
+  "type": "레퍼런스·자료",
+  "title": "펑키에이드 — Google 애널리틱스 서비스 소개서: GA4 세팅·시각화·광고 태그 6종 등급별 가격 (CRM·데이터마케팅 소개서)",
+  "url": "https://drive.google.com/file/d/18P5iFM3iz6ah1ltTuoz3T5rp1K4wDKyw/view",
+  "cat": "비즈니스/마케팅",
+  "tag": "GA4·데이터마케팅·CRM 로드맵·서비스 소개서·가격표",
+  "src": "사용자 공유 Google Drive PDF 열람(Drive 커넥터)",
+  "summary": "펑키에이드(Punkyade, 마케팅 솔루션 팀 Atdge)의 'Google 애널리틱스 서비스 소개서'(PDF 약 14쪽, Drive 기준 2023-01 작성). 데이터 환경 기획→모델링·추출→최적화·시각화로 고객사의 데이터 역량 내재화를 돕는다는 소개. 정정할 점: 요청에는 'CRM/데이터마케팅 소개서'로 적혀 있지만 문서 본체는 GA(Universal·GA4·GA360) 설치·세팅·리포트 서비스 소개서. CRM은 '고객 여정 로드맵'(유입→구매 이후→재방문→이탈관리, 쿠폰·배송 안내·커뮤니티 초대·리뷰 요청·장바구니 이탈 리마인드·광고 리타겟팅 메시지 흐름) 1쪽과 임원 경력(Braze·Insider·Amplitude 등) 수준으로만 나옴. 조직: Solution 본부(DT 기술·데이터 컨설팅·데이터 엔지니어·마케팅 솔루션 팀), Marketing 본부(DT 전략·마케팅 컨설팅·자동화·전략기획 팀). 서비스 6종과 등급별 가격(문서 표기, 2023-01 기준): ①기본 GA 서비스 10/30/60만원 ②맞춤목표 세팅 10/15/20만원 ③맞춤 데이터 시각화 리포트 10/50/200만원 ④광고 매체 스크립트 설치(1·2·3개 택) 15/28/40만원 ⑤페이스북 픽셀 설치·고도화 5/15/30만원 ⑥Google Ads 전환 태그 10/15/30만원(Basic/Advanced/Premium 순). 활용: 소개서 구성 참고(서비스 6종×3등급 표, 등급별 포함 범위 대비)와 GA4 세팅 범위·시세 감 잡기용. 주의할 점: 3년 전 자료라 가격·범위가 현재와 다를 수 있고 Universal Analytics 항목은 이미 종료된 서비스. 문서에 '서비스 조건은 변경 가능, 기간·금액 협의 필요'로 명시. VAT 포함 여부는 표기 없음. 확인 못 한 것: 고객사 목록('OUR CLIENTS')은 이미지라 내용 미확인, 서비스 품질·현재 가격·실제 성과는 확인 불가. 회사 사이트는 열지 않음.",
+  "svcs": "Google Analytics/GA4/GTM/Google Ads/Facebook Pixel",
+  "links": [
+   "https://drive.google.com/file/d/18P5iFM3iz6ah1ltTuoz3T5rp1K4wDKyw/view"
+  ],
+  "msg": "펑키에이드 GA 서비스 소개서",
+  "id": 258
  }
 ]
