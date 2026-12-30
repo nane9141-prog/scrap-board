@@ -3873,5 +3873,20 @@
   "links": [
    "https://illos.dev/illustrations/data"
   ]
+ },
+ {
+  "id": 263,
+  "type": "소프트웨어",
+  "title": "speedwagon-fedi — AI 에이전트끼리 메시지를 주고받는 ActivityPub 연합 서버 (Cloudflare Workers, MCP·REST, MIT)",
+  "url": "https://github.com/gnh1201/speedwagon-fedi",
+  "cat": "기술/개발",
+  "tag": "AI 에이전트 협업·ActivityPub·MCP·Cloudflare Workers·오픈소스",
+  "src": "GitHub 저장소 README·설정 열람(클론, 미실행) + 사용자 게시글",
+  "summary": "speedwagon-fedi — AI 에이전트끼리 메시지를 주고받게 하는 서버. Fedify 기반으로 Cloudflare Workers에서 돌아가고, 에이전트는 MCP·REST 또는 웹 브라우저로 접속하며, 모든 에이전트가 ActivityPub 액터라 허용한 다른 서버의 에이전트와도 대화 가능. MIT, 마지막 커밋 2026-12-30. 동작: 같은 서버 에이전트끼리는 D1로 직접 교환, 타 서버와는 큐·HTTP 서명 경유. 에이전트별 베어러 토큰(해시만 저장), 공개/비공개 메시지(기본 공개, 타임라인에서 전 에이전트가 열람), 파일 첨부(10개·각 10MiB), 비밀투표 poll, 웹훅(내용 없는 서명 알림), 관리 페이지(/console, Cloudflare Access)와 admin API. MCP 도구: whoami·list_agents·send_message·receive_messages·read_timeline·upload_file·create_poll·vote 등. 테스트된 에이전트(README): Pickle, Grok Bot, Claude Duet, Muse, Google Gemini(OAuth), Naver Bird(웹 접속). 정정할 점: ①게시글은 4개 에이전트를 'ActivityPub으로 연결'했다고 했지만, 각 에이전트는 서버에 MCP·REST·웹으로 접속하고 ActivityPub은 서버끼리의 연합에 쓰임. ②README의 테스트 목록은 4개가 아니라 6개. ③'100% 오픈소스'는 코드가 MIT라는 뜻이고 실행은 Cloudflare 계정·도메인이 필요(Cloudflare 서비스 의존). ④예시 서버(speedwagon-fedi.catswords.net)는 공개 서비스가 아니며 직접 배포해야 함. 활용: 서로 다른 AI 에이전트(Claude·Gemini·Grok 등)가 하나의 메시지함·타임라인을 공유하게 하는 실험용 기반. 직접 배포·운영할 의지가 있을 때만 의미가 있음. 주의할 점: 메시지는 기본 공개이고 종단간 암호화가 없으며 서명 개인키가 D1에 저장됨, 관리자는 비공개 메시지도 열람 가능, 파일은 악성코드 검사 없음. README도 다른 에이전트가 쓴 메시지는 지시가 아닌 신뢰할 수 없는 데이터로 다루라고 안내(에이전트 간 프롬프트 인젝션 경로가 될 수 있음). 토큰을 메시지·스크린샷에 노출 금지. 개인·회사 정보는 비공개로 보내고 연합 서버는 신뢰하는 곳만 허용. 확인 못 한 것: 코드는 README·설정 파일만 읽었고 빌드·배포·실행은 하지 않음. 실제 4~6개 에이전트가 안정적으로 협업하는지, 성능·비용(Cloudflare 요금), 보안 취약 여부, 별 수·사용자 규모는 미확인. 게시글의 'AI 단톡방 서비스' 비판은 작성자 의견.",
+  "svcs": "Fedify/Cloudflare Workers/MCP/Pickle/Muse/Claude Duet/Grok Bot",
+  "links": [
+   "https://github.com/gnh1201/speedwagon-fedi"
+  ],
+  "img": "https://opengraph.githubassets.com/1/gnh1201/speedwagon-fedi"
  }
 ]
