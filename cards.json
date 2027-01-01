@@ -4119,5 +4119,20 @@
    "https://www.data.go.kr/data/15179560/openapi.do",
    "https://www.data.go.kr/"
   ]
+ },
+ {
+  "id": 279,
+  "type": "소프트웨어",
+  "title": "firecrawl-blood — Firecrawl Local을 Blood 언어로 다시 만든 실험판, 저장 HTML 처리 초당 10,993쪽 (Rust 대비 11.2배)",
+  "url": "https://github.com/firecrawl/firecrawl-blood",
+  "cat": "기술/개발",
+  "tag": "웹 스크래핑·크롤러·Blood 언어·Firecrawl·벤치마크",
+  "src": "GitHub 저장소(WebFetch 저장본) + Firecrawl changelog",
+  "summary": "Firecrawl Local(웹 스크래핑·크롤링 CLI)의 scrape·crawl·map·serve를 pre-alpha 시스템 언어 Blood로 다시 만든 실험판 'fcb'(AGPL-3.0). 공식 changelog(2026-12-30) 기준 저장된 HTML 1,478쪽을 루프백·동시 64요청으로 처리해 10,993 pages/s(Rust 980 대비 11.2배), 로컬 코퍼스 크롤 0.26초 대 2.84초(M5 Max, 8 워커), 릴리스 빌드 4.37초 대 188.65초(Rust fat LTO), 부하 시 메모리 51.5 MiB. 이후 버전에 mcp·PDF/Office 파싱·재개 가능한 크롤 추가. 정정·보완할 점: ①글의 '실행 파일 약 3MB'는 확인 못 함 — 저장소는 최신 바이너리를 약 8.8MB로 적고 changelog도 후속 릴리스가 더 커졌다고 함(벤치마크 빌드 크기는 미확인). ②'메모리 1/18'도 저장소 페이지에 메모리 수치가 없고 changelog에서는 51.5 MiB만 확인해 배율은 못 봄. ③11배는 JavaScript 렌더링·PDF 파싱을 끈 빌드의 저장 HTML 처리량이며, 실제 웹 docs 크롤은 5.1초 대 5.9초, 라이브 100페이지는 Rust 1.34초 대 fcb 1.38초로 거의 같거나 Rust가 약간 빠름(저장소 보고값). 작성자도 '두 언어가 아니라 두 구현의 비교'라고 밝힘. ④저장소 설명은 '개인 실험 프로젝트·공식 릴리스 아님'이고 지원되는 프로덕션 도구는 Rust Firecrawl Local CLI이며, 릴리스 링크는 firecrawl이 아닌 kllymx 저장소를 가리킴(changelog는 'we rebuilt'라고 씀). 주의할 점: Blood는 pre-alpha, TLS 스택 감사 안 됨. 클라우드 폴백이 기본으로 켜져 URL이 Firecrawl Cloud로 전송될 수 있어 FIRECRAWL_CLOUD=off 권장, 공개 페이지에만 사용. 바이너리 설치 시 SHA256SUMS 검증 필수(직접 실행·설치하지 않음). 프로덕션에는 Rust CLI 사용 권장. 활용: 대량 로컬 HTML 변환·크롤 파이프라인 속도 참고, Blood 언어로 만든 실제 앱 사례(관련: 카드 270 Blood 기반 테스트 선택 후기). 확인 못 한 것: 벤치마크 직접 재현, BENCHMARKS.md 전문, 바이너리 크기·메모리 배율의 원 근거, 릴리스 파일 출처 검증. 스타 66·포크 4·커밋 153은 저장본(2026-12-30) 기준.",
+  "svcs": "Firecrawl/Blood/GitHub",
+  "links": [
+   "https://www.firecrawl.dev/changelog/firecrawl-local-in-blood",
+   "https://github.com/firecrawl/firecrawl/tree/main/apps/local"
+  ]
  }
 ]
