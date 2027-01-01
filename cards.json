@@ -4182,5 +4182,17 @@
    "https://huggingface.co/unsloth/MiniMax-H3-GGUF",
    "https://alphasignal.ai/news/unsloth-s-creative-studio-runs-image-video-and-audio-models-locally-for-free"
   ]
+ },
+ {
+  "id": 283,
+  "type": "스킬",
+  "title": "unslop-dashboard — AI가 만든 대시보드·관리자 화면을 고정 순서로 다듬는 Claude 스킬 (Yasir Noori, MIT)",
+  "url": "https://github.com/yasirnoori/unslop-dashboard",
+  "cat": "디자인/UX",
+  "tag": "대시보드·관리자 화면·바이브코딩·디자인 토큰·Claude 스킬",
+  "src": "붙여넣은 글 + GitHub 클론(README·SKILL.md 읽기 전용)",
+  "summary": "디자이너 Yasir Noori가 자신이 Figma로 만든 FinTrack 대시보드의 규칙(간격·색·아이콘·타입·카드·작은 차트)을 Claude 스킬로 만든 MIT 오픈소스. 클론 기준 파일은 SKILL.md(방법), references/components.md(컴포넌트별 마크업·크기·이유), assets/unslop.css(토큰+기본 컴포넌트), assets/charts.js(의존성 없는 작은 차트 3종, 33줄). 마지막 커밋 2026-12-31. 방식: ①수정 전 인벤토리 — 화면의 모든 라벨·숫자·날짜·상태·메뉴·동작·핸들러를 먼저 목록으로 고정하고 값 그대로 유지, 없는 지표를 지어내지 않음. ②문제 진단 9가지(불규칙 간격, 모든 것이 박스, 약한 숫자, 같은 무게의 색, 중복 텍스트, 밋밋한 아이콘, 장식용 차트, 텍스트 넘침, 동등한 액션 과다). ③레이어를 고정 순서로 수정: 공간(4·6·8·12·16·20·24·32 스케일, 카드당 아이디어 1개) → 색(흰 카드+1px 선, 그림자 최소, 파란 기본 버튼 1개, 브랜드색 있으면 파랑 대체) → 아이콘(18px·1.5 stroke 단일 세트, 사이드바 컬러 타일 최대 4개) → 타입(Geist·Inter, 핵심 숫자 38px/라벨 14px, tabular-nums) → 차트·디테일(실데이터만: 도트·틱 바·프로그레스 바). ④기존 스택(Tailwind 등)에 토큰을 먼저 매핑해 빌드, 360px 반응형. ⑤납품 전 체크(인벤토리 일치, 잘림, 간격 스케일, 기본 버튼 1개, 대비 4.5:1, 상태를 색만으로 표시하지 않기, 포커스) ⑥짧은 보고(전후 3~5줄, 삭제한 것·원본의 오류 의심 지점은 조용히 고치지 않고 알림). 데모는 README의 FinTrack 전후 GIF·이미지와 배달 대시보드 예제(examples/before·after.html). 정정·보완할 점: 글의 '5단계 리디자인·6단계 점검'은 실제로 SKILL.md가 Step 1~6(인벤토리·진단·레이어 수정·빌드·체크·보고)이고 그중 '5개 레이어' 수정이 Step 3 안에 있어 표현이 섞여 있음. '10초 데모' 길이와 글의 수치 외 효과(결과 편차 감소)는 검증하지 않음 — 저자 사례만 있고 독립 평가 없음. 글에서 말한 제약은 확인됨: 린터·런타임 도구가 아니라 지침+토큰 묶음이고, 데이터 중심 제품 화면용이며 마케팅 페이지·독자 디자인 시스템 제품은 Step 1·2·5만 쓰라고 안내. 주의할 점: 폰트(Geist·Inter)·아이콘(Hugeicons)은 별도 자원이라 사용 조건 확인. README 끝의 상담 예약 링크는 홍보라 카드에 넣지 않음. 설치 안내는 ~/.claude/skills에 폴더 복사 방식 — 설치하지 않았고, 스킬도 코드·CSS를 쓰게 하는 지침이므로 사용 시 결과를 검토할 것. 활용: 사내 관리자 화면·대시보드 디자인 다듬기 체크리스트로 유용(특히 인벤토리 고정+보고 단계는 다른 UI 스킬에도 적용). 같은 주제의 카드 238(unslop, heydamir — 9단계 패스)과 비교해 쓸 것. 확인 못 한 것: 실제 적용 결과 품질, examples HTML 렌더, 폰트·아이콘 라이선스 원문, 스타 수.",
+  "svcs": "Claude/Figma/Tailwind/Geist/Inter/Hugeicons",
+  "links": []
  }
 ]
