@@ -4164,5 +4164,23 @@
    "https://practicaltypography.com/",
    "https://goodui.org/patterns/all"
   ]
+ },
+ {
+  "id": 282,
+  "type": "소프트웨어",
+  "title": "Unsloth Creative Studio — 이미지·영상·음성을 한곳에서 로컬·무료로 만드는 오픈소스 앱 (MiniMax-H3 · LTX-2.5 · 음성 복제, 베타)",
+  "url": "https://unsloth.ai/docs/basics/diffusion-video",
+  "cat": "브랜딩/영상",
+  "tag": "로컬 AI·영상 생성·이미지 편집·음성 복제·오픈소스·Unsloth",
+  "src": "붙여넣은 글(링크 없음) + Unsloth 공식 문서·웹 검색으로 확인",
+  "summary": "Unsloth가 공개한 Creative Studio — 이미지·영상·음성을 한 앱에서 만드는 무료 오픈소스 로컬 앱(Mac·Windows·Linux). 모델을 내려받으면 로컬에서 실행, 선택적으로 클라우드·원격 실행 연결. 이미지(FLUX·Qwen-Image 등, 영역 지정 편집), 영상(MiniMax-H3·LTX-2.5는 소리까지 생성, Wan 등), 음성(음성 복제·TTS·전사, Kokoro 등), OpenAI 호환 엔드포인트. 공식 문서 기준 설치 후 `unsloth studio -p 8888`로 실행하고 localhost에서 Images→Video 메뉴로 모델을 고름. 2026-12-30 공개된 v0.1.94x-beta(프리릴리스). 정정·보완할 점: ①베타·프리릴리스라 기능·UI가 바뀔 수 있음. ②글의 '약 53GB'는 확인 못 함 — 모델 카드상 MiniMax-H3 FP8 변환 체크포인트가 파일당 약 18.9GiB, GGUF 양자화본은 약 6~20GiB이고 별도 텍스트 인코더가 약 12GiB라, 받는 버전에 따라 용량이 크게 다름(합계는 직접 확인). ③'10초 음성이면 복제'는 문서 원문을 못 읽어 확인 못 함(기사에는 '짧은 녹음'으로만 나옴). 커뮤니티에서 MiniMax-H3의 참조 음성이 제대로 안 먹는다는 보고도 있음. ④'GPU 없이도'는 PocketTTS·Kokoro 같은 작은 음성 모델에 한함이고, 영상 생성은 호환 GPU가 필요. 문서·기사에 없는 PocketTTS는 별도 확인 안 함. ⑤라이선스는 핵심 패키지 Apache-2.0, Studio UI 등 일부는 AGPL-3.0의 이중 라이선스. 모델별 라이선스·상업 이용 조건은 모델마다 따로 확인. 주의할 점: 설치 안내가 `curl … | sh`·`irm … | iex` 형태의 스크립트 실행이므로 실행 전에 스크립트 내용과 출처(unsloth.ai)를 확인하고, 직접 실행하지 않음. 음성 복제는 본인 목소리나 동의받은 목소리에만 쓸 것(딥페이크·사칭 위험). 클라우드 모델을 연결하면 요금이 나올 수 있음. 활용: 로컬 영상·이미지·음성 실험(저작권·초상권 부담이 적은 사내 소재, 이 보드의 영상 제작 카드와 함께 참고). 설치 전 저장 공간과 GPU(Mac은 Apple Silicon) 확인. 확인 못 한 것: 설치·실행·생성 품질·속도 직접 검증, 요구 사양 상세, 음성 복제 가이드 원문, 53GB의 근거, 베타 안정성.",
+  "svcs": "Unsloth/MiniMax-H3/LTX-2.5/Kokoro/Hugging Face",
+  "links": [
+   "https://unsloth.ai",
+   "https://github.com/unslothai/unsloth",
+   "https://unsloth.ai/docs/models/minimax-h3",
+   "https://huggingface.co/unsloth/MiniMax-H3-GGUF",
+   "https://alphasignal.ai/news/unsloth-s-creative-studio-runs-image-video-and-audio-models-locally-for-free"
+  ]
  }
 ]
