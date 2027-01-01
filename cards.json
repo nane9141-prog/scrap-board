@@ -4134,5 +4134,17 @@
    "https://www.firecrawl.dev/changelog/firecrawl-local-in-blood",
    "https://github.com/firecrawl/firecrawl/tree/main/apps/local"
   ]
+ },
+ {
+  "id": 280,
+  "type": "소프트웨어",
+  "title": "reverse-api-engineer (rae) — 웹사이트 통신을 분석해 쓸 수 있는 API 클라이언트로 바꿔주는 도구 (+ 이번 주 GitHub 스타 급상승 5개 정리글)",
+  "url": "https://github.com/kalil0321/reverse-api-engineer",
+  "cat": "기술/개발",
+  "tag": "API 역공학·에이전트·스크래핑·GitHub 트렌딩",
+  "src": "붙여넣은 글(repo 이름만, 링크 없음) + GitHub 클론(README 읽기 전용)",
+  "summary": "'이번 주 GitHub 스타 급상승 5개' 정리글 중 이 보드에 없던 1곳: kalil0321/reverse-api-engineer(명령어 rae). API가 없는 웹사이트에서 원하는 것을 말하면(직접 브라우징하거나 에이전트에게 맡김) 페이지 뒤의 요청을 읽어 원하는 언어의 클라이언트 코드를 쓰고 동작을 검증해 주는 도구. README 기준 로컬에서 실행되고 Claude Code·Codex·Cursor·OpenCode·Copilot 등 기존 에이전트와 함께 쓰며, 인식된 자격 증명은 기본적으로 모델에 숨기고 purge로 저장된 녹화·대화를 지울 수 있음. 설치는 uv tool install. 클론 기준 MIT, v0.20.0(pyproject), 최근 커밋 2027-01-01, 영문·중문·터키어 README. 나머지 4곳은 기존 카드: Cinetic(카드 118), fastrepl/anarlog(카드 119), google/GNM(카드 235), Horizon(카드 271). 월간 급상승으로 언급된 Orca(카드 87·272)·awesome-design-md(카드 41)도 이미 있음. 정정·보완할 점: ①글의 스타 증가 수치(+8,024 등)는 확인하지 않음. ②GNM 설명('인체 모델·인지 연구 생태계')은 부정확 — README는 3D 파라메트릭 인체 모델(GNM Head 고정밀 머리 모델, 2026-12-21 공개된 GNM Body 미리보기)과 단안 이미지 예측·피팅 도구로, Apache-2.0(상업 이용 가능)임. 카드 235는 머리·얼굴 중심이라 Body 추가분이 빠져 있음. ③'15개 전체·프롬프트'는 프로필 링크 유도 문구라 카드에 넣지 않음. 주의할 점: 웹사이트 통신을 분석해 비공식 API 클라이언트를 만드는 도구라 대상 사이트의 이용약관·robots·로그인/인증 우회 여부·개인정보 처리를 먼저 확인해야 함. 본인 계정·허가된 사이트·공개 데이터에만 쓸 것. 브라우저 확장·녹화 데이터에 토큰이 남을 수 있으니 purge와 자격 증명 숨김 설정 확인. 클론은 읽기 전용으로만 봤고 설치·실행하지 않음. 확인 못 한 것: 실제 동작·정확도, 문서 사이트(reverseapi.dev) 내용, 스타 수, 보안 감사. 글의 '써보신 거 있나요' 질문에는 답 없음.",
+  "svcs": "reverse-api-engineer/Claude Code/Codex/Cursor",
+  "links": []
  }
 ]
