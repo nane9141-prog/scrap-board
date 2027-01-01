@@ -4146,5 +4146,23 @@
   "summary": "'이번 주 GitHub 스타 급상승 5개' 정리글 중 이 보드에 없던 1곳: kalil0321/reverse-api-engineer(명령어 rae). API가 없는 웹사이트에서 원하는 것을 말하면(직접 브라우징하거나 에이전트에게 맡김) 페이지 뒤의 요청을 읽어 원하는 언어의 클라이언트 코드를 쓰고 동작을 검증해 주는 도구. README 기준 로컬에서 실행되고 Claude Code·Codex·Cursor·OpenCode·Copilot 등 기존 에이전트와 함께 쓰며, 인식된 자격 증명은 기본적으로 모델에 숨기고 purge로 저장된 녹화·대화를 지울 수 있음. 설치는 uv tool install. 클론 기준 MIT, v0.20.0(pyproject), 최근 커밋 2027-01-01, 영문·중문·터키어 README. 나머지 4곳은 기존 카드: Cinetic(카드 118), fastrepl/anarlog(카드 119), google/GNM(카드 235), Horizon(카드 271). 월간 급상승으로 언급된 Orca(카드 87·272)·awesome-design-md(카드 41)도 이미 있음. 정정·보완할 점: ①글의 스타 증가 수치(+8,024 등)는 확인하지 않음. ②GNM 설명('인체 모델·인지 연구 생태계')은 부정확 — README는 3D 파라메트릭 인체 모델(GNM Head 고정밀 머리 모델, 2026-12-21 공개된 GNM Body 미리보기)과 단안 이미지 예측·피팅 도구로, Apache-2.0(상업 이용 가능)임. 카드 235는 머리·얼굴 중심이라 Body 추가분이 빠져 있음. ③'15개 전체·프롬프트'는 프로필 링크 유도 문구라 카드에 넣지 않음. 주의할 점: 웹사이트 통신을 분석해 비공식 API 클라이언트를 만드는 도구라 대상 사이트의 이용약관·robots·로그인/인증 우회 여부·개인정보 처리를 먼저 확인해야 함. 본인 계정·허가된 사이트·공개 데이터에만 쓸 것. 브라우저 확장·녹화 데이터에 토큰이 남을 수 있으니 purge와 자격 증명 숨김 설정 확인. 클론은 읽기 전용으로만 봤고 설치·실행하지 않음. 확인 못 한 것: 실제 동작·정확도, 문서 사이트(reverseapi.dev) 내용, 스타 수, 보안 감사. 글의 '써보신 거 있나요' 질문에는 답 없음.",
   "svcs": "reverse-api-engineer/Claude Code/Codex/Cursor",
   "links": []
+ },
+ {
+  "id": 281,
+  "type": "레퍼런스·자료",
+  "title": "디자인 독학 사이트 5곳 — Uxcel · IxDF · NN/g · Practical Typography · GoodUI",
+  "url": "",
+  "cat": "디자인/UX",
+  "tag": "디자인 독학·UX 학습·타이포그래피·A/B 테스트·무료 자료",
+  "src": "사용자 붙여넣은 글(링크 없음) + 웹 검색으로 공식 사이트 확인",
+  "summary": "디자인 독학용 무료·저비용 학습 사이트 5곳 소개글(링크 없이 이름만; 공식 주소는 웹 검색으로 확인). ①Uxcel: 하루 5분 분량의 게임식 UX·디자인 수업, UX 학습 자료 400개 이상, 프로젝트·평가·모바일 앱, 무료로 쓸 수 있는 범위가 있음(범위 상세는 미확인). ②IxDF(Interaction Design Foundation): 2002년 설립된 UX·HCI 교육 기관, 동료 심사 백과사전(교과서)은 무료, 약 40개 강의·수료증은 유료 회원제. ③NN/g(Nielsen Norman Group): 1998년 설립, 무료 UX 아티클·영상 다수(2018년 기준 1,139편), 보고서·강의·컨설팅은 유료. ④Practical Typography(Matthew Butterick): 웹으로 무료로 읽는 타이포그래피 책, '10분 요약'이 있고 저자가 구매·후원을 요청, 저작권 © 2010–24 All rights reserved. ⑤GoodUI: A/B 테스트 근거 기반 UI 패턴 141개·테스트 650여 건 모음. 정정·보완할 점: ①GoodUI는 '큰 브랜드 사례를 무료로 뜯어본다'기보다 유료 회원제 — 로그아웃 상태에서는 패턴이 시간순으로만 보이고 테스트 데이터는 가입해야 보임(팀 요금 표기 월 $120, 연 결제). 테스트 주체가 모두 큰 브랜드라는 근거는 못 찾았고, 일부 테스트는 표본·검정력이 낮다고 사이트에 표기됨(예: 검정력 31.5%). MCP 서버로도 제공한다고 안내. ②IxDF·NN/g·Uxcel도 '전부 무료'는 아니고 무료 자료와 유료 강의·멤버십이 섞여 있음. ③NN/g 아티클은 오래된 글이 많아 날짜 확인 필요. ④'학원 대신 이 5곳이면 충분'은 작성자 의견이며 포트폴리오·피드백은 별도 필요. 활용: 새해 독학 순서 제안(내 판단) — 타이포가 약하면 Practical Typography 요약부터, 화면 설계 기본은 NN/g 10 Usability Heuristics·IxDF 백과사전, 습관 만들기는 Uxcel, 전환율 UI는 GoodUI. 이 보드의 디자인 카드와 함께 참고. 확인 못 한 것: 각 사이트의 현재 무료 범위·가격, 콘텐츠 품질 직접 검증, 한국어 제공 여부, 글쓴이의 사용 경험. 가입·결제는 하지 않음.",
+  "svcs": "Uxcel/IxDF/NN/g/Practical Typography/GoodUI",
+  "links": [
+   "https://www.uxcel.com",
+   "https://ixdf.org",
+   "https://www.nngroup.com/articles/",
+   "https://practicaltypography.com/",
+   "https://goodui.org/patterns/all"
+  ]
  }
 ]
