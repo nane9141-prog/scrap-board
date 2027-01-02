@@ -4235,5 +4235,17 @@
    "https://github.com/atdev-company/AtOCR",
    "https://github.com/atdev-company/AtOCRServe"
   ]
+ },
+ {
+  "id": 287,
+  "type": "라이브러리",
+  "title": "Create UI — Figma 디자인 시스템 + React 컴포넌트 라이브러리 (차트 라이브러리는 출시 예고 단계)",
+  "url": "https://createui.co",
+  "cat": "디자인/UX",
+  "tag": "디자인 시스템·Figma·React·Tailwind·Radix UI·MCP",
+  "src": "createui.co 페이지 + 붙여넣은 글(예고 트윗)",
+  "summary": "Create UI(v2.0 베타) — Figma 디자인 시스템과 React 컴포넌트 라이브러리를 파는 사이트. Figma 컴포넌트 96개 이상·variant 7,900개 이상, React 컴포넌트는 Tailwind CSS·Radix UI 기반이라고 소개. 가격은 일회성 결제(구독 없음): Design $99, Code $199, Complete $249(모두 1인·평생), 무료 Code Library와 학생 50% 할인이 있고 AI 기능은 추후 선택형 추가 구독 가능성을 언급. 설치는 컴포넌트 복사 또는 MCP로 AI 에이전트가 작성하는 방식이라고 안내. Framer·Webflow 디자인 시스템과 Wowatars 아바타 세트는 'SOON' 표시. 운영 회사명은 페이지에 없고 작성자 메타만 'createui'. 정정할 점: 글은 '마지막 차트 라이브러리, 곧 출시'라고 했지만 열람한 페이지에는 차트 라이브러리 안내가 없고, 데이터 표시 카테고리에 Sparkline 컴포넌트 1개가 나열된 것만 확인됨. 즉 글의 차트 라이브러리는 미출시 예고이며 기능·차트 종류·가격·지원 프레임워크 모두 미확인('최후의 차트 라이브러리'는 홍보 문구). 계정 @createuico는 글에서만 언급되어 공식 여부 미확인. 주의할 점: 라이선스 약관 본문은 페이지에 없어 상업 이용·팀 사용 범위 미확인(팀 요금도 없음). 가격·할인은 열람 시점(저장본 2027-01-02) 표기이며 바뀔 수 있음. 구매·설치는 하지 않음. 활용: 대시보드·관리자 화면용 React 컴포넌트 후보로 무료 Code Library부터 확인, 차트는 실제 공개되면 별도로 평가. 확인 못 한 것: 컴포넌트 품질·접근성, 무료 Code Library 범위, 라이선스 본문, 차트 라이브러리 스펙·출시일, 회사·제작자 정보.",
+  "svcs": "Figma/React/Tailwind CSS/Radix UI/MCP",
+  "links": []
  }
 ]
