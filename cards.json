@@ -4360,5 +4360,19 @@
    "https://www.adsoftheworld.com",
    "https://eyecannndy.com"
   ]
+ },
+ {
+  "id": 296,
+  "type": "레퍼런스·자료",
+  "title": "korean-grandma-house — Claude Code + Blender로 코드만으로 지은 한국 시골 할머니 집 (코드 MIT·프롬프트 CC BY)",
+  "url": "https://github.com/jera0520/korean-grandma-house",
+  "cat": "브랜딩/영상",
+  "tag": "Blender·Claude Code·3D 장면 코드·절차적 생성·멀티에이전트·프롬프트 공개",
+  "src": "붙여넣은 글(Threads 4일차 게시글) + GitHub 클론 2종(README·CREDITS·코드 읽기 전용, 실행 안 함)",
+  "summary": "Threads 사용자 @jinlamyeon의 '4일차' 작업: Claude가 쓴 파이썬 코드를 Blender(무료 3D 프로그램)로 돌려 한국 시골 할머니 집(안방·마루·마당·장독대·감나무·부엌·담 밖 마을)을 3D로 짓고 1,386장을 이어 46초 영상으로 만든 과정과 코드·프롬프트 공개. 클론 기준 마지막 커밋 2026-12-28, 코드 MIT. 만든 방법(글·저장소 공통): ① 실제 같은 시골집 영상 요청 ② Claude가 참고 자료·한국 시골집 사진을 보고 설계서(방 크기·해 방향·카메라 동선)와 방별 프롬프트 작성(prompts/00~10) ③ 안방·마루·마당·부엌을 다른 Claude에게 나눠 맡김 ④ 각 Claude가 파이썬을 쓰고 Blender까지 실행 ⑤ 실물 사진과 견주며 수정, 합친 뒤 3번 더 수정 ⑥ 렌더 1,386장을 이어 영상화. 제작 2일, 렌더만 8시간 이상, Claude 구독 사용량 안에서 했다는 글의 주장. 저장소 구성: house.py(setup·shot 명령), scene/(방·마당·감나무·부엌·마을 모듈, 카메라·초점 JSON), post/(현상 후처리), prompts/(설계서·공통·방별·수정 예시), assets.csv(Poly Haven 재질 34건). 직접 실행: `python3 house.py setup`(약 640MB 자료 다운로드, 가상환경 생성, numpy·opencv·OpenEXR 설치) → `python3 house.py shot`로 네 장 출력. 저자 환경: 맥미니 32GB, Blender 5.2.3에서만 시험, 네 장 2분 40초, 메모리 최대 19GB(--light 약 10GB), 여유 공간 2GB. 46초 영상을 통째로 뽑는 명령과 소리는 저장소에 없음. 참고한 원작은 Gary 曹淦의 江南老家(링크 카드 대상): 절강 시골집 46초 원테이크, 코드 MIT·장면·문서 CC BY 4.0, 윈도는 미시험이라고 명시. 정정·보완할 점: 글의 '프롬프트도 Claude가 썼다'에 더해, CREDITS상 prompts/의 글은 원작 저장소 문서를 한국 시골집에 맞게 고쳐 쓴 것(특히 설계서의 '들키는 것' 10가지와 벽·그늘·처마 밝기 수치)이고 집 코드는 원작 방식을 보고 새로 썼다고 밝힘. 'Claude Opus 5.6이 지었다'·제작 시간·구독 안에서 해결은 작성자 주장이라 확인 못 함. 글의 소리(공공누리 1유형·공유마당 CC BY)는 저장소에 포함되지 않음. 주의할 점: 라이선스 — 코드 MIT, prompts·README·CLAUDE.md는 CC BY 4.0(옮길 때 원작자 이름·주소 표기 필수), 릴리스의 Poly Haven 파일 CC0, 나머지 그림·불·김은 CC BY 4.0. Windows·Linux·다른 GPU는 미시험(저자 명시)이라 Windows 사용 환경에서는 동작 보장 없음. 글의 '댓글 통째로 Claude Code에 붙여 넣기'는 파일을 받아 실행시키는 방식이므로 setup이 외부에서 640MB를 받고 pip로 패키지를 설치하는 점을 알고, 빈 폴더에서 코드를 먼저 훑은 뒤 실행할 것(글도 코드를 먼저 훑으라고 안내). 이번 확인에서는 설치·실행을 하지 않았고 코드 전체를 감사하지도 않았음. Blender는 `--disable-autoexec`로 실행하도록 작성돼 있음(코드 확인). 활용: 코드로 3D 장면을 짓는 에이전트 워크플로우(설계서 → 모듈별 병렬 작업 → 사진 대조 수정) 참고. 같은 접근의 카드 228(경복궁 Blender Python), 175·182, 90(헤드리스 Blender)과 함께 볼 것. 카드 273은 같은 시골집 영상의 앞선 소개 글로 보이며(가이드 본문 미열람) 이번 저장소가 실제 코드·프롬프트를 공개한 형태. 확인 못 한 것: 실행 결과물 품질, Windows 동작, 원작 GitHub 외 영상 원문(Threads·X 링크는 열람 불가), 코드 보안 감사.",
+  "svcs": "Claude Code/Blender/Python/Poly Haven",
+  "links": [
+   "https://github.com/garycaogan/gary-hometown-3d"
+  ]
  }
 ]
