@@ -4220,5 +4220,20 @@
   "links": [
    "https://autotax.kr/masking"
   ]
+ },
+ {
+  "id": 286,
+  "type": "라이브러리",
+  "title": "AtParser · AtOCR · AtOCRServe — RAG용 문서 파서(HWP 포함)+0.85B OCR 모델+자체 서빙 엔진 (앳데브)",
+  "url": "https://github.com/atdev-company/AtParser",
+  "cat": "기술/개발",
+  "tag": "RAG·문서 파싱·HWP·OCR·마크다운·Rust·서빙",
+  "src": "붙여넣은 글 + GitHub 클론 3종(README·라이선스 읽기 전용)",
+  "summary": "주식회사 앳데브(ATDEV)가 RAG용으로 공개한 3종 세트. 클론 기준 마지막 커밋 AtParser 2027-01-02, AtOCR 2027-01-02, AtOCRServe 2026-12-31. ① AtParser — 문서를 마크다운(+JSON)으로 바꾸는 Rust 코어 + 파이썬 파서. 20개 포맷(PDF, DOC/DOCX, HWP/HWPX, RTF, ODT, PPT/PPTX, ODP, XLS/XLSX, ODS, CSV, EML, MSG, HTML, EPUB, MD, TXT), GPU 불필요, 한컴오피스 없이 HWP 처리. 저자 측정: 20개 평균 정확도 97.4, 파일당 평균 2.2ms(CPU 1코어), 실제 문서 평균 81.7, 실제 정부 HWP 83.4(다음 kordoc 52.4). 설치는 GitHub 릴리스 wheel(`pip install <URL>`) 또는 직접 빌드 — 실행하지 않음. ② AtOCR — OvisOCR3(Qwen3.5-0.8B 기반)를 파인튜닝한 0.85B OCR 비전 모델(Apache 2.0, 가중치 포함). 17개 언어, 표·수식·차트·체크박스·도장 등 16가지 콘텐츠를 프롬프트 하나로 읽음. 11개 벤치마크 평균 79.3으로 공개 모델 12개 중 2위(1위 OvisOCR3 81.0). SFT·DPO·GRPO·증류 학습 킷 동봉. ③ AtOCRServe — 앳데브가 직접 만든 AtOCR 전용 서빙 엔진(vLLM 미사용, 커널·스케줄러 자체 작성), A100 80GB 기준. olmOCR-Bench 1,403쪽: 튜닝한 vLLM 203.1초 대비 79.5초(2.56배), INT8 70.7초(2.87배), 점수 동일 범위. 고해상도 스캔용 fast 모드는 추가 약 2.6배. 정정·보완할 점: (1) 라이선스 — 글에 없지만 AtParser는 PolyForm Noncommercial 1.0.0(소스 공개, 비상업 무료)이고 회사 업무·유료 제품·고객 프로젝트에는 유료 상업 라이선스가 필요(문의 atdev@atdev.co.kr). AtOCR·AtOCRServe는 Apache 2.0이라 회사에서도 무료. 글의 '실무' 용도면 AtParser는 유료 대상. (2) '20개 포맷 모두 1위'는 공동 1위 3개 포함이고 실제 문서 기준으로는 20개 중 19개(ODT는 kordoc 1위). 비교표에는 AtParser 포함 17개 파서. PDF는 만든 문서 기준 67.5로 다른 포맷보다 낮음(OCR 없이는 스캔 1/3을 못 읽음). 벤치마크는 모두 저자가 직접 만든 데이터·측정이고 실제 문서는 저작권 때문에 비공개 — 자기 파일로 확인하라고 README도 권고. (3) 모델 크기는 글의 0.8B보다 README 표기 0.85B. (4) 서빙 2.56배는 '같은 모델의 이전 체크포인트'를 A100 80GB 한 종류로 잰 값이고, 측정 중 CPU를 다른 작업이 공유했으며 vLLM은 유휴 서버에서 더 나을 수 있다고 저자가 명시. 공개 가중치+fast 모드 수치는 69.3초(약 20쪽/초 아님, 1,403쪽 기준). 글의 '벤치마크 1위'류는 모두 저자 주장. (5) 글 끝의 주소 정정 반영: AtOCRServe 주소는 github.com/atdev-company/AtOCRServe. 주의할 점: AtParser는 64비트 Linux(x86-64)용 wheel만 제공하고 Windows·Mac은 미지원(Windows는 WSL). HWP 3.x·도형 든 XLS·page_hybrid는 LibreOffice 등 별도 설치 필요. AtOCR 약점은 손글씨(KoOCR 0.786), 오래된 스캔, 다이어그램 화살표, 여러 쪽에 걸친 표 미연결. AtOCRServe는 127.0.0.1만 수신·접근 제어 없음·내부 오류 시 프로세스 종료·쪽당 4,096토큰 초과 시 잘림, 같은 쪽도 실행마다 결과가 달라질 수 있음(저자 명시), INT8·fast 모드는 한글 음절 오류가 소폭 증가. 활용: 주총 소집통지서·사업보고서·IR 자료(HWP·PDF·XLSX)를 RAG용으로 변환하는 전처리 후보. 사내 도입 전 실제 샘플로 HWP 표 유지·스캔본 정확도를 직접 비교하고, AtParser 상업 라이선스 여부부터 확인. 확인 못 한 것: 설치·실행 결과, 실제 정확도·속도 재현, 가중치·릴리스 파일 무결성, 상업 라이선스 가격, AtOCR 기술 보고서의 세부 수치.",
+  "svcs": "Rust/Python/vLLM/Hugging Face/LibreOffice",
+  "links": [
+   "https://github.com/atdev-company/AtOCR",
+   "https://github.com/atdev-company/AtOCRServe"
+  ]
  }
 ]
