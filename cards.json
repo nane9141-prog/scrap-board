@@ -4391,5 +4391,19 @@
    "https://huemint.com",
    "https://khroma.co"
   ]
+ },
+ {
+  "id": 298,
+  "type": "소프트웨어",
+  "title": "Timeless — Grotesk·Sans·Serif·Text 4스타일 무료 가변 서체 패밀리 (개인·상업 무료)",
+  "url": "https://thecolophon.com/typefaces/timeless-type-family/",
+  "cat": "디자인/UX",
+  "tag": "서체·가변 폰트·무료 폰트·Grotesk·Serif·영문 서체",
+  "src": "WebFetch(The Colophon 목록) + 검색 결과(Codrops·Design Compass 소개, 공식 페이지 미열람)",
+  "summary": "Timeless — 스타일 4종(Grotesk·Sans·Serif·Text)으로 구성된 무료 가변(variable) 서체 패밀리. The Colophon(디자인 자료 큐레이션 사이트) 목록 페이지는 '에디토리얼·브랜딩·디지털용 네 가지 스타일' 정도만 싣고 제작자·라이선스·언어 지원은 적지 않음. 나머지는 공식 페이지(timeless.co/type)를 직접 열지 못해 검색으로 나온 Codrops·Design Compass 소개 기준. 구성: Grotesk는 Helvetica 계열 해석(UI 크기~큰 제목), Sans는 더 둥글고 기하학적, Serif는 범용 세리프, Text는 작은 크기용(뾰족한 디테일). 이탤릭 짝이 있고, 폰트 파일에 Style 축(Grotesk 0 ↔ Sans 100, Serif ↔ Text)·Italic 축·Weight 축(300 Light ~ 800 Black)이 들어 있으며 대체 글자(alternates)와 온라인 플레이그라운드 제공. Inter에서 영감을 받았다고 소개. 2026년 10월 Design Compass, 12월 Codrops에서 소개됨. 라이선스: 개인·상업 모두 무료, 자체 'Timeless Free Font License'로 출처 표기 불필요, 단 오픈소스 라이선스는 아님(Codrops 기준). 주의할 점: 한글 지원 여부는 어디서도 확인 못 함 — 한글 문서(IR·주총 자료 등)에 쓰려면 영문·숫자 전용으로 보고 한글 서체와 짝지어 쓸 것(Pretendard 등과의 조합은 직접 테스트 필요). 라이선스 전문(임베딩·재배포·상표 조건)은 직접 못 읽음 — 상업·고객 납품 전 원문 확인. 동명의 유료 서체 'Timeless'(URW Type Foundry, Typoart Studio 디자인)가 MyFonts에 따로 있으니 혼동 주의. 활용: 영문 헤드라인·UI 숫자·보고서 영문부에 쓸 무료 가변 서체 후보. Grotesk↔Sans를 Style 축으로 연속 조절해 웹·PPT 톤 실험. 확인 못 한 것: 제작자, 한글·다국어 글리프 범위, 실제 다운로드 형식(WOFF2/TTF), 공식 라이선스 전문.",
+  "svcs": "Timeless Type",
+  "links": [
+   "https://www.timeless.co/type"
+  ]
  }
 ]
