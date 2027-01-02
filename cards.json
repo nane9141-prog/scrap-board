@@ -4374,5 +4374,22 @@
   "links": [
    "https://github.com/garycaogan/gary-hometown-3d"
   ]
+ },
+ {
+  "id": 297,
+  "type": "소프트웨어",
+  "title": "그라데이션 배경 사이트 5곳 — WebGradients · Photo Gradient · Haikei · Huemint · Khroma",
+  "url": "",
+  "cat": "디자인/UX",
+  "tag": "그라데이션·배경 생성·SVG·색 조합·AI 팔레트·무료 웹도구",
+  "src": "붙여넣은 글(Threads 리포스트용 목록) + WebFetch(WebGradients·Photo Gradient·Khroma) + 검색 결과(Haikei·Huemint)",
+  "summary": "디자인 과제·포스터·웹 배경이 단색으로 허전할 때 쓰는 그라데이션 배경·색 조합 사이트 5곳 목록(게시글 주장은 '리포스트해 두고 꺼내 보세요'). ①WebGradients(webgradients.com) — CSS 그라데이션 180개, 'Copy CSS' 복사, '개인·상업 용도 무료' 표기, Sketch·Photoshop 파일과 Figma 플러그인, 자체 생성기 제공(카드 250에 이미 수록, 이번 링크 목록에는 중복으로 넣지 않음). ②Photo Gradient(photogradient.com) — 페이지 제목 'Image to Mesh Gradient', '색 또는 사진으로 그라데이션 생성'. 실제 화면은 자바스크립트 앱이라 읽지 못함. ③Haikei(haikei.app) — SVG 배경 생성 웹앱: 물결·봉우리·블롭·그리드·그라데이션 등 여러 생성기, 무료·가입 없음 표기, SVG·PNG 내보내기(검색 결과 기준). ④Huemint(huemint.com) — 머신러닝 색 조합 생성기: 색이 쓰일 위치(배경·글자 등)와 대비 관계를 고려해 생성, 창의성(temperature) 조절. 그라데이션 팔레트도 만들 수 있다고 소개(검색 결과 기준). ⑤Khroma(khroma.co) — 좋아하는 색 50개를 고르면 AI가 취향을 학습해 팔레트·글꼴 조합·그라데이션을 계속 추천하는 무료 AI 색상 생성기(페이지 표기). 정정·보완할 점: 글의 'Huemint 2색~10색'은 확인하지 못함(검색 결과에 색 개수 범위 없음). 'Photo Gradient는 사진에서 색을 뽑아 그라데이션'은 페이지 문구와 대체로 맞지만 동작 방식·내보내기 형식·무료 한도는 확인 못 함. WebGradients는 '개인·상업 무료'라고만 표기하고 그 밖의 조건(출처 표기 등)은 페이지에 없음. 일부 항목은 같은 색 쌍이 이름만 바꿔 중복되고 단색도 섞여 있음. 주의할 점: Haikei·Huemint는 페이지가 http↔https 리디렉션 루프로 열리지 않아 공식 검색 결과로 대신 확인함. Haikei 무료 범위(생성기 15개)는 2021년 출시 글·가격 페이지 기준이라 현재 구성과 다를 수 있고, 생성물 라이선스 문구는 확인 못 함. 상업 과제에 쓰기 전 각 사이트 약관 확인. 활용: 배경 만들기 → Haikei(SVG·PNG), 바로 쓸 CSS → WebGradients, 색 조합 고민 → Huemint·Khroma, 사진 분위기 배경 → Photo Gradient. 카드 250(WebGradients 수록), 201(affectUI 그라디언트 배경)과 함께 볼 것. 확인 못 한 것: Photo Gradient 실제 기능, Huemint 색 개수·가격, Haikei 현재 요금제와 생성물 라이선스, 각 사이트 가입 여부(Khroma).",
+  "svcs": "WebGradients/Photo Gradient/Haikei/Huemint/Khroma",
+  "links": [
+   "http://photogradient.com",
+   "https://haikei.app",
+   "https://huemint.com",
+   "https://khroma.co"
+  ]
  }
 ]
