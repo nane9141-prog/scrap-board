@@ -4417,5 +4417,22 @@
   "summary": "Orca에서 봇 5명을 그룹으로 묶어 만든 소규모 자동 팩토리 운영 후기(글쓴이 웹·앱 22개 담당). 역할: PM(할 일 선정·배포) · Growth(이탈 지점 찾기) · Engineer(제작) · QAQC(직접 써 보고 반려, 뮤즈 활용) · 고객지원(리뷰·문의 전달). 구성은 Noodle(poteto.github.io/noodle)과 pstack을 참고했다고 함. 겪은 문제: 처음엔 모두 놀았음 — '이상 없으면 끝내'라고 지시하자 정말 이상 없다고 판단하고 종료. 바꾼 것: ①PM을 하루 4번 깨우기 ②다음 할 일을 항상 5개 이상 쌓아두기 ③점검만 하고 퇴근 금지 ④돈과 가까운 일부터. 결과(작성자 주장): 이틀간 5건 수정·배포, 효과는 더 지켜봐야 한다고 본인이 밝힘. 참고 대상: Noodle — 페이지 기준 MIT, v0.1.5, Go 제작, 스킬 단위 작업·LLM 스케줄링, 자율 수준 3단계(auto·supervised·manual), 선택형 기억(Brain). Pstack — 검색된 SourceForge 소개 기준 Lauren Tan의 Cursor 스킬 스택을 Claude Code·Codex 등으로 옮긴 워크플로우 모음(poteto-mode 라우팅, 무료 실행·텔레메트리 없음). Orca — stablyai/orca, 병렬 에이전트를 git worktree로 분리해 돌리는 오픈소스(MIT) ADE(카드 87). 정정·보완할 점: 'Orca가 봇 그룹·역할 기능을 제공'한다고는 확인하지 못함 — 검색 소개는 병렬 worktree·모바일 원격 관제까지이고, 5역할 구성은 글쓴이 자체 설정으로 보임. pstack은 Garry Tan의 gstack과 이름이 비슷하지만 별개(검색 결과 상당수가 gstack). '뮤즈'가 어떤 도구인지 글에 설명 없음. 주의할 점: 5건 수정·배포는 작성자 주장이며 품질·회귀 여부는 미확인. 자동 배포까지 맡길 때는 카드 267의 안전선(독립 브랜치·토큰 한도·메인 병합·배포와 결제·로그인 수정은 사람 확인)을 함께 볼 것. 배울 점: 에이전트 종료 조건이 '이상 없음'이면 공허하게 끝난다 — 종료 조건을 '쌓인 할 일 수'·'깨우는 주기'처럼 수치로 잡고, 우선순위 기준(매출 가까운 일)을 명시. 카드 267(Noodle·Pstack 소개), 290(멀티에이전트 조직 운영 후기), 87(Orca)과 함께 볼 것. 확인 못 한 것: 원글 링크(Threads 등 미열람), 뮤즈·Growth 봇의 실제 도구, 22개 앱 종류, 배포 승인 방식, Noodle 설치·실제 동작.",
   "svcs": "Orca/Noodle/pstack/Claude Code",
   "links": []
+ },
+ {
+  "id": 300,
+  "type": "레퍼런스·자료",
+  "title": "영상 레퍼런스 사이트 5곳 — Art of the Title · Motionographer · Motion Awards · 60fps · Stash",
+  "url": "",
+  "cat": "브랜딩/영상",
+  "tag": "모션 디자인·타이틀 시퀀스·영상 레퍼런스·앱 모션·수상작",
+  "src": "붙여넣은 글(URL 없음) + 검색 결과(공식 사이트 소개, 페이지 직접 열람 안 함)",
+  "summary": "디자인·영상 작업 전에 열어 볼 영상 레퍼런스 사이트 5곳 목록(URL 없는 글 — 공식 주소는 검색으로 찾음). ①Art of the Title(artofthetitle.com) — 영화·TV·게임 오프닝 타이틀 시퀀스 전문 온라인 매체, 2007년 모션 디자이너 Ian Albinson이 블로그로 시작, 작품 글마다 제작 과정·디자이너·스튜디오 소개. ②Motionographer(motionographer.com) — 2006년부터 이어 온 모션 디자인·애니메이션 매체·커뮤니티, 작업 소개·제작 분석(breakdown)·업계 소식. ③Motion Design Awards — 글 이름과 맞는 곳으로 Motionographer가 여는 The Motion Awards(motionawards.com)로 판단: 2016년 시작, 2025년 9회는 38개 부문·심사위원 200명 이상, 수상작 갤러리·역대 아카이브 공개. ④60fps(60fps.design) — 실제 iOS 앱의 움직임 영상 모음. 카드 89에 이미 수록(당시 2,193개 확인), 이번 링크 목록에는 넣지 않음. ⑤Stash(stashmedia.tv) — 광고·뮤직비디오·타이틀·브랜드 필름·게임 트레일러 등 모션·VFX 작업 소개 매거진, 연도별 'Best of Stash' 정리. 정정·보완할 점: 글의 '60fps 2,200개 넘게'는 카드 89 확인값 2,193개(그 뒤 늘었을 수는 있음)와 어긋나 지금은 확인 못 함. 'Motion Design Awards'는 동명 공식 사이트를 못 찾아 The Motion Awards로 추정한 것. Art of the Title은 위키피디아 소개에 현재 상태 '비활동(Inactive)'으로 적혀 있어 최신 작품 갱신은 기대하지 말고 과거 아카이브로 볼 것(사이트 실제 갱신일은 미확인). 주의할 점: 5곳 모두 페이지를 직접 열지 않고 검색 결과 소개 문구로만 확인. Stash 전체 라이브러리의 무료·유료 범위는 확인 못 함. 작품 저작권은 각 제작사·작가 소유라 참고용으로만 쓰고 그대로 따라 만들지 말 것. 활용: 영상·릴스 시작 전 타이틀(Art of the Title)·광고·뮤직비디오(Stash)·모션 트렌드(Motionographer·수상작)·UI 움직임(60fps)을 하나씩 열어 톤 잡기. 전자주총 인트로 같은 오프닝 영상 시안 레퍼런스에 적합. 카드 295(영상 레퍼런스 무료 사이트 5곳), 89(60fps)와 함께 볼 것. 확인 못 한 것: 각 사이트 현재 갱신 상태와 열람 제한, Motion Design Awards가 가리키는 정확한 사이트, 60fps 현재 항목 수.",
+  "svcs": "Art of the Title/Motionographer/The Motion Awards/60fps/Stash",
+  "links": [
+   "https://www.artofthetitle.com",
+   "https://motionographer.com",
+   "https://motionawards.com",
+   "https://www.stashmedia.tv"
+  ]
  }
 ]
