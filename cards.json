@@ -4434,5 +4434,19 @@
    "https://motionawards.com",
    "https://www.stashmedia.tv"
   ]
+ },
+ {
+  "id": 301,
+  "type": "소프트웨어",
+  "title": "TMS Planning — 캘린더·타임라인·로드맵·조직도 63장 프레젠테이션 템플릿 (The Master Slides, 유료 $35)",
+  "url": "https://t-bi.link/tms-planning",
+  "cat": "디자인/UX",
+  "tag": "프레젠테이션 템플릿·로드맵·타임라인·조직도·Figma Slides·PowerPoint·Keynote",
+  "src": "붙여넣은 글 + WebFetch(단축 링크 리디렉션만 확인) + 검색 결과(제작사 Gumroad 상품 페이지)",
+  "summary": "The Master Slides의 유료 프레젠테이션 템플릿 'TMS Planning' — 캘린더·타임라인·로드맵·조직도 슬라이드 모음. 글의 단축 링크(t-bi.link)는 The Brand Identity 스토어 상품 페이지로 넘어가는 주소이고, 그 페이지는 열지 못해 제작사 Gumroad 상품 페이지 검색 결과 기준으로 정리. 확인한 것: 63장(화이트·그레이·블랙 3가지 색 구성을 합친 수, Figma 판 설명 기준), 설명 문구는 '캘린더·타임라인·로드맵·조직도 다수, 단기 프로젝트와 장기 전략 모두'. 판매 형식은 PowerPoint·Keynote·Google Slides·Canva·Figma(.fig 파일과 Figma Slides 포맷 모두)로 판이 나뉘어 있고, Canva·Google Slides 판은 $35(Figma 판은 2회 분할 $17.50×2 = $35 표기). 평점은 판마다 2~9건 수준. 정정·보완할 점: 글이 '63-slide'라고만 하지만 63장은 색 구성 3가지를 합친 수라 고유 레이아웃 수는 확인 못 함(같은 제작사 TMS Core 2.0은 '64 레이아웃×3색=192장'처럼 표기). 글은 무료·유료를 밝히지 않았지만 판매 상품임. 주의할 점: 제작사 상품 페이지는 모든 제품이 제작사의 독점 지적재산이며 무단 복제·배포·전송을 금지한다고 표기 — 구매 후에도 재배포·재판매는 불가, 상업 이용 조건 전문은 확인 못 함. 한글 폰트·한글 레이아웃 적합성은 확인 못 함(영문 템플릿으로 보임). 단축 링크는 외부 스토어로 넘어가므로 결제 전 주소와 판매처를 확인할 것. 활용: 일정표·로드맵·조직도 슬라이드 레이아웃과 3색 구성 방식 참고(직접 제작 시 구성 벤치마크). 같은 계열 TMS Core 2.0·Strategy·Finance·Marketing 등도 같은 제작사에서 판매. 확인 못 한 것: 스토어 상품 페이지 원문, PowerPoint·Keynote 판의 가격, 고유 슬라이드 수, 상업 이용 라이선스 조건, 한글 지원.",
+  "svcs": "The Master Slides/Gumroad/Figma Slides/PowerPoint/Keynote/Canva",
+  "links": [
+   "https://themasterslides.gumroad.com"
+  ]
  }
 ]
