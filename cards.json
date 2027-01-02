@@ -4405,5 +4405,17 @@
   "links": [
    "https://www.timeless.co/type"
   ]
+ },
+ {
+  "id": 299,
+  "type": "사례·작품",
+  "title": "Orca 봇 5명 자동 팩토리 운영 후기 — '이상 없으면 끝내'가 부른 놀고먹기와 4가지 수정 (Noodle·pstack 참고)",
+  "url": "https://poteto.github.io/noodle/",
+  "cat": "기술/개발",
+  "tag": "멀티에이전트·자동화 운영·Orca·Noodle·pstack·PM 봇·QA 봇",
+  "src": "붙여넣은 글 + WebFetch(Noodle 페이지) + 검색 결과(Orca·pstack 소개)",
+  "summary": "Orca에서 봇 5명을 그룹으로 묶어 만든 소규모 자동 팩토리 운영 후기(글쓴이 웹·앱 22개 담당). 역할: PM(할 일 선정·배포) · Growth(이탈 지점 찾기) · Engineer(제작) · QAQC(직접 써 보고 반려, 뮤즈 활용) · 고객지원(리뷰·문의 전달). 구성은 Noodle(poteto.github.io/noodle)과 pstack을 참고했다고 함. 겪은 문제: 처음엔 모두 놀았음 — '이상 없으면 끝내'라고 지시하자 정말 이상 없다고 판단하고 종료. 바꾼 것: ①PM을 하루 4번 깨우기 ②다음 할 일을 항상 5개 이상 쌓아두기 ③점검만 하고 퇴근 금지 ④돈과 가까운 일부터. 결과(작성자 주장): 이틀간 5건 수정·배포, 효과는 더 지켜봐야 한다고 본인이 밝힘. 참고 대상: Noodle — 페이지 기준 MIT, v0.1.5, Go 제작, 스킬 단위 작업·LLM 스케줄링, 자율 수준 3단계(auto·supervised·manual), 선택형 기억(Brain). Pstack — 검색된 SourceForge 소개 기준 Lauren Tan의 Cursor 스킬 스택을 Claude Code·Codex 등으로 옮긴 워크플로우 모음(poteto-mode 라우팅, 무료 실행·텔레메트리 없음). Orca — stablyai/orca, 병렬 에이전트를 git worktree로 분리해 돌리는 오픈소스(MIT) ADE(카드 87). 정정·보완할 점: 'Orca가 봇 그룹·역할 기능을 제공'한다고는 확인하지 못함 — 검색 소개는 병렬 worktree·모바일 원격 관제까지이고, 5역할 구성은 글쓴이 자체 설정으로 보임. pstack은 Garry Tan의 gstack과 이름이 비슷하지만 별개(검색 결과 상당수가 gstack). '뮤즈'가 어떤 도구인지 글에 설명 없음. 주의할 점: 5건 수정·배포는 작성자 주장이며 품질·회귀 여부는 미확인. 자동 배포까지 맡길 때는 카드 267의 안전선(독립 브랜치·토큰 한도·메인 병합·배포와 결제·로그인 수정은 사람 확인)을 함께 볼 것. 배울 점: 에이전트 종료 조건이 '이상 없음'이면 공허하게 끝난다 — 종료 조건을 '쌓인 할 일 수'·'깨우는 주기'처럼 수치로 잡고, 우선순위 기준(매출 가까운 일)을 명시. 카드 267(Noodle·Pstack 소개), 290(멀티에이전트 조직 운영 후기), 87(Orca)과 함께 볼 것. 확인 못 한 것: 원글 링크(Threads 등 미열람), 뮤즈·Growth 봇의 실제 도구, 22개 앱 종류, 배포 승인 방식, Noodle 설치·실제 동작.",
+  "svcs": "Orca/Noodle/pstack/Claude Code",
+  "links": []
  }
 ]
